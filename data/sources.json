@@ -1,18 +1,160 @@
-[
-  {"id":"fujian-hr-high","label":"福建省人社厅 · 高层次人才招聘","school":"省级招聘汇总","priority":20,"url":"https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/","scope":"province"},
-  {"id":"fujian-edu","label":"福建省教育厅 · 人事信息","school":"省级招聘汇总","priority":20,"url":"https://jyt.fj.gov.cn/xxgk/rsxx/index.htm","scope":"province"},
-  {"id":"fujian-gov","label":"福建省政府 · 事业单位人才招聘","school":"省级招聘汇总","priority":15,"url":"https://www.fujian.gov.cn/zwgk/zdlyxxgk/jyxx/sydwrczp/","scope":"province"},
-  {"id":"xmu","label":"厦门大学 · 人才招聘","school":"厦门大学","priority":100,"url":"https://jobs.xmu.edu.cn/","scope":"school"},
-  {"id":"hqu","label":"华侨大学 · 招聘岗位","school":"华侨大学","priority":100,"url":"https://jobs.hqu.edu.cn/zpgw.htm","scope":"school"},
-  {"id":"fzu","label":"福州大学 · 最新招聘","school":"福州大学","priority":100,"url":"https://rsc.fzu.edu.cn/xiaowai/zxzp.htm","scope":"school"},
-  {"id":"fjut","label":"福建理工大学 · 人才招聘","school":"福建理工大学","priority":100,"url":"https://www.fjut.edu.cn/570/list.htm","scope":"school"},
-  {"id":"fafu","label":"福建农林大学 · 公示公告","school":"福建农林大学","priority":100,"url":"https://www.fafu.edu.cn/5280/list.htm","scope":"school"},
-  {"id":"jmu","label":"集美大学 · 高层次人才招聘","school":"集美大学","priority":100,"url":"https://rsc.jmu.edu.cn/zpxx/gccrczp.htm","scope":"school"},
-  {"id":"fjnu","label":"福建师范大学 · 人事处","school":"福建师范大学","priority":100,"url":"https://rsc.fjnu.edu.cn/main.htm","scope":"school"},
-  {"id":"mnnu","label":"闽南师范大学 · 通知公告","school":"闽南师范大学","priority":100,"url":"https://rsc.mnnu.edu.cn/tzgg.htm","scope":"school"},
-  {"id":"fjjxu","label":"福建江夏学院 · 人事通知","school":"福建江夏学院","priority":100,"url":"https://rsc.fjjxu.edu.cn/493/list.psp","scope":"school"},
-  {"id":"fpnu","label":"福建技术师范学院 · 人事处","school":"福建技术师范学院","priority":100,"url":"https://rsc.fpnu.edu.cn/","scope":"school"},
-  {"id":"fjcpc","label":"福建船政交通职业学院 · 人事公告","school":"福建船政交通职业学院","priority":100,"url":"https://www.fjcpc.edu.cn/rsc/1257/list.htm","scope":"school"},
-  {"id":"fjpit","label":"福建信息职业技术学院 · 人才招聘","school":"福建信息职业技术学院","priority":100,"url":"https://www.fjpit.edu.cn/rczp_4483/list.htm","scope":"school"},
-  {"id":"fjwzy","label":"福建卫生职业技术学院 · 人事招聘","school":"福建卫生职业技术学院","priority":100,"url":"https://www.fjwzy.cn/xygg/rszp.htm","scope":"school"}
-]
+    "url": "https://rsc.mzwu.edu.cn/",
+    "scope": "school",
+    "entry_kind": "column",
+    "discover": true
+  },
+  {
+    "id": "s40-official",
+    "label": "福建生物工程职业技术学院 · 人事/招聘栏目",
+    "school": "福建生物工程职业技术学院",
+    "priority": 100,
+    "url": "https://www.fjvcb.cn/rsc/",
+    "scope": "school",
+    "entry_kind": "column",
+    "discover": true
+  },
+  {
+    "id": "s41-official",
+    "label": "福建艺术职业学院 · 官网入口（待运行核验）",
+    "school": "福建艺术职业学院",
+    "priority": 70,
+    "url": "https://www.fjyszyxy.edu.cn/",
+    "scope": "school",
+    "entry_kind": "reported",
+    "discover": true
+  },
+  {
+    "id": "s42-official",
+    "label": "福建幼儿师范高等专科学校 · 人事/招聘栏目",
+    "school": "福建幼儿师范高等专科学校",
+    "priority": 100,
+    "url": "https://www.fjys.edu.cn/rsc/174/list.htm",
+    "scope": "school",
+    "entry_kind": "column",
+    "discover": true
+  },
+  {
+    "id": "s43-official",
+    "label": "厦门城市职业学院 · 人事/招聘栏目",
+    "school": "厦门城市职业学院",
+    "priority": 100,
+    "url": "https://www.xmcu.edu.cn/index/tzgg.htm",
+    "scope": "school",
+    "entry_kind": "column",
+    "discover": true
+  },
+  {
+    "id": "s44-official",
+    "label": "泉州工艺美术职业学院 · 官网入口（待运行核验）",
+    "school": "泉州工艺美术职业学院",
+    "priority": 70,
+    "url": "http://www.qzgymy.cn/",
+    "scope": "school",
+    "entry_kind": "reported",
+    "discover": true
+  },
+  {
+    "id": "s45-official",
+    "label": "三明医学科技职业学院 · 官网入口（待运行核验）",
+    "school": "三明医学科技职业学院",
+    "priority": 70,
+    "url": "http://www.smykzy.cn/",
+    "scope": "school",
+    "entry_kind": "reported",
+    "discover": true
+  },
+  {
+    "id": "s46-official",
+    "label": "宁德职业技术学院 · 人事/招聘栏目",
+    "school": "宁德职业技术学院",
+    "priority": 100,
+    "url": "https://www.ndzy.cn/rsc",
+    "scope": "school",
+    "entry_kind": "column",
+    "discover": true
+  },
+  {
+    "id": "s47-official",
+    "label": "福建体育职业技术学院 · 官网入口（待运行核验）",
+    "school": "福建体育职业技术学院",
+    "priority": 70,
+    "url": "https://front.fjipe.cn/new/index.jsp",
+    "scope": "school",
+    "entry_kind": "seed",
+    "discover": true
+  },
+  {
+    "id": "s48-official",
+    "label": "漳州城市职业学院 · 人事/招聘栏目",
+    "school": "漳州城市职业学院",
+    "priority": 100,
+    "url": "https://rsc.zcvc.cn/zpxx/zpxx.htm",
+    "scope": "school",
+    "entry_kind": "column",
+    "discover": true
+  },
+  {
+    "id": "s49-official",
+    "label": "漳州卫生职业学院 · 官网入口（待运行核验）",
+    "school": "漳州卫生职业学院",
+    "priority": 70,
+    "url": "http://www.zzwzy.edu.cn/rszp/zpxx.htm",
+    "scope": "school",
+    "entry_kind": "reported",
+    "discover": true
+  },
+  {
+    "id": "s50-official",
+    "label": "泉州幼儿师范高等专科学校 · 官网入口（待运行核验）",
+    "school": "泉州幼儿师范高等专科学校",
+    "priority": 70,
+    "url": "https://www.qzygz.edu.cn/",
+    "scope": "school",
+    "entry_kind": "reported",
+    "discover": true
+  },
+  {
+    "id": "s51-official",
+    "label": "闽江师范高等专科学校 · 人事/招聘栏目",
+    "school": "闽江师范高等专科学校",
+    "priority": 100,
+    "url": "https://www.fzmjtc.cn/mrsc/index/zpxx.htm",
+    "scope": "school",
+    "entry_kind": "column",
+    "discover": true
+  },
+  {
+    "id": "s52-official",
+    "label": "集美工业职业学院 · 官网入口（待运行核验）",
+    "school": "集美工业职业学院",
+    "priority": 70,
+    "url": "https://www.jmivc.cn/",
+    "scope": "school",
+    "entry_kind": "reported",
+    "discover": true
+  },
+  {
+    "id": "fujian-hr-general",
+    "label": "福建省人社厅 · 招聘方案",
+    "school": "省级招聘汇总",
+    "priority": 20,
+    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/",
+    "scope": "province",
+    "entry_kind": "supplement",
+    "discover": false
+  },
+  {
+    "id": "fujian-hr-job",
+    "label": "福建省人社厅 · 事业单位招聘信息",
+    "school": "省级招聘汇总",
+    "priority": 20,
+    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
+    "scope": "province",
+    "entry_kind": "supplement",
+    "discover": false
+  },
+  {
+    "id": "qz-hr",
+    "label": "泉州市人社局 · 事业单位招考",
+    "school": "省级招聘汇总",
+    "priority": 20,
