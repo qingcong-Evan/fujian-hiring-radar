@@ -1,1 +1,159 @@
-{"checked_at":null,"first_run_pending":true,"sources":[],"total_notices":0,"new_count":0,"successful_sources":0,"configured_sources":16}
+{
+  "checked_at": "2026-12-04T15:53:17+08:00",
+  "first_run_pending": false,
+  "sources": [
+    {
+      "id": "fujian-hr-high",
+      "label": "福建省人社厅 · 高层次人才招聘",
+      "school": "省级招聘汇总",
+      "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+      "ok": true,
+      "found": 41,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fujian-edu",
+      "label": "福建省教育厅 · 人事信息",
+      "school": "省级招聘汇总",
+      "url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
+      "ok": true,
+      "found": 16,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fujian-gov",
+      "label": "福建省政府 · 事业单位人才招聘",
+      "school": "省级招聘汇总",
+      "url": "https://www.fujian.gov.cn/zwgk/zdlyxxgk/jyxx/sydwrczp/",
+      "ok": true,
+      "found": 0,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "xmu",
+      "label": "厦门大学 · 人才招聘",
+      "school": "厦门大学",
+      "url": "https://jobs.xmu.edu.cn/",
+      "ok": true,
+      "found": 9,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "hqu",
+      "label": "华侨大学 · 招聘岗位",
+      "school": "华侨大学",
+      "url": "https://jobs.hqu.edu.cn/zpgw.htm",
+      "ok": true,
+      "found": 10,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fzu",
+      "label": "福州大学 · 最新招聘",
+      "school": "福州大学",
+      "url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
+      "ok": false,
+      "found": 0,
+      "checked_at": "2026-12-04T15:53:17+08:00",
+      "error": "HTTPSConnectionPool(host='rsc.fzu.edu.cn', port=443): Max retries exceeded with url: /xiaowai/zxzp.htm (Caused by NewConnectionError(\"HTTPSConnection(host='rsc."
+    },
+    {
+      "id": "fjut",
+      "label": "福建理工大学 · 人才招聘",
+      "school": "福建理工大学",
+      "url": "https://www.fjut.edu.cn/570/list.htm",
+      "ok": true,
+      "found": 2,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fafu",
+      "label": "福建农林大学 · 公示公告",
+      "school": "福建农林大学",
+      "url": "https://www.fafu.edu.cn/5280/list.htm",
+      "ok": false,
+      "found": 0,
+      "checked_at": "2026-12-04T15:53:17+08:00",
+      "error": "HTTPSConnectionPool(host='www.fafu.edu.cn', port=443): Max retries exceeded with url: /5280/list.htm (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAK"
+    },
+    {
+      "id": "jmu",
+      "label": "集美大学 · 高层次人才招聘",
+      "school": "集美大学",
+      "url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
+      "ok": true,
+      "found": 5,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fjnu",
+      "label": "福建师范大学 · 人事处",
+      "school": "福建师范大学",
+      "url": "https://rsc.fjnu.edu.cn/main.htm",
+      "ok": true,
+      "found": 1,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "mnnu",
+      "label": "闽南师范大学 · 通知公告",
+      "school": "闽南师范大学",
+      "url": "https://rsc.mnnu.edu.cn/tzgg.htm",
+      "ok": true,
+      "found": 3,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fjjxu",
+      "label": "福建江夏学院 · 人事通知",
+      "school": "福建江夏学院",
+      "url": "https://rsc.fjjxu.edu.cn/493/list.psp",
+      "ok": true,
+      "found": 2,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fpnu",
+      "label": "福建技术师范学院 · 人事处",
+      "school": "福建技术师范学院",
+      "url": "https://rsc.fpnu.edu.cn/",
+      "ok": true,
+      "found": 4,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fjcpc",
+      "label": "福建船政交通职业学院 · 人事公告",
+      "school": "福建船政交通职业学院",
+      "url": "https://www.fjcpc.edu.cn/rsc/1257/list.htm",
+      "ok": false,
+      "found": 0,
+      "checked_at": "2026-12-04T15:53:17+08:00",
+      "error": "HTTPSConnectionPool(host='www.fjcpc.edu.cn', port=443): Max retries exceeded with url: /rsc/1257/list.htm (Caused by ProtocolError('Connection aborted.', Remote"
+    },
+    {
+      "id": "fjpit",
+      "label": "福建信息职业技术学院 · 人才招聘",
+      "school": "福建信息职业技术学院",
+      "url": "https://www.fjpit.edu.cn/rczp_4483/list.htm",
+      "ok": true,
+      "found": 0,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    },
+    {
+      "id": "fjwzy",
+      "label": "福建卫生职业技术学院 · 人事招聘",
+      "school": "福建卫生职业技术学院",
+      "url": "https://www.fjwzy.cn/xygg/rszp.htm",
+      "ok": true,
+      "found": 4,
+      "checked_at": "2026-12-04T15:53:17+08:00"
+    }
+  ],
+  "total_notices": 100,
+  "new_count": 0,
+  "successful_sources": 13,
+  "configured_sources": 16,
+  "telegram": "no_changes",
+  "alert_samples": []
+}
