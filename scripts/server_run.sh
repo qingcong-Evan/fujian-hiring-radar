@@ -22,7 +22,15 @@ if timeout 90 git fetch origin main; then
     echo "Publishing previously unsynced commits"
     timeout 120 git push origin HEAD:main || echo "Push unavailable; retaining local commits"
   else
-    echo "Local and remote histories diverged; stop to protect data. No force push."; exit 1
+    base=$(git merge-base HEAD origin/main)
+    # Outage recovery is safe when local changes are snapshot data and remote
+    # changes are outside it. Never auto-resolve overlapping snapshot changes.
+    if git diff --quiet "$base" HEAD -- . ':(exclude)docs/data/**' ':(exclude)data/monitor_state.json' &&
+       git diff --quiet "$base" origin/main -- docs/data data/monitor_state.json; then
+      git merge --no-edit origin/main
+    else
+      echo "Local and remote changes may overlap; stop to protect both histories."; exit 1
+    fi
   fi
 else
   echo "GitHub unavailable; using existing local code and state"

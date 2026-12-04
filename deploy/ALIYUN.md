@@ -41,6 +41,6 @@ network_probe.py 只探测上次失败入口，不修改数据。服务器实测
     sudo systemctl enable --now fujian-radar.timer
     systemctl list-timers fujian-radar.timer
 
-GitHub push 更新 docs/data 自动触发 Pages 工作流；断网时本地 Git 提交保留，下次尝试同步。若远端与本地分叉，程序停止并保留所有文件，不要 force push。更新依赖时以 radar 用户执行 .venv/bin/python -m pip install -r requirements.txt。
+GitHub push 更新 docs/data 自动触发 Pages 工作流。断网时本地 Git 提交保留，下次尝试同步。如果本地只改了监测快照且远端只改了其他文件，脚本会正常合并后推送。如果两边都改了快照，脚本会停止，请检查两边的差异并人工合并。更新依赖时以 radar 用户执行 .venv/bin/python -m pip install -r requirements.txt。
 
 回退：先 sudo systemctl disable --now fujian-radar.timer，确认正在执行的 service 完成且本地提交已同步，然后删除 RADAR_SERVER_MODE 变量或置 false，手动运行 GitHub workflow。严禁两端同时抓取写入。

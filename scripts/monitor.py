@@ -72,8 +72,8 @@ def normalized_url(url):
 NOT_VACANCY_RE = re.compile(
     r'申报表|申领表|申请表|报名表|登记表|比对表|汇总表|审批表|下载|填报|办事指南|'
     r'流动站$|管理办公室$|人才政策|引进政策|座谈|交流|调研|工作会|新闻|召开|举行|'
-    r'人才工作动态|招聘工作总结|招聘结果|考试|取消.{0,12}岗位|核减.{0,12}岗位|'
-    r'调整.{0,30}招聘计划|关于公布|校内招聘|校内退休|招聘校内|离退休|附属医院|附属中学|'
+    r'人才工作动态|招聘工作总结|招聘结果|考试(?!招聘)|取消.{0,12}岗位|核减.{0,12}岗位|'
+    r'调整.{0,30}(?:招聘计划|人才引进岗位)|关于公布|校内招聘|校内退休|招聘校内|离退休|附属医院|附属中学|'
     r'附属小学|附属幼儿园|实验幼儿园|资产经营有限公司|毕业生就业|校园招聘会')
 VACANCY_RE = re.compile(r'招聘|招考|招录|诚聘|选聘|征聘|人才引进|引进.{0,15}人才|博士后.{0,15}(?:招收|招募)|招收.{0,15}博士后')
 ANNOUNCEMENT_RE = re.compile(r'公告|方案|启事|简章|通告|招聘计划|招聘通知|招聘岗位|人才需求|诚聘|招聘信息|招聘工作人员|招聘教师|招聘科研助理|招聘博士后|人才引进|引进.{0,15}人才')
@@ -84,6 +84,7 @@ ATTACHMENT_RE = re.compile(r'\.(?:pdf|docx?|xlsx?|zip|rar|pptx?)(?:$|\?)',re.I)
 
 def canonical_title(title):
     title = re.sub(r'^\s*20\d{2}[-./年]\d{1,2}[-./月]\d{1,2}日?\s*', '', clean(title))
+    title = re.sub(r'\s+20\d{2}[-./年]\d{1,2}[-./月]\d{1,2}日?$', '', title)
     title = re.sub(r'^转发(?:省人社厅|省教育厅|福建省人力资源和社会保障厅)?[《：:\s]*', '', title)
     return title.strip('《》')
 
@@ -112,6 +113,8 @@ def identify_school(title, source, names):
         # Reject obvious reposts of other monitored schools on broad sites.
         matching = [n for n in names if n in title]
         if matching and source['school'] not in matching:
+            return None
+        if source['school'] not in title and re.search(r'有限公司|集团公司|公司招聘', title):
             return None
         return source['school']
     aliases = {'闽江学院':'闽江大学','福州职业技术学院':'福州职业技术大学','闽江师专':'闽江师范高等专科学校'}
@@ -195,7 +198,7 @@ def detail_publication(soup, url):
         if d:
             return d
     # Only explicitly labelled dates, not dates anywhere in the body.
-    for node in soup.select('.article-info,.article_info,.news-info,.news_info,.wp_article_info,.pubtime,.publish-time,.date,.time'):
+    for node in soup.select('.article-info,.article_info,.news-info,.news_info,.wp_article_info,.pubtime,.publish-time,.date,.time,.art-tit p'):
         txt = clean(node.get_text(' ',strip=True))
         if len(txt) < 150 and (re.search(r'发布|发布时间|发布日期|时间|日期',txt) or node.get('class') in [['pubtime'],['publish-time']]):
             d = find_date(txt)
@@ -216,7 +219,12 @@ def verify_notice(session, n):
         if not same_site(n['url'],actual) or not valid_article_url(actual):
             return False
         soup = BeautifulSoup(html,'html.parser')
-        headings = [clean(x.get_text(' ',strip=True)) for x in soup.select('h1,h2,.arti_title,.article-title,.news-title,.tit')]
+        headings_selector = 'h1,h2,.arti_title,.article-title,.news-title,.tit,.art-tit h3'
+        body_selectors = ARTICLE_SELECTORS
+        if urlparse(actual).hostname == 'join.fjtcm.edu.cn':
+            headings_selector = '.ypzn_bt,' + headings_selector
+            body_selectors = ('.ypzn_tznr',) + body_selectors
+        headings = [clean(x.get_text(' ',strip=True)) for x in soup.select(headings_selector)]
         title = next((canonical_title(x) for x in headings if recruitment_title(x)),None)
         if not title:
             tag = soup.find('title')
@@ -228,7 +236,7 @@ def verify_notice(session, n):
         right = re.sub(r'[\W_]+','',title)
         if not left or not (left in right or right in left):
             return False
-        body = next((x for sel in ARTICLE_SELECTORS for x in soup.select(sel) if len(x.get_text(' ',strip=True)) >= 80),None)
+        body = next((x for sel in body_selectors for x in soup.select(sel) if len(x.get_text(' ',strip=True)) >= 80),None)
         if body is None:
             return False
         for el in body.select('script,style,nav,footer,header'):
@@ -263,17 +271,23 @@ def parse_listing(html, base_url, source, school_names):
     candidates = []
     seen = set()
     for a in soup.select('a[href]'):
-        titles = [clean(a.get('title') or ''), clean(a.get_text(' ',strip=True))]
-        eligible_titles = [t for t in titles if recruitment_title(t)]
-        if not eligible_titles: continue
-        title = canonical_title(max(eligible_titles, key=len))
+        heading = a.select_one('h2,h3,h4')
+        if heading is None:
+            parent = a.parent
+            heading = parent if parent.name in ('h2', 'h3', 'h4') else None
+        titles = [a.get('title'), heading.get_text(' ', strip=True) if heading else None,
+                  a.get_text(' ', strip=True)]
+        title = next((canonical_title(t) for t in titles if t and recruitment_title(t)), None)
+        if not title:
+            continue
         url = normalized_url(urljoin(base_url, a.get('href', '').strip()))
         if not url or not valid_article_url(url) or url == normalized_url(base_url) or url in seen: continue
         # Prevent external student job boards and advertising links from being treated as sources.
-        source_domain = (urlparse(base_url).hostname or '').lower()
-        target_domain = (urlparse(url).hostname or '').lower()
-        if target_domain != source_domain and not target_domain.endswith('.'+source_domain) and not same_site(base_url,url) and not allowed_source_site(source,url):
-            continue
+        if not same_site(base_url,url):
+            if not allowed_source_site(source,url):
+                continue
+            if source['scope'] == 'school' and source['school'] not in title:
+                continue
         school = identify_school(title, source, school_names)
         if not school: continue
         seen.add(url)
@@ -442,7 +456,10 @@ def probe_network(url, timeout=4):
 
 
 def allowed_source_site(source, url):
-    return same_site(source['url'],url) or domain_root(url) in source.get('official_domains',[])
+    host = (urlparse(url).hostname or '').lower()
+    return (same_site(source['url'], url)
+            or any(host == domain or host.endswith('.' + domain)
+                   for domain in source.get('official_domains', [])))
 
 
 def get_html(session, url):
@@ -489,9 +506,9 @@ def main():
     sources = load_json(ROOT/'data/sources.json',[])
     schools = load_json(ROOT/'data/schools.json',[])
     names = sorted((x['name'] for x in schools),key=len,reverse=True)
-    state = load_json(ROOT/'data/monitor_state.json',{'initialized':False,'seen_ids':[],'last_checked':None})
-    old_notices = load_json(ROOT/'docs/data/notices.json',[])
-    old_map = {x['id']:x for x in old_notices if recruitment_title(x['title']) and valid_article_url(x['url'])}
+    state = json.loads((ROOT/'data/monitor_state.json').read_text(encoding='utf8'))
+    old_notices = json.loads((ROOT/'docs/data/notices.json').read_text(encoding='utf8'))
+    old_map = {x['id']:x for x in old_notices}
     known = set(state.get('seen_ids',[])) | set(old_map) | {notice_id(x['school'],x['title']) for x in old_notices}
     known_urls = {normalized_url(x['url']) for x in old_notices}
     current=[]; statuses=[]; session=session_with_retry()
@@ -547,6 +564,7 @@ def main():
     # Detail verification is mandatory. Failed/unverified candidates are not marked seen;
     # subsequent runs can retry them. Prioritise recent dated candidates.
     incoming.sort(key=lambda n:n.get('date') or '',reverse=True)
+    unverified_count = len(incoming)
     incoming = [n for n in incoming[:60] if verify_notice(session,n)]
     # First run: create a baseline but do not alert on historic notices.
     is_first = not state.get('initialized',False)
@@ -569,14 +587,7 @@ def main():
                 alert.append(n)
     # Retain previously seen announcements even if not on the first page any more.
     for n in incoming:old_map[n['id']]=n
-    # Refresh only missing data for existing notices; preserve source priority.
-    for id_,n in updates.items():
-        if id_ in old_map and id_ not in {x['id'] for x in incoming}:
-            old = old_map[id_]
-            for attr in ('date','deadline'):
-                if not old.get(attr) and n.get(attr):old[attr]=n[attr]
     merged = sorted(old_map.values(),key=lambda n:(n.get('date') or '0000-00-00',n['title']),reverse=True)
-    merged = merged[:2000]
 
     # Retain unnotified alerts across Telegram outages through pending_alerts.
     pending = [] if is_first else state.get('pending_alerts',[])
@@ -591,24 +602,32 @@ def main():
         wechat_pending = {}
     state['wechat_pending'] = list(wechat_pending.values())
 
-    # Notify once when a source has two consecutive failed/zero-candidate runs.
+    # An accessible source without candidates remains visible for review on Pages.
+    # Notify only after two consecutive runs with no accessible source for a school.
     health_counts = state.get('health_counts', {})
-    alerted = set(state.get('health_alerted', []))
+    alerted = set(state.get('health_alerted_schools', []))
+    school_failures = {}
+    reachable_schools = set()
     problems = []
     for z in statuses:
         sid = z['id']
-        if z['health'] == 'found':
-            health_counts[sid] = 0; alerted.discard(sid)
+        if z['ok']:
+            health_counts[sid] = 0
+            reachable_schools.add(z['school'])
         else:
+            school_failures.setdefault(z['school'], []).append(z)
             health_counts[sid] = health_counts.get(sid, 0) + 1
-            if health_counts[sid] >= 2 and sid not in alerted:
-                problems.append(z)
+    alerted.difference_update(reachable_schools)
+    for school, failures in school_failures.items():
+        if school not in reachable_schools and school not in alerted:
+            if all(health_counts[z['id']] >= 2 for z in failures):
+                problems.append(failures[0])
     if problems:
-        result = serverchan('招聘监测异常提醒', '\n\n'.join(f"- {z['label']}：{'访问失败' if not z['ok'] else '未识别到公告，需核验'} [入口]({z['url']})" for z in problems))
+        result = serverchan('招聘监测异常提醒', '\n\n'.join(f"- {z['school']}：监测入口访问失败 [入口]({z['url']})" for z in problems))
         if result == 'sent':
-            alerted.update(z['id'] for z in problems)
+            alerted.update(z['school'] for z in problems)
     state['health_counts'] = health_counts
-    state['health_alerted'] = sorted(alerted)
+    state['health_alerted_schools'] = sorted(alerted)
 
     for sid in success_now:
         source_last_success[sid] = iso_now
@@ -618,6 +637,8 @@ def main():
                   'source_last_success':source_last_success})
     status = {'checked_at':iso_now,'first_run_pending':False,'sources':statuses,
               'total_notices':len(merged),'new_count':len(alert),'successful_sources':successes,
+              'detail_candidates':unverified_count,'detail_checked':min(60,unverified_count),
+              'detail_verified':len(incoming),
               'configured_sources':len(sources),'execution_node':os.getenv('RADAR_NODE','github-actions'),'telegram':push_result,'wechat':wechat_result,
               'alert_samples':[{'school':n['school'],'title':n['title'],'url':n['url']} for n in alert[:8]]}
     write_json(ROOT/'docs/data/notices.json',merged)

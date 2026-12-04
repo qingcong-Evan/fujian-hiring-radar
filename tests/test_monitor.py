@@ -33,6 +33,26 @@ class RadarTests(unittest.TestCase):
         self.assertIsNone(identify_school('2026年福建省药监局公开招聘公告',src,self.names))
         self.assertEqual(identify_school('2026年厦门大学招聘公告',src,self.names),'厦门大学')
         self.assertIn('统招',identify_school('2026年福建省省属事业单位公开招聘工作人员方案二',src,self.names))
+        self.assertIsNone(identify_school('福州市仓山区文化旅游投资集团有限公司招聘简章',self.source,self.names))
+
+    def test_listing_uses_heading_instead_of_preview_and_date(self):
+        page = '''<li><a href="info/1005/8032.htm"><h3>2026年龙岩学院公开招聘高层次人才方案</h3>
+        <p>后续资格审查和面试安排见公告正文。</p><span>2026-03-10</span></a></li>'''
+        source = {**self.source, 'school': '龙岩学院', 'url': 'https://rsc.lyun.edu.cn/rczp.htm'}
+        notices = parse_listing(page, source['url'], source, ['龙岩学院'])
+        self.assertEqual([(n['title'], n['date']) for n in notices],
+                         [('2026年龙岩学院公开招聘高层次人才方案', '2026-03-10')])
+
+    def test_cross_domain_repost_needs_official_host_and_matching_school(self):
+        page = '''<ul>
+        <li><a href="https://rst.fujian.gov.cn/a.htm">福州大学公开招聘工作人员公告 2026-12-04</a></li>
+        <li><a href="https://rst.fujian.gov.cn/b.htm">省直单位公开招聘工作人员公告</a></li>
+        <li><a href="https://other.fujian.gov.cn/c.htm">福州大学公开招聘工作人员公告</a></li>
+        </ul>'''
+        source = {**self.source, 'official_domains': ['rst.fujian.gov.cn']}
+        notices = parse_listing(page, source['url'], source, self.names)
+        self.assertEqual([(n['url'], n['title']) for n in notices],
+                         [('https://rst.fujian.gov.cn/a.htm', '福州大学公开招聘工作人员公告')])
 
     def test_deadline(self):
         self.assertEqual(extract_deadline('报名时间：2026年12月4日至2026年12月20日。资格须2027年1月前取得。'), '2026-12-20')
@@ -67,10 +87,12 @@ class RadarTests(unittest.TestCase):
             '福建师范大学离退休工作办公室2026年招聘校内退休人员方案',
             '2026年公开招聘考试安排通知',
             '关于调整2026年公开招聘工作人员部分岗位招聘计划的公告',
+            '漳州卫生职业学院关于调整2026年高层次人才引进岗位的公告',
         ]:
             with self.subTest(title=title):
                 self.assertFalse(recruitment_title(title))
         self.assertTrue(recruitment_title('2026年公开招聘高层次人才方案（二）'))
+        self.assertTrue(recruitment_title('2026年公开考试招聘工作人员公告'))
 
     def test_recent_alert_and_deadline(self):
         from datetime import date

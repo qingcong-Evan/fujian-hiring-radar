@@ -49,7 +49,7 @@
   <header class="topbar"><div class="container nav"><div class="brand"><span class="brandmark"><span>F</span></span>福建高校招聘雷达</div><div class="rightnav"><a href="#content">招聘公告</a><a href="#content" id="navSchools">高校导航</a><a href="#content" id="navSources">监测状态</a><span>福建 · 公办高校</span></div></div></header>
   <section class="hero"><div class="container">
     <div class="hero-row"><div><div class="eyebrow">FUJIAN UNIVERSITY CAREERS</div><h1>找到下一站，<br>从一条官方公告开始。</h1><p class="subtitle">收录福建省公办本科及高职院校，汇总高校人事招聘与省级事业单位公告。按学校、城市和岗位类型快速筛选，保留官方原文入口。</p></div>
-    <aside class="hero-aside"><div class="aside-head"><span>招聘监测状态</span><span class="mini-dot" aria-hidden="true"></span></div><div class="aside-small">上次检查：<strong id="lastChecked">尚未运行</strong><br>检查频率：每天 09:00 / 18:00（北京时间）<br>检查结果：<strong id="health">等待首次云端运行</strong></div></aside></div>
+    <aside class="hero-aside"><div class="aside-head"><span>招聘监测状态</span><span class="mini-dot" aria-hidden="true"></span></div><div class="aside-small">上次检查：<strong id="lastChecked">尚未运行</strong><br>检查节点：<strong id="node">—</strong><br>计划时间：每天 09:13 / 18:13（北京时间）<br>检查结果：<strong id="health">等待首次运行</strong></div></aside></div>
     <div class="metrics"><div class="metric"><div class="num" id="schoolsCount">52</div><small>公办高校导航</small></div><div class="metric"><div class="num" id="sourceCount">16</div><small>自动检查的官方栏目</small></div><div class="metric"><div class="num" id="noticeCount">—</div><small>已归集招聘公告</small></div><div class="metric"><div class="num" id="newCount">—</div><small>上次检查新增</small></div></div>
   </div></section>
   <main class="container work" id="content"><div class="toolbar"><div class="tabs" role="tablist" aria-label="招聘雷达导航"><button class="tab" role="tab" data-tab="notices" aria-selected="true">招聘公告</button><button class="tab" role="tab" data-tab="schools" aria-selected="false">高校导航</button><button class="tab" role="tab" data-tab="sources" aria-selected="false">监测源状态</button></div><span class="refresh">数据来源：高校及政府官方公开网页</span></div>
@@ -88,7 +88,8 @@
         loadJSON('data/schools.json',[]),loadJSON('data/notices.json',[]),loadJSON('data/sources.json',[]),loadJSON('data/status.json',{})]);
       $('schoolsCount').textContent=state.schools.length||'—';$('sourceCount').textContent=state.sources.length||'—';$('noticeCount').textContent=state.status.total_notices??state.notices.length;
       $('newCount').textContent=state.status.checked_at?(state.status.new_count??0):'—';$('lastChecked').textContent=fmtTime(state.status.checked_at);
-      const st=state.status;$('seedBanner').hidden=Boolean(st.checked_at);$('health').textContent=!st.checked_at?'等待首次云端运行':st.all_failed?'所有检查源失败':`${st.successful_sources??0} / ${st.configured_sources??state.sources.length} 个栏目检查成功`;
+      const st=state.status;$('seedBanner').hidden=Boolean(st.checked_at);$('health').textContent=!st.checked_at?'等待首次运行':st.all_failed?'所有检查源失败':`${st.successful_sources??0} / ${st.configured_sources??state.sources.length} 个入口可访问`;
+      $('node').textContent=st.execution_node==='aliyun-cn'?'阿里云国内服务器':st.execution_node==='github-actions'?'GitHub Actions':(st.execution_node||'未记录');
       tab('notices');}
     init();
   })();
