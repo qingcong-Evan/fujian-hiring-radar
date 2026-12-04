@@ -66,18 +66,51 @@ def normalized_url(url):
     return urlunparse((p.scheme, p.netloc.lower(), re.sub('/+', '/', p.path), '', urlencode(qs), ''))
 
 
+# A vacancy announcement must be distinguished from forms, news and navigation.
+NOT_VACANCY_RE = re.compile(
+    r'申报表|申领表|申请表|报名表|登记表|比对表|汇总表|审批表|下载|填报|办事指南|'
+    r'流动站$|管理办公室$|人才政策|引进政策|座谈|交流|调研|工作会|新闻|召开|举行|'
+    r'人才工作动态|招聘工作总结|招聘结果|考试|取消.{0,12}岗位|核减.{0,12}岗位|'
+    r'调整.{0,30}招聘计划|关于公布|校内招聘|校内退休|招聘校内|离退休|附属医院|附属中学|'
+    r'附属小学|附属幼儿园|实验幼儿园|资产经营有限公司|毕业生就业|校园招聘会')
+VACANCY_RE = re.compile(r'招聘|招考|招录|诚聘|选聘|征聘|人才引进|引进.{0,15}人才|博士后.{0,15}(?:招收|招募)|招收.{0,15}博士后')
+ANNOUNCEMENT_RE = re.compile(r'公告|方案|启事|简章|通告|招聘计划|招聘通知|招聘岗位|人才需求|诚聘|招聘信息|招聘工作人员|招聘教师|招聘科研助理|招聘博士后|人才引进|引进.{0,15}人才')
+APPLICATION_RE = re.compile(r'报名(?:时间|方式|条件|要求|材料|截止|入口|流程)|应聘(?:方式|条件|要求|材料|流程)|申请(?:方式|条件|材料)|简历.{0,25}(?:投递|发送|邮箱)|(?:投递|发送).{0,25}简历|招聘岗位|招聘条件|招聘人数|岗位要求|任职要求|报名邮箱')
+ARTICLE_SELECTORS = ('#vsb_content', '.v_news_content', '#wp_content', '.wp_articlecontent', '#articleContent', '#article_content', '.article-content', '.article_content', '.TRS_Editor', '.news-content', '.news_content', 'article', 'main')
+ATTACHMENT_RE = re.compile(r'\.(?:pdf|docx?|xlsx?|zip|rar|pptx?)(?:$|\?)',re.I)
+
+
+def canonical_title(title):
+    title = re.sub(r'^\s*20\d{2}[-./年]\d{1,2}[-./月]\d{1,2}日?\s*', '', clean(title))
+    title = re.sub(r'^转发(?:省人社厅|省教育厅|福建省人力资源和社会保障厅)?[《：:\s]*', '', title)
+    return title.strip('《》')
+
+
 def recruitment_title(title):
-    title = clean(title)
+    title = canonical_title(title)
     extension = bool(re.search(r'延长报名|延长招聘|报名延期|调整报名时间|补充招聘|重新招聘', title))
-    if not (8 <= len(title) <= 180) or not ROLE_RE.search(title) or (EXCLUDE_RE.search(title) and not extension):
+    if not (8 <= len(title) <= 180) or NOT_VACANCY_RE.search(title):
         return False
-    if title in ('人才招聘', '最新招聘', '招聘公告', '人员招聘', '人才引进', '招聘岗位'):
+    if EXCLUDE_RE.search(title) and not extension:
         return False
-    return True
+    if re.search(r'查看更多|Openings|Talent Recruitment|人才招聘网|招聘系统',title,re.I):
+        return False
+    return bool(VACANCY_RE.search(title) and (ANNOUNCEMENT_RE.search(title) or extension))
+
+
+def valid_article_url(url):
+    path = urlparse(url).path.lower()
+    return bool(path.strip('/') and not ATTACHMENT_RE.search(url)
+                and not re.search(r'/(?:index|main|list)(?:\.\w+)?/?$',path)
+                and not re.search(r'/list/\d+(?:/\d+)?/?$',path))
 
 
 def identify_school(title, source, names):
     if source['scope'] == 'school':
+        # Reject obvious reposts of other monitored schools on broad sites.
+        matching = [n for n in names if n in title]
+        if matching and source['school'] not in matching:
+            return None
         return source['school']
     aliases = {'闽江学院':'闽江大学','福州职业技术学院':'福州职业技术大学','闽江师专':'闽江师范高等专科学校'}
     matching = [n for n in names if n in title]
@@ -125,27 +158,102 @@ def category(title):
 
 def notice_id(school, title):
     # The same official text syndicated by the university and province is one notice.
-    simplified = re.sub(r'[\s\W_]+','',title)
+    simplified = re.sub(r'[\s\W_]+','',canonical_title(title))
     return hashlib.sha256((school+'|'+simplified).encode('utf8')).hexdigest()[:24]
 
 
-def extract_deadline(article):
-    """Only extract a date near a registration deadline context, not qualification dates.
-
-    This is a hint, not a legally reliable deadline determination.
-    """
+def extract_deadline(article, publication_date=None):
+    """Extract the end of a registration window, not later qualification dates."""
     text = clean(article)
-    for m in DEADLINE_CONTEXT.finditer(text):
-        segment = text[m.start():m.start()+240]
-        dates = DATE_RE.findall(segment)
-        if dates:
-            parsed=[]
-            for y,mo,d in dates:
-                try: parsed.append(datetime(int(y),int(mo),int(d)).date().isoformat())
-                except ValueError: pass
-            if parsed:
-                return max(parsed)
+    year = int(publication_date[:4]) if publication_date else None
+    for m in re.finditer(r'报名时间|报名期限|报名截止(?:时间)?|截止报名|报名日期|报名自|简历投递截止|应聘截止|报名至|报名截至|报名工作截至|申请截止|投递截止', text):
+        segment = re.split(r'[。；;！!]|(?:资格审查|资格条件|考试时间|考核时间|面试时间|学历学位|年龄要求|报名方式)',text[m.end():m.end()+160],maxsplit=1)[0]
+        dates=[]
+        for d in re.finditer(r'(?:(20\d{2})\s*[年./-]\s*)?(\d{1,2})\s*[月./-]\s*(\d{1,2})\s*日?',segment):
+            y = int(d[1]) if d[1] else (dates[-1].year if dates else year)
+            if y is None:
+                continue
+            try:
+                value = datetime(y,int(d[2]),int(d[3])).date()
+                if not d[1] and dates and value < dates[-1] and dates[-1].month == 12 and value.month == 1:
+                    value = value.replace(year=y+1)
+                dates.append(value)
+            except ValueError:
+                continue
+        # Do not interpret a single start date as the deadline.
+        if dates and (len(dates)>1 or re.search(r'截止|截至|至|到|止|前',m[0]+segment)):
+            return dates[-1].isoformat()
     return None
+
+
+def detail_publication(soup, url):
+    for tag in soup.select('meta[property="article:published_time"],meta[name="publishdate"],meta[name="PubDate"],meta[name="pubdate"],meta[name="datePublished"],time[datetime]'):
+        raw = tag.get('content') or tag.get('datetime') or ''
+        d = find_date(raw)
+        if d:
+            return d
+    # Only explicitly labelled dates, not dates anywhere in the body.
+    for node in soup.select('.article-info,.article_info,.news-info,.news_info,.wp_article_info,.pubtime,.publish-time,.date,.time'):
+        txt = clean(node.get_text(' ',strip=True))
+        if len(txt) < 150 and (re.search(r'发布|发布时间|发布日期|时间|日期',txt) or node.get('class') in [['pubtime'],['publish-time']]):
+            d = find_date(txt)
+            if d:
+                return d
+    # Standard WebPlus and government CMS permalinks contain a publication date.
+    path = urlparse(url).path
+    m = re.search(r'/(20\d{2})/(\d{2})(\d{2})/c\d+a\d+/',path) or re.search(r'/t(20\d{2})(\d{2})(\d{2})_\d+\.htm',path)
+    if m:
+        return find_date('-'.join(m.groups()))
+    return None
+
+
+def verify_notice(session, n):
+    """Only article detail pages with actual application/position evidence qualify."""
+    try:
+        html, actual = get_html(session,n['url'])
+        if not same_site(n['url'],actual) or not valid_article_url(actual):
+            return False
+        soup = BeautifulSoup(html,'html.parser')
+        headings = [clean(x.get_text(' ',strip=True)) for x in soup.select('h1,h2,.arti_title,.article-title,.news-title,.tit')]
+        title = next((canonical_title(x) for x in headings if recruitment_title(x)),None)
+        if not title:
+            tag = soup.find('title')
+            title = canonical_title(tag.get_text(' ',strip=True)) if tag else ''
+            if not recruitment_title(title):
+                return False
+        # A different vacancy or a generic listing title is not verification.
+        left = re.sub(r'[\W_]+','',canonical_title(n['title'])).rstrip('…')
+        right = re.sub(r'[\W_]+','',title)
+        if not left or not (left in right or right in left):
+            return False
+        body = next((x for sel in ARTICLE_SELECTORS for x in soup.select(sel) if len(x.get_text(' ',strip=True)) >= 80),None)
+        if body is None:
+            return False
+        for el in body.select('script,style,nav,footer,header'):
+            el.decompose()
+        txt = clean(body.get_text(' ',strip=True))
+        if not APPLICATION_RE.search(txt):
+            return False
+        pub = detail_publication(soup,actual)
+        if pub:
+            # For syndication use the earlier of explicit listing and article dates.
+            n['date'] = min(pub,n['date']) if n.get('date') else pub
+        n['deadline'] = extract_deadline(txt,n.get('date'))
+        n['verified'] = True
+        return True
+    except (requests.RequestException,ValueError):
+        return False
+
+
+def recent_alert(n, today, earliest):
+    if not n.get('verified') or not n.get('date'):
+        return False
+    try:
+        published = datetime.fromisoformat(n['date']).date()
+        deadline = datetime.fromisoformat(n['deadline']).date() if n.get('deadline') else None
+    except (ValueError,TypeError):
+        return False
+    return max(earliest,today-timedelta(days=3)) <= published <= today and (deadline is None or deadline >= today)
 
 
 def parse_listing(html, base_url, source, school_names):
@@ -156,9 +264,9 @@ def parse_listing(html, base_url, source, school_names):
         titles = [clean(a.get('title') or ''), clean(a.get_text(' ',strip=True))]
         eligible_titles = [t for t in titles if recruitment_title(t)]
         if not eligible_titles: continue
-        title = max(eligible_titles, key=len)
+        title = canonical_title(max(eligible_titles, key=len))
         url = normalized_url(urljoin(base_url, a.get('href', '')))
-        if not url or url == normalized_url(base_url) or url in seen: continue
+        if not url or not valid_article_url(url) or url == normalized_url(base_url) or url in seen: continue
         # Prevent external student job boards and advertising links from being treated as sources.
         source_domain = (urlparse(base_url).hostname or '').lower()
         target_domain = (urlparse(url).hostname or '').lower()
@@ -257,7 +365,7 @@ def same_site(a, b):
     return bool(domain_root(a)) and domain_root(a) == domain_root(b)
 
 
-NAV_RE = re.compile(r'^(?:人事处|组织人事处|教师工作部|人才工作办公室|人才招聘|人才引进|招聘信息|招聘公告|招聘岗位|最新招聘|公开招聘|通知公告|人事信息|招聘任免|人才招聘网|人才招聘系统|高层次人才招聘|高层次人才引进|师资招聘|人事招聘|组织机构|机构设置)(?:[（(].*?[）)])?$')
+NAV_RE = re.compile(r'^(?:人事处(?:[（(]教师工作部[）)])?|组织人事处|人事人才|人事招聘|教师工作部|人才工作办公室|人才招聘|人才引进|招聘信息|招聘公告|招聘岗位|最新招聘|公开招聘|通知公告|人事信息|招聘任免|人才招聘网|人才招聘系统|高层次人才招聘|高层次人才引进|师资招聘|人事招聘|组织机构|机构设置)(?:[（(].*?[）)])?$')
 
 
 def discover_links(html, base):
@@ -269,7 +377,7 @@ def discover_links(html, base):
             continue
         if url != normalized_url(base) and url not in results:
             results.append(url)
-    return results[:8]
+    return sorted(results,key=lambda u: (not bool(re.search(r'zp|rc|rsc|rsxx|recruit|job',urlparse(u).path,re.I)),u))[:12]
 
 
 def get_html(session, url):
@@ -283,7 +391,7 @@ def get_html(session, url):
 def scan_source(session, source, names):
     queue = [(source['url'], 0)]
     visited = set(); notices = {}; errors = []; good_pages = []; discovered = []
-    while queue and len(visited) < 6:
+    while queue and len(visited) < 8:
         url, depth = queue.pop(0)
         if url in visited:
             continue
@@ -318,8 +426,9 @@ def main():
     names = sorted((x['name'] for x in schools),key=len,reverse=True)
     state = load_json(ROOT/'data/monitor_state.json',{'initialized':False,'seen_ids':[],'last_checked':None})
     old_notices = load_json(ROOT/'docs/data/notices.json',[])
-    old_map = {x['id']:x for x in old_notices}
-    known = set(state.get('seen_ids',[])) | set(old_map)
+    old_map = {x['id']:x for x in old_notices if recruitment_title(x['title']) and valid_article_url(x['url'])}
+    known = set(state.get('seen_ids',[])) | set(old_map) | {notice_id(x['school'],x['title']) for x in old_notices}
+    known_urls = {normalized_url(x['url']) for x in old_notices}
     current=[]; statuses=[]; session=session_with_retry()
     successes=0
     previous_success = set(state.get('successful_source_ids', []))
@@ -357,7 +466,11 @@ def main():
     updates = {}
     for n in sorted(current,key=lambda x:x['source_priority'],reverse=True):
         if n['id'] not in updates: updates[n['id']]=n
-    incoming = [n for id_,n in updates.items() if id_ not in known]
+    incoming = [n for id_,n in updates.items() if id_ not in known and normalized_url(n['url']) not in known_urls]
+    # Detail verification is mandatory. Failed/unverified candidates are not marked seen;
+    # subsequent runs can retry them. Prioritise recent dated candidates.
+    incoming.sort(key=lambda n:n.get('date') or '',reverse=True)
+    incoming = [n for n in incoming[:60] if verify_notice(session,n)]
     # First run: create a baseline but do not alert on historic notices.
     is_first = not state.get('initialized',False)
     alert = []
@@ -367,44 +480,21 @@ def main():
         except (ValueError,TypeError): threshold = now.date()-timedelta(days=3)
         for n in incoming:
             origins = source_of_notice.get(n['id'], set())
-            # A source recovering for the first time should establish its own baseline.
+            # A source's first successful scan is a baseline, never an alert.
             if not origins.intersection(previous_success):
-                # Newly configured sources: alert only if a publication date is recent and explicit.
-                try:
-                    if n.get('date') and datetime.fromisoformat(n['date']).date() >= now.date()-timedelta(days=2):
-                        alert.append(n)
-                except ValueError:
-                    pass
                 continue
             historical_checks=[]
             for sid in origins.intersection(previous_success):
                 try: historical_checks.append(datetime.fromisoformat(source_last_success[sid]).date())
                 except (KeyError, ValueError, TypeError): pass
-            source_threshold = min(historical_checks)-timedelta(days=2) if historical_checks else threshold
-            try: pub_date = datetime.fromisoformat(n['date']).date() if n['date'] else None
-            except ValueError: pub_date = None
-            if pub_date is None or pub_date >= source_threshold:
+            source_threshold = max(historical_checks)-timedelta(days=1) if historical_checks else threshold
+            if recent_alert(n,now.date(),source_threshold):
                 alert.append(n)
-    # Fetch details for new notices only, to find a deadline hint.
-    for n in incoming[:50]:
-        try:
-            response = session.get(n['url'],timeout=10)
-            response.raise_for_status()
-            if not response.encoding or response.encoding.lower() in ('iso-8859-1','ascii'):
-                response.encoding=response.apparent_encoding
-            body = BeautifulSoup(response.text,'html.parser')
-            for el in body(['script','style','nav','footer']):el.decompose()
-            txt = body.get_text(' ',strip=True)
-            n['deadline']=extract_deadline(txt)
-            # Do not guess publication dates from article text; may contain attachments/history.
-        except requests.RequestException:pass
-    alert = [next((m for m in incoming if m['id']==n['id']),n) for n in alert]
     # Retain previously seen announcements even if not on the first page any more.
     for n in incoming:old_map[n['id']]=n
     # Refresh only missing data for existing notices; preserve source priority.
     for id_,n in updates.items():
-        if id_ not in old_map: old_map[id_]=n
-        elif id_ not in {x['id'] for x in incoming}:
+        if id_ in old_map and id_ not in {x['id'] for x in incoming}:
             old = old_map[id_]
             for attr in ('date','deadline'):
                 if not old.get(attr) and n.get(attr):old[attr]=n[attr]
@@ -413,12 +503,12 @@ def main():
 
     # Retain unnotified alerts across Telegram outages through pending_alerts.
     pending = [] if is_first else state.get('pending_alerts',[])
-    pending_by_id = {n['id']:n for n in pending+alert}
+    pending_by_id = {n['id']:n for n in pending+alert if recruitment_title(n['title']) and recent_alert(n,now.date(),now.date()-timedelta(days=3))}
     pending = list(pending_by_id.values())
     push_result = send_telegram(pending) if pending else 'no_changes'
     if push_result in ('sent','not_configured'): pending=[]
 
-    wechat_pending = {n['id']:n for n in ([] if is_first else state.get('wechat_pending',[])) + alert}
+    wechat_pending = {n['id']:n for n in ([] if is_first else state.get('wechat_pending',[])) + alert if recruitment_title(n['title']) and recent_alert(n,now.date(),now.date()-timedelta(days=3))}
     wechat_result = send_serverchan(list(wechat_pending.values())) if wechat_pending else 'no_changes'
     if wechat_result in ('sent','not_configured','empty'):
         wechat_pending = {}
@@ -446,7 +536,7 @@ def main():
     for sid in success_now:
         source_last_success[sid] = iso_now
     state.update({'initialized':True,'last_checked':iso_now,
-                  'seen_ids':sorted(known | set(updates)), 'pending_alerts':pending,
+                  'seen_ids':sorted(known | {n['id'] for n in incoming}), 'pending_alerts':pending,
                   'successful_source_ids':sorted(previous_success | success_now),
                   'source_last_success':source_last_success})
     status = {'checked_at':iso_now,'first_run_pending':False,'sources':statuses,

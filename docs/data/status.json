@@ -974,52 +974,13 @@
       "error": "HTTPSConnectionPool(host='yyxy.fafu.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] s"
     }
   ],
-  "total_notices": 241,
-  "new_count": 8,
+  "total_notices": 174,
+  "new_count": 0,
   "successful_sources": 44,
-  "configured_sources": 67,
+  "configured_sources": 77,
   "telegram": "not_configured",
   "wechat": "sent",
-  "alert_samples": [
-    {
-      "school": "福建师范大学",
-      "title": "博士后科研流动站",
-      "url": "http://postdoctor.fjnu.edu.cn/"
-    },
-    {
-      "school": "福建师范大学",
-      "title": "福建师范大学教学科研岗位 引进人才申报表",
-      "url": "https://rsc.fjnu.edu.cn/cf/38/c10044a446264/page.htm"
-    },
-    {
-      "school": "福建师范大学",
-      "title": "2023年公开招聘工作人员国（境）外研究生主要课程比对表",
-      "url": "https://rsc.fjnu.edu.cn/bf/ce/c10044a376782/page.htm"
-    },
-    {
-      "school": "福建师范大学",
-      "title": "福建省属单位引进高层次紧缺人才住房补助申领表",
-      "url": "https://rsc.fjnu.edu.cn/de/89/c10044a188041/page.htm"
-    },
-    {
-      "school": "福建师范大学",
-      "title": "福建师范大学实验幼儿园2026年秋季公开招聘劳务派遣工作人员方案",
-      "url": "https://rsc.fjnu.edu.cn/ef/1d/c9980a454429/page.htm"
-    },
-    {
-      "school": "福建师范大学",
-      "title": "福建师范大学离退休工作办公室2026年招聘校内退休人员方案",
-      "url": "https://rsc.fjnu.edu.cn/dd/a9/c9980a449961/page.htm"
-    },
-    {
-      "school": "闽南师范大学",
-      "title": "教师工作部（人事处、离退休干部管理处）面向2026届毕业生公开招聘管理助理公告",
-      "url": "https://rsc.mnnu.edu.cn/info/1005/5605.htm"
-    },
-    {
-      "school": "闽南师范大学",
-      "title": "我校召开引进外籍优秀博士人才工作会",
-      "url": "https://rsc.mnnu.edu.cn/info/1005/5265.htm"
-    }
-  ]
+  "alert_samples": [],
+  "cleanup_note": "历史数据标题级清理；尚未重新抓取或核验全部详情，原入口运行状态保留。",
+  "cleanup_removed": 67
 }

@@ -51,8 +51,37 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(len(schools),52)
         self.assertEqual(sum(s['type']=='本科' for s in schools),25)
         self.assertEqual(sum(s['type']=='高职专科' for s in schools),27)
-        self.assertEqual(len(sources),67)
+        self.assertGreaterEqual(len(sources),67)
+        self.assertEqual(len({s['id'] for s in sources}),len(sources))
         self.assertEqual({s['name'] for s in schools},{s['school'] for s in sources if s['scope']=='school'})
         self.assertEqual(len({s['name'] for s in schools}),52)
+
+    def test_false_positive_regressions(self):
+        for title in [
+            '博士后科研流动站','福建师范大学教学科研岗位 引进人才申报表',
+            '2023年公开招聘工作人员国（境）外研究生主要课程比对表',
+            '福建省属单位引进高层次紧缺人才住房补助申领表',
+            '我校召开引进外籍优秀博士人才工作会',
+            '三明学院召开2026年新引进博士代表座谈会',
+            '福建师范大学实验幼儿园2026年秋季公开招聘劳务派遣工作人员方案',
+            '福建师范大学离退休工作办公室2026年招聘校内退休人员方案',
+            '2026年公开招聘考试安排通知',
+            '关于调整2026年公开招聘工作人员部分岗位招聘计划的公告',
+        ]:
+            with self.subTest(title=title):
+                self.assertFalse(recruitment_title(title))
+        self.assertTrue(recruitment_title('2026年公开招聘高层次人才方案（二）'))
+
+    def test_recent_alert_and_deadline(self):
+        from datetime import date
+        from monitor import recent_alert
+        today=date(2026,12,4)
+        base={'verified':True,'date':'2026-12-04','deadline':'2026-12-20'}
+        self.assertTrue(recent_alert(base,today,date(2026,12,1)))
+        for patch in [{'date':None},{'date':'2026-10-23'},{'date':'2026-12-05'},
+                      {'deadline':'2026-12-03'},{'verified':False}]:
+            self.assertFalse(recent_alert({**base,**patch},today,date(2026,12,1)))
+        self.assertEqual(extract_deadline('报名时间：2026年12月4日至12月20日。资格审查：2027年1月2日。','2026-12-04'),'2026-12-20')
+        self.assertIsNone(extract_deadline('报名自2026年12月4日开始。','2026-12-04'))
 
 if __name__=='__main__':unittest.main()

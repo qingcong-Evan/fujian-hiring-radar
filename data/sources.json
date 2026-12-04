@@ -668,5 +668,115 @@
     "scope": "school",
     "entry_kind": "supplement",
     "discover": true
+  },
+  {
+    "id": "fafu-hr",
+    "school": "福建农林大学",
+    "label": "福建农林大学 · 人事处",
+    "url": "https://rsc.fafu.edu.cn/main.htm",
+    "scope": "school",
+    "priority": 90,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "fjcpc-hr",
+    "school": "福建船政交通职业学院",
+    "label": "福建船政交通职业学院 · 人事处",
+    "url": "https://www.fjcpc.edu.cn/rsc/",
+    "scope": "school",
+    "priority": 90,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "fjpit-column",
+    "school": "福建信息职业技术学院",
+    "label": "福建信息职业技术学院 · 人才招聘栏目",
+    "url": "https://www.fjpit.edu.cn/4541/list.htm",
+    "scope": "school",
+    "priority": 90,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "fjtcm-join",
+    "school": "福建中医药大学",
+    "label": "福建中医药大学 · 人才招聘网",
+    "url": "https://join.fjtcm.edu.cn/rsfw/sys/zpglxt/login/index.do",
+    "scope": "school",
+    "priority": 90,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "mbu-hr",
+    "school": "闽北职业技术学院",
+    "label": "闽北职业技术学院 · 人才招聘栏目",
+    "url": "https://www.mbu.cn/rsc/list/239/1",
+    "scope": "school",
+    "priority": 90,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "mbu-home",
+    "school": "闽北职业技术学院",
+    "label": "闽北职业技术学院 · 人事处",
+    "url": "https://www.mbu.cn/rsc",
+    "scope": "school",
+    "priority": 90,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "fj-edu-alt",
+    "school": "省级招聘汇总",
+    "label": "省级招聘汇总 · 教育厅人事信息备用域名",
+    "url": "https://jyt.fujian.gov.cn/xxgk/rsxx/",
+    "scope": "province",
+    "priority": 20,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "fj-hr-high-alt",
+    "school": "省级招聘汇总",
+    "label": "省级招聘汇总 · 省人社厅高层次招聘备用域名",
+    "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "scope": "province",
+    "priority": 20,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "fj-hr-general-alt",
+    "school": "省级招聘汇总",
+    "label": "省级招聘汇总 · 省人社厅公开招聘备用域名",
+    "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/",
+    "scope": "province",
+    "priority": 20,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "fj-wlt-hr",
+    "school": "省级招聘汇总",
+    "label": "省级招聘汇总 · 文化和旅游厅人事信息",
+    "url": "https://wlt.fujian.gov.cn/zwgk/rsxx/",
+    "scope": "province",
+    "priority": 20,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "official_link_found; crawler_pending"
   }
 ]

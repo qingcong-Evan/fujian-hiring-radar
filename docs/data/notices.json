@@ -10,7 +10,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e899661b22a9578d67570c37",
@@ -23,20 +24,8 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "43283dce8f6dbcc273434306",
-    "school": "三明学院",
-    "title": "三明学院2026年公开招聘2名控制总量外工作人...",
-    "url": "https://www.smxy.cn/rsc/2026/1124/c1532a187779/page.htm",
-    "date": "2026-11-24",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "三明学院 · 人事/招聘栏目",
-    "source_url": "https://www.smxy.cn/rsc/main.psp",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "129134e484dfdaf342a48d20",
@@ -49,7 +38,8 @@
     "source_label": "闽江师范高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.fzmjtc.cn/mrsc/index/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "1107c30b201d651836ba064e",
@@ -62,20 +52,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "6ae26046a43feb754fd26f02",
-    "school": "厦门医学院",
-    "title": "厦门医学院及其附属医院简化程序公开招聘事业单位专业技术岗位人员公告（2026年11月）",
-    "url": "https://www.xmmc.edu.cn/rsc/info/1076/3053.htm",
-    "date": "2026-11-11",
-    "deadline": null,
-    "category": "教辅技术",
-    "source_label": "厦门医学院 · 人事/招聘栏目",
-    "source_url": "https://www.xmmc.edu.cn/rsc/zpxx.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "66d729fc6a514ac017203298",
@@ -88,33 +66,8 @@
     "source_label": "宁德师范学院 · 人事/招聘栏目",
     "source_url": "https://rsc.ndnu.edu.cn/rczp/rczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "0c8e6eba0f195cba43228cea",
-    "school": "福建商学院",
-    "title": "校领导与2026年省引进生座谈交流",
-    "url": "https://rsc.fjbu.edu.cn/info/1020/10872.htm",
-    "date": "2026-11-06",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建商学院 · 人事/招聘栏目",
-    "source_url": "https://rsc.fjbu.edu.cn/zpxx.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "dec3fd8bef68d173dba68134",
-    "school": "宁德师范学院",
-    "title": "2026-11-05 2026年宁德师范学院公开招聘高层次人才方案（二）",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202611/t20261105_7245418.htm",
-    "date": "2026-11-05",
-    "deadline": "2026-12-31",
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e234e3f71ca1b2b09be26967",
@@ -127,59 +80,8 @@
     "source_label": "三明学院 · 人事/招聘栏目",
     "source_url": "https://www.smxy.cn/rsc/main.psp",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "507b7763ab6a7f528bab6c30",
-    "school": "福建师范大学",
-    "title": "福建师范大学实验幼儿园2026年秋季公开招聘劳务派遣工作人员...",
-    "url": "https://rsc.fjnu.edu.cn/ef/1d/c9980a454429/page.htm",
-    "date": "2026-10-23",
-    "deadline": "2026-11-02",
-    "category": "教辅技术",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "19bafb98cd6aa6672143f224",
-    "school": "厦门理工学院",
-    "title": "厦门理工学院资产经营有限公司面向校内招聘工作人员公告",
-    "url": "https://rsc.xmut.edu.cn/info/1012/3188.htm",
-    "date": "2026-10-23",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "厦门理工学院 · 官网入口（待运行核验）",
-    "source_url": "https://www.xmut.edu.cn/",
-    "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "88d659166760f23ad2b0e61f",
-    "school": "福建师范大学",
-    "title": "2026-10-23 2026年秋季福建师范大学附属中学校园公开招聘教师方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261023_7239842.htm",
-    "date": "2026-10-23",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 招聘方案",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "de2774587ed62e214c82560d",
-    "school": "三明学院",
-    "title": "三明学院召开2026年新引进博士代表座谈会",
-    "url": "https://www.smxy.cn/2026/1023/c18a186696/page.htm",
-    "date": "2026-10-22",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "三明学院 · 人事/招聘栏目",
-    "source_url": "https://www.smxy.cn/rsc/main.psp",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "8220678e9845d74abded3836",
@@ -192,12 +94,13 @@
     "source_label": "武夷学院 · 人事/招聘栏目",
     "source_url": "https://www.wuyiu.edu.cn/rsc/3164/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "643b69b42d0889ebd53be61e",
     "school": "福建体育职业技术学院",
-    "title": "2026-10-19 关于调整2026年福建体育职业技术学院面向社会公开招聘工作人员部分岗位招聘计划的公告",
+    "title": "关于调整2026年福建体育职业技术学院面向社会公开招聘工作人员部分岗位招聘计划的公告",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202610/t20261019_7237800.htm",
     "date": "2026-10-19",
     "deadline": null,
@@ -205,7 +108,8 @@
     "source_label": "福建省人社厅 · 招聘方案",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "30dc7a060c387ae8d80cd000",
@@ -218,25 +122,13 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "cc7ed18c6aa68482232138eb",
-    "school": "三明学院",
-    "title": "关于公布2026年下半年三明学院公开招聘3名工作人员考试三明学院...",
-    "url": "https://www.smxy.cn/rsc/2026/1017/c1532a186531/page.htm",
-    "date": "2026-10-17",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "三明学院 · 人事/招聘栏目",
-    "source_url": "https://www.smxy.cn/rsc/main.psp",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "694daec141bcc9bf29e6dc21",
     "school": "福建技术师范学院",
-    "title": "2026-10-16 2026年福建技术师范学院公开招聘高层次人才方案（二）",
+    "title": "2026年福建技术师范学院公开招聘高层次人才方案（二）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261016_7237044.htm",
     "date": "2026-10-16",
     "deadline": "2026-12-31",
@@ -244,7 +136,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "1c37dd0e7bfc561c1817ca47",
@@ -257,25 +150,13 @@
     "source_label": "宁德师范学院 · 人事/招聘栏目",
     "source_url": "https://rsc.ndnu.edu.cn/rczp/rczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "7fe1d7d5cb03df6346a9bccf",
-    "school": "三明学院",
-    "title": "2026年下半年三明学院公开招聘3名工作人员考试三明学院考点资格...",
-    "url": "https://www.smxy.cn/rsc/2026/1011/c1532a186323/page.htm",
-    "date": "2026-10-11",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "三明学院 · 人事/招聘栏目",
-    "source_url": "https://www.smxy.cn/rsc/main.psp",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "b14c905b1a92caca25e09aeb",
     "school": "福建医科大学",
-    "title": "2026-10-10 2026年福建医科大学附属协和医院公开招聘博士学位人员方案",
+    "title": "2026年福建医科大学附属协和医院公开招聘博士学位人员方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202610/t20261010_7222850.htm",
     "date": "2026-10-10",
     "deadline": "2026-12-31",
@@ -283,7 +164,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f138fc85251f0ae089842bec",
@@ -296,7 +178,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "a83ae280c8cf1d49d821b293",
@@ -309,7 +192,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "20579940c5a88e690c030cce",
@@ -322,7 +206,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "882865416f31fc5895bc1e09",
@@ -335,7 +220,8 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "214299d7a73a4ca87a1f7a5e",
@@ -348,12 +234,13 @@
     "source_label": "三明学院 · 人事/招聘栏目",
     "source_url": "https://www.smxy.cn/rsc/main.psp",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "71b41e9acc5584877fa45c2d",
     "school": "福建中医药大学",
-    "title": "2026-09-28 2026年福建中医药大学附属第二人民医院招聘高层次人才方案（二）",
+    "title": "2026年福建中医药大学附属第二人民医院招聘高层次人才方案（二）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202609/t20260928_7219040.htm",
     "date": "2026-09-28",
     "deadline": "2026-12-31",
@@ -361,12 +248,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "26ac1e139f952a27f1d4f0da",
     "school": "福建体育职业技术学院",
-    "title": "2026-09-17 2026年福建体育职业技术学院面向社会公开招聘工作人员方案",
+    "title": "2026年福建体育职业技术学院面向社会公开招聘工作人员方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/202609/t20260917_7214858.htm",
     "date": "2026-09-17",
     "deadline": null,
@@ -374,7 +262,8 @@
     "source_label": "福建省人社厅 · 招聘方案",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f41096ab0e9675b71322c3a2",
@@ -387,7 +276,8 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "17ee217008ece66c6d64a400",
@@ -400,7 +290,8 @@
     "source_label": "泉州市人社局 · 事业单位招考",
     "source_url": "https://rsj.quanzhou.gov.cn/zwgk/zxdt/syzk/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "1443b7c986d7e5957a8fc590",
@@ -413,7 +304,22 @@
     "source_label": "福建省政府 · 事业单位人才招聘",
     "source_url": "https://www.fujian.gov.cn/zwgk/zdlyxxgk/jyxx/sydwrczp/",
     "source_priority": 15,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
+  },
+  {
+    "id": "1a81df301221d0fe50c8f0c5",
+    "school": "福建农林大学",
+    "title": "2026年福建农林大学公开招聘高层次专业技术人员和高水平运动员（体育教师）方案",
+    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202608/t20260819_7201496.htm",
+    "date": "2026-08-19",
+    "deadline": "2026-12-31",
+    "category": "教辅技术",
+    "source_label": "福建省人社厅 · 高层次人才招聘",
+    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "source_priority": 20,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "68df2487292433996900c271",
@@ -426,25 +332,13 @@
     "source_label": "福建省政府 · 事业单位人才招聘",
     "source_url": "https://www.fujian.gov.cn/zwgk/zdlyxxgk/jyxx/sydwrczp/",
     "source_priority": 15,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "1a81df301221d0fe50c8f0c5",
-    "school": "福建农林大学",
-    "title": "2026-08-19 2026年福建农林大学公开招聘高层次专业技术人员和高水平运动员（体育教师）方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202608/t20260819_7201496.htm",
-    "date": "2026-08-19",
-    "deadline": "2026-12-31",
-    "category": "教辅技术",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "45ab8b52ef25e6c24f997dc8",
     "school": "福建中医药大学",
-    "title": "2026-08-18 2026年福建中医药大学高层次人才招聘方案（二）",
+    "title": "2026年福建中医药大学高层次人才招聘方案（二）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202608/t20260818_7201045.htm",
     "date": "2026-08-18",
     "deadline": "2026-12-31",
@@ -452,7 +346,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "44290372d2521730ab6867d7",
@@ -465,7 +360,22 @@
     "source_label": "福建省政府 · 事业单位人才招聘",
     "source_url": "https://www.fujian.gov.cn/zwgk/zdlyxxgk/jyxx/sydwrczp/",
     "source_priority": 15,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
+  },
+  {
+    "id": "8c828bae0aa6a4b9283f897d",
+    "school": "福建医科大学",
+    "title": "2026年福建医科大学公开招聘高层次人才方案（二）",
+    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202608/t20260814_7200009.htm",
+    "date": "2026-08-14",
+    "deadline": "2026-12-31",
+    "category": "教师科研",
+    "source_label": "福建省人社厅 · 高层次人才招聘",
+    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "source_priority": 20,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "1265f08bf40c1367c4f20243",
@@ -478,25 +388,13 @@
     "source_label": "泉州市人社局 · 事业单位招考",
     "source_url": "https://rsj.quanzhou.gov.cn/zwgk/zxdt/syzk/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "8c828bae0aa6a4b9283f897d",
-    "school": "福建医科大学",
-    "title": "2026-08-14 2026年福建医科大学公开招聘高层次人才方案（二）",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202608/t20260814_7200009.htm",
-    "date": "2026-08-14",
-    "deadline": "2026-12-31",
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "8a731fb958cb91b0f5edae76",
     "school": "福建中医药大学",
-    "title": "2026-08-10 2026年福建中医药大学附属第三人民医院公开招聘高层次人才方案放宽医师岗位条件的公告",
+    "title": "2026年福建中医药大学附属第三人民医院公开招聘高层次人才方案放宽医师岗位条件的公告",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202608/t20260810_7197953.htm",
     "date": "2026-08-10",
     "deadline": null,
@@ -504,7 +402,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "762807ab34be9c7d19b5a4e6",
@@ -517,7 +416,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "752a5128eb53acb4d7579e13",
@@ -530,33 +430,8 @@
     "source_label": "泉州师范学院 · 人事/招聘栏目",
     "source_url": "https://www.qztc.edu.cn/rsc/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "7dd2c8bc60b5358b0eca7644",
-    "school": "泉州师范学院",
-    "title": "2026-08-04 2026年泉州师范学院公开招聘高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202608/t20260804_7195927.htm",
-    "date": "2026-08-04",
-    "deadline": "2026-12-31",
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "47efc85c074715912105c23f",
-    "school": "厦门大学",
-    "title": "关于厦门大学国家集成电路产教融合创新平台2026年工程技术系列专业技术中初级职务人员招聘资格...",
-    "url": "https://jobs.xmu.edu.cn/info/1026/23659.htm",
-    "date": "2026-07-28",
-    "deadline": null,
-    "category": "教辅技术",
-    "source_label": "厦门大学 · 人才招聘",
-    "source_url": "https://jobs.xmu.edu.cn/",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "9b7bf687b5e663dd2253efd2",
@@ -569,20 +444,22 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
-    "id": "0a844cdf178fac0dff87118b",
-    "school": "福建农业职业技术学院",
-    "title": "2026-07-17 2026年福建农业职业技术学院招聘总量控制高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202607/t20260717_7179177.htm",
-    "date": "2026-07-17",
-    "deadline": "2027-02-28",
+    "id": "0e3827712f0ad13ebe4c9ff2",
+    "school": "福建卫生职业技术学院",
+    "title": "关于2026年福建卫生职业技术学院招聘总量控制高层次人才方案补充公告",
+    "url": "https://www.fjwzy.cn/info/1015/32045.htm",
+    "date": "2026-07-08",
+    "deadline": null,
     "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "source_label": "福建卫生职业技术学院 · 人事招聘",
+    "source_url": "https://www.fjwzy.cn/xygg/rszp.htm",
+    "source_priority": 100,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "27d4cbe537054636079647de",
@@ -595,20 +472,8 @@
     "source_label": "湄洲湾职业技术学院 · 人事/招聘栏目",
     "source_url": "https://rsc.mzwu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "0e3827712f0ad13ebe4c9ff2",
-    "school": "福建卫生职业技术学院",
-    "title": "2026-07-08 关于《2026年福建卫生职业技术学院招聘总量控制高层次人才方案》补充公告",
-    "url": "https://www.fjwzy.cn/info/1015/32045.htm",
-    "date": "2026-07-08",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建卫生职业技术学院 · 人事招聘",
-    "source_url": "https://www.fjwzy.cn/xygg/rszp.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "d0a2ed9a09d1f058657b2498",
@@ -621,7 +486,8 @@
     "source_label": "武夷学院 · 人事/招聘栏目",
     "source_url": "https://www.wuyiu.edu.cn/rsc/3164/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "60da51169db59e3e4a9054e7",
@@ -634,7 +500,8 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "7b48a587770b55f67e592b84",
@@ -647,7 +514,8 @@
     "source_label": "泉州师范学院 · 人事/招聘栏目",
     "source_url": "https://www.qztc.edu.cn/rsc/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "0b9cf8cbc34e0e53eaa4558c",
@@ -660,20 +528,8 @@
     "source_label": "厦门医学院 · 人事/招聘栏目",
     "source_url": "https://www.xmmc.edu.cn/rsc/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "785490fcca975b2dbdcb4d2d",
-    "school": "闽南师范大学",
-    "title": "2026-06-30 2026年闽南师范大学面向具有突出贡献的运动员公开招聘体育教师方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202606/t20260630_7169727.htm",
-    "date": "2026-06-30",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "5e649e8b3948140122d177fc",
@@ -686,20 +542,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "0a35afeb689a9aaf3c3255da",
-    "school": "福建商学院",
-    "title": "我校召开教育科研类引进生座谈会",
-    "url": "https://www.fjbu.edu.cn/info/1026/64101.htm",
-    "date": "2026-06-18",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建商学院 · 人事/招聘栏目",
-    "source_url": "https://rsc.fjbu.edu.cn/zpxx.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "ae1a58e142df325d1feb12a6",
@@ -712,7 +556,8 @@
     "source_label": "福建理工大学 · 人才招聘",
     "source_url": "https://www.fjut.edu.cn/570/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "a01093864f134c57b91aa37d",
@@ -725,12 +570,13 @@
     "source_label": "宁德师范学院 · 人事/招聘栏目",
     "source_url": "https://rsc.ndnu.edu.cn/rczp/rczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "a726c3914b53e58798f3c340",
     "school": "福建商学院",
-    "title": "2026-06-03 2026年福建商学院公开招聘高层次人才方案",
+    "title": "2026年福建商学院公开招聘高层次人才方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202606/t20260603_7155556.htm",
     "date": "2026-06-03",
     "deadline": null,
@@ -738,7 +584,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "d06344e3e56cd5e857029f69",
@@ -751,33 +598,8 @@
     "source_label": "福建技术师范学院 · 人事处",
     "source_url": "https://rsc.fpnu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "97f1bc094338eeb52ce453ca",
-    "school": "福建技术师范学院",
-    "title": "2026-05-27 2026年福建技术师范学院公开招聘高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202605/t20260527_7153104.htm",
-    "date": "2026-05-27",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "f77013beb999e3514d1a2496",
-    "school": "福建林业职业技术学院",
-    "title": "关于公布2026年福建林业职业技术学院公开招聘总量控制工作人员试讲范围的公告",
-    "url": "https://www.fjlzy.com/rsc/info/1040/2102.htm",
-    "date": "2026-05-25",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建林业职业技术学院 · 人事/招聘栏目",
-    "source_url": "https://www.fjlzy.com/rsc/index/zpxx.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "277b9ee5eef00f7b9d9794ad",
@@ -790,7 +612,8 @@
     "source_label": "宁德师范学院 · 人事/招聘栏目",
     "source_url": "https://rsc.ndnu.edu.cn/rczp/rczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "b7699c49c0b1dac4dbca1898",
@@ -803,7 +626,8 @@
     "source_label": "闽江师范高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.fzmjtc.cn/mrsc/index/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "0c9c927351b220f1d8c87319",
@@ -816,7 +640,8 @@
     "source_label": "闽江师范高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.fzmjtc.cn/mrsc/index/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "6438726844f2ea8165187151",
@@ -829,7 +654,8 @@
     "source_label": "闽江师范高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.fzmjtc.cn/mrsc/index/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "bd7292257d3edb21db75504a",
@@ -842,7 +668,8 @@
     "source_label": "厦门医学院 · 人事/招聘栏目",
     "source_url": "https://www.xmmc.edu.cn/rsc/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "9af50c6b280b4d2012bc98ee",
@@ -855,7 +682,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "eae5c045c7fb2de8e8f378b3",
@@ -868,7 +696,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "90a04a48bf11d284e8d388d9",
@@ -881,7 +710,8 @@
     "source_label": "福建技术师范学院 · 人事处",
     "source_url": "https://rsc.fpnu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e47cf2a56c837c6fd3ce231a",
@@ -894,7 +724,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "13d2fe81a072c226ada77e97",
@@ -908,59 +739,8 @@
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
     "deadline_note": "招满即止，最终以官方公告为准",
-    "seeded_at": "2026-12-04"
-  },
-  {
-    "id": "7c63d30123d388e361c19ac0",
-    "school": "福建船政交通职业学院",
-    "title": "2026-05-12 2026年福建船政交通职业学院招聘总量控制高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202605/t20260512_7146972.htm",
-    "date": "2026-05-12",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "5a7c5885c9b0b23823af6151",
-    "school": "福建林业职业技术学院",
-    "title": "2026-05-12 2026年福建林业职业技术学院招聘总量控制高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202605/t20260512_7146977.htm",
-    "date": "2026-05-12",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "4bb80994ed9bcaf11a91035f",
-    "school": "福建卫生职业技术学院",
-    "title": "2026-05-12 2026年福建卫生职业技术学院招聘总量控制高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202605/t20260512_7147030.htm",
-    "date": "2026-05-12",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "f0289949f37032dec9c5e3f5",
-    "school": "福建农林大学",
-    "title": "2026-05-12 2026年福建农林大学高层次教学科研人员招聘方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202605/t20260512_7146924.htm",
-    "date": "2026-05-12",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "seeded_at": "2026-12-04",
+    "verified": false
   },
   {
     "id": "89cf13849368559fb0ed0568",
@@ -973,7 +753,8 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "6549837516d6e6bc30458bb1",
@@ -986,33 +767,8 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "c35d3b2f243fd912051e3120",
-    "school": "厦门医学院",
-    "title": "厦门医学院及其附属医院简化程序公开招聘事业单位专业技术岗位人员公告（…",
-    "url": "https://www.xmmc.edu.cn/rsc/info/1076/2930.htm",
-    "date": "2026-04-30",
-    "deadline": null,
-    "category": "教辅技术",
-    "source_label": "厦门医学院 · 人事/招聘栏目",
-    "source_url": "https://www.xmmc.edu.cn/rsc/zpxx.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "6a17a035b8150fb5b9a29bcb",
-    "school": "厦门医学院",
-    "title": "厦门医学院及其附属医院公开招聘普通高等院校2026届优秀毕业生（2025年10…",
-    "url": "https://www.xmmc.edu.cn/rsc/info/1076/2931.htm",
-    "date": "2026-04-30",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "厦门医学院 · 人事/招聘栏目",
-    "source_url": "https://www.xmmc.edu.cn/rsc/zpxx.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f6d9e82a49412c58624dbbe5",
@@ -1025,7 +781,8 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "9724f2441898310803528839",
@@ -1038,20 +795,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "e6c985ad2808381f219c9fba",
-    "school": "福建信息职业技术学院",
-    "title": "2026-04-13 2026年福建信息职业技术学院招聘总量控制高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202604/t20260413_7123618.htm",
-    "date": "2026-04-13",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f08e00ef7b5960ba7beb6d6a",
@@ -1064,7 +809,8 @@
     "source_label": "福建农业职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.fjny.edu.cn/rsc/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "7dc41922deb5555674b63f2e",
@@ -1077,25 +823,13 @@
     "source_label": "福建理工大学 · 人才招聘",
     "source_url": "https://www.fjut.edu.cn/570/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "abe81d0edaede7fdc5bd2229",
-    "school": "福建理工大学",
-    "title": "2026-03-30 福建理工大学2026年高层次人才招聘方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260330_7117134.htm",
-    "date": "2026-03-30",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "ec0afd9f5f1cc4187dc60a40",
     "school": "福建江夏学院",
-    "title": "2026-03-30 2026年福建江夏学院公开招聘博士高层次人才方案",
+    "title": "2026年福建江夏学院公开招聘博士高层次人才方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260330_7117115.htm",
     "date": "2026-03-30",
     "deadline": null,
@@ -1103,20 +837,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "6a6e456fc04c1c44e73a7251",
-    "school": "福建师范大学",
-    "title": "学校博士后科研流动站全部顺利通过2025年全国博士后科研流动站、工作站综合评估",
-    "url": "https://www.fjnu.edu.cn/ad/26/c13a437542/page.htm",
-    "date": "2026-03-27",
-    "deadline": null,
-    "category": "博士后",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "ec41945ad1cd80fbd1c855bd",
@@ -1129,7 +851,8 @@
     "source_label": "闽江师范高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.fzmjtc.cn/mrsc/index/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "8675a9d4548662b216fae075",
@@ -1142,20 +865,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "b009c22cb2d3b16f08622d99",
-    "school": "福建水利电力职业技术学院",
-    "title": "2026-03-25 2026年福建水利电力职业技术学院招聘总量控制高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260325_7115701.htm",
-    "date": "2026-03-25",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "8a5e98bbe067c4ee5767ceb1",
@@ -1168,7 +879,8 @@
     "source_label": "福建警察学院 · 人事/招聘栏目",
     "source_url": "https://www.fjpsc.edu.cn/index.php/home/cate/31",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f50167b9c8c73740146a2a38",
@@ -1181,7 +893,8 @@
     "source_label": "福建农业职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.fjny.edu.cn/rsc/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "45084f7ccc736f6e5b0d57cd",
@@ -1194,7 +907,22 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
+  },
+  {
+    "id": "5c42832a1e1ddc5f675e15b9",
+    "school": "福建卫生职业技术学院",
+    "title": "福建卫生职业技术学院2026年公开招聘总量控制工作人员方案",
+    "url": "https://www.fjwzy.cn/info/1015/31456.htm",
+    "date": "2026-03-19",
+    "deadline": null,
+    "category": "其他招聘",
+    "source_label": "福建卫生职业技术学院 · 人事招聘",
+    "source_url": "https://www.fjwzy.cn/xygg/rszp.htm",
+    "source_priority": 100,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "8601849076f7f7262bd0de4d",
@@ -1207,7 +935,8 @@
     "source_label": "宁德师范学院 · 人事/招聘栏目",
     "source_url": "https://rsc.ndnu.edu.cn/rczp/rczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "889e9da951f507c9009247ad",
@@ -1220,20 +949,8 @@
     "source_label": "福建江夏学院 · 人事通知",
     "source_url": "https://rsc.fjjxu.edu.cn/493/list.psp",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "41214c95aad5b6ab7085ee20",
-    "school": "省属事业单位统招（请查高校岗位表）",
-    "title": "2026年福建省省属事业单位公开招聘工作人员方案二",
-    "url": "https://jyt.fj.gov.cn/xxgk/rsxx/202603/t20260319_7113563.htm",
-    "date": "2026-03-19",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建省教育厅 · 人事信息",
-    "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "8741215cafd27e36ce4731cd",
@@ -1246,7 +963,22 @@
     "source_label": "福建林业职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.fjlzy.com/rsc/index/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
+  },
+  {
+    "id": "41214c95aad5b6ab7085ee20",
+    "school": "省属事业单位统招（请查高校岗位表）",
+    "title": "2026年福建省省属事业单位公开招聘工作人员方案二",
+    "url": "https://jyt.fj.gov.cn/xxgk/rsxx/202603/t20260319_7113563.htm",
+    "date": "2026-03-19",
+    "deadline": null,
+    "category": "其他招聘",
+    "source_label": "福建省教育厅 · 人事信息",
+    "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
+    "source_priority": 20,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "83124045563db29b4fa908ed",
@@ -1259,20 +991,8 @@
     "source_label": "福建江夏学院 · 人事通知",
     "source_url": "https://rsc.fjjxu.edu.cn/493/list.psp",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "5c42832a1e1ddc5f675e15b9",
-    "school": "福建卫生职业技术学院",
-    "title": "2026-03-19 福建卫生职业技术学院2026年公开招聘总量控制工作人员方案",
-    "url": "https://www.fjwzy.cn/info/1015/31456.htm",
-    "date": "2026-03-19",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建卫生职业技术学院 · 人事招聘",
-    "source_url": "https://www.fjwzy.cn/xygg/rszp.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f3849a5b266fda6bb212856e",
@@ -1285,25 +1005,13 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "042b7402495d6c2290cfd78a",
-    "school": "闽南师范大学",
-    "title": "2026-03-18 2026年闽南师范大学引进高层次人才招聘方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260318_7113003.htm",
-    "date": "2026-03-18",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f2e4805eb3ed771f172c88ee",
     "school": "三明学院",
-    "title": "2026-03-18 2026年三明学院公开招聘高层次人才方案",
+    "title": "2026年三明学院公开招聘高层次人才方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260318_7113020.htm",
     "date": "2026-03-18",
     "deadline": null,
@@ -1311,20 +1019,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "e6dcc58b4c711e72f4c8fa21",
-    "school": "福建卫生职业技术学院",
-    "title": "2026-03-17 关于2026年劳务派遣人员招聘考试及相关工作的通知",
-    "url": "https://www.fjwzy.cn/info/1015/31437.htm",
-    "date": "2026-03-17",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建卫生职业技术学院 · 人事招聘",
-    "source_url": "https://www.fjwzy.cn/xygg/rszp.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "fe442a581b5f87993c316e5b",
@@ -1337,7 +1033,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "54cc10309585b6e8ba5d1edb",
@@ -1350,20 +1047,8 @@
     "source_label": "宁德师范学院 · 人事/招聘栏目",
     "source_url": "https://rsc.ndnu.edu.cn/rczp/rczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "e4c4e16b0268a4a86b6e991c",
-    "school": "宁德师范学院",
-    "title": "2026-03-12 2026年宁德师范学院公开招聘博士高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260312_7108949.htm",
-    "date": "2026-03-12",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e184aab2282d327e1025498f",
@@ -1376,7 +1061,50 @@
     "source_label": "武夷学院 · 人事/招聘栏目",
     "source_url": "https://www.wuyiu.edu.cn/rsc/3164/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
+  },
+  {
+    "id": "075cfb69b55cd08d465293f1",
+    "school": "龙岩学院",
+    "title": "2026年龙岩学院公开招聘高层次人才方案",
+    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107572.htm",
+    "date": "2026-03-09",
+    "deadline": null,
+    "category": "教师科研",
+    "source_label": "福建省人社厅 · 高层次人才招聘",
+    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "source_priority": 20,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
+  },
+  {
+    "id": "f0368ac63f655dd86b8e4164",
+    "school": "福建警察学院",
+    "title": "2026年福建警察学院高层次人才招聘方案",
+    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107398.htm",
+    "date": "2026-03-09",
+    "deadline": null,
+    "category": "教师科研",
+    "source_label": "福建省人社厅 · 高层次人才招聘",
+    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "source_priority": 20,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
+  },
+  {
+    "id": "56b5394505d91e25a3bd6f21",
+    "school": "福建艺术职业学院",
+    "title": "2026年福建艺术职业学院公开招聘控制总量高层次人才和紧缺急需人才方案（一）",
+    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107774.htm",
+    "date": "2026-03-09",
+    "deadline": null,
+    "category": "教师科研",
+    "source_label": "福建省人社厅 · 高层次人才招聘",
+    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "source_priority": 20,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "4a1abdf26a6107911a1274f9",
@@ -1390,77 +1118,13 @@
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
     "deadline_note": "招满即止，最终以官方公告为准",
-    "seeded_at": "2026-12-04"
-  },
-  {
-    "id": "ad32c2605916376fe1a04ce6",
-    "school": "武夷学院",
-    "title": "2026-03-09 武夷学院2026年公开招聘总量控制高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107462.htm",
-    "date": "2026-03-09",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "075cfb69b55cd08d465293f1",
-    "school": "龙岩学院",
-    "title": "2026-03-09 2026年龙岩学院公开招聘高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107572.htm",
-    "date": "2026-03-09",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "f0368ac63f655dd86b8e4164",
-    "school": "福建警察学院",
-    "title": "2026-03-09 2026年福建警察学院高层次人才招聘方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107398.htm",
-    "date": "2026-03-09",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "56b5394505d91e25a3bd6f21",
-    "school": "福建艺术职业学院",
-    "title": "2026-03-09 2026年福建艺术职业学院公开招聘控制总量高层次人才和紧缺急需人才方案（一）",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107774.htm",
-    "date": "2026-03-09",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "9608c248878dcdaa93ffbcca",
-    "school": "福建师范大学",
-    "title": "2026-03-09 2026年福建师范大学高层次教学科研人员招聘方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107427.htm",
-    "date": "2026-03-09",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "seeded_at": "2026-12-04",
+    "verified": false
   },
   {
     "id": "69aa17df3991c3eed8a6c28d",
     "school": "福建师范大学",
-    "title": "2026-03-09 2026年福建师范大学面向具有突出贡献的运动员公开招聘体育教师方案",
+    "title": "2026年福建师范大学面向具有突出贡献的运动员公开招聘体育教师方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107439.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1468,12 +1132,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "6b767e40fafc0d74d2220709",
     "school": "福建师范大学",
-    "title": "2026-03-09 2026年福建师范大学招聘具有博士学位教学科研辅助岗位工作人员方案",
+    "title": "2026年福建师范大学招聘具有博士学位教学科研辅助岗位工作人员方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107432.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1481,12 +1146,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f2761d380155ee01a5a46d99",
     "school": "福建医科大学",
-    "title": "2026-03-09 2026年福建医科大学附属第二医院公开招聘高层次人才方案",
+    "title": "2026年福建医科大学附属第二医院公开招聘高层次人才方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107670.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1494,12 +1160,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e445618ef19114e58d1f4ce9",
     "school": "福建医科大学",
-    "title": "2026-03-09 2026年福建医科大学附属第一医院公开招聘高层次人才方案",
+    "title": "2026年福建医科大学附属第一医院公开招聘高层次人才方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107667.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1507,12 +1174,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "7e7f284b843d983c885f048b",
     "school": "福建医科大学",
-    "title": "2026-03-09 2026年福建医科大学附属口腔医院公开招聘高层次人才方案",
+    "title": "2026年福建医科大学附属口腔医院公开招聘高层次人才方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107673.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1520,12 +1188,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "2a3523a45a4a8da82686cb2a",
     "school": "福建医科大学",
-    "title": "2026-03-09 2026年福建医科大学附属协和医院公开招聘高层次人才方案（二）",
+    "title": "2026年福建医科大学附属协和医院公开招聘高层次人才方案（二）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107650.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1533,12 +1202,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "6c326d29047005a4de7f1073",
     "school": "福建医科大学",
-    "title": "2026-03-09 2026年福建医科大学附属协和医院公开招聘高层次人才方案（一）",
+    "title": "2026年福建医科大学附属协和医院公开招聘高层次人才方案（一）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107644.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1546,25 +1216,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "eb31b87a4bc4981244cd504e",
-    "school": "福建医科大学",
-    "title": "2026-03-09 2026年福建医科大学公开招聘高层次人才方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107615.htm",
-    "date": "2026-03-09",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "98eae4f2e20961d243789af3",
     "school": "福建医科大学",
-    "title": "2026-03-09 2026年福建医科大学公开招聘具有博士学位临床教学及科研人员方案",
+    "title": "2026年福建医科大学公开招聘具有博士学位临床教学及科研人员方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107618.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1572,12 +1230,13 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "9816cec427df9f286785a7b0",
     "school": "福州大学",
-    "title": "2026-03-09 2026年福州大学附属省立医院高层次人才招聘方案",
+    "title": "2026年福州大学附属省立医院高层次人才招聘方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107568.htm",
     "date": "2026-03-09",
     "deadline": null,
@@ -1585,7 +1244,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "55479bc3029f1bbbf4f0c14c",
@@ -1598,12 +1258,13 @@
     "source_label": "华侨大学 · 招聘岗位",
     "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "d8ba6c847f861fd201c1215b",
     "school": "福建卫生职业技术学院",
-    "title": "2026-03-05 2026年福建卫生职业技术学院公开招聘劳务派遣工作人员方案",
+    "title": "2026年福建卫生职业技术学院公开招聘劳务派遣工作人员方案",
     "url": "https://www.fjwzy.cn/info/1015/31404.htm",
     "date": "2026-03-05",
     "deadline": "2026-03-12",
@@ -1611,7 +1272,8 @@
     "source_label": "福建卫生职业技术学院 · 人事招聘",
     "source_url": "https://www.fjwzy.cn/xygg/rszp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "63873b4da93e7506b7877b4f",
@@ -1624,7 +1286,8 @@
     "source_label": "福州大学 · 最新招聘",
     "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "5465837da039dff52ab63f25",
@@ -1637,7 +1300,8 @@
     "source_label": "福州大学 · 最新招聘",
     "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "510f5d14e172a0843bda5cc1",
@@ -1651,25 +1315,13 @@
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
     "deadline_note": "招满即止，最终以官方公告为准",
-    "seeded_at": "2026-12-04"
-  },
-  {
-    "id": "9cca900463e2cd82d8f2f925",
-    "school": "福州大学",
-    "title": "2026-03-03 2026年福州大学高层次教学科研人员招聘方案",
-    "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260303_7104366.htm",
-    "date": "2026-03-03",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建省人社厅 · 高层次人才招聘",
-    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
-    "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "seeded_at": "2026-12-04",
+    "verified": false
   },
   {
     "id": "c1ea34467c8fc8cd3585cbcb",
     "school": "福州大学",
-    "title": "2026-03-03 2026年福州大学高层次专业技术人员招聘方案",
+    "title": "2026年福州大学高层次专业技术人员招聘方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260303_7104375.htm",
     "date": "2026-03-03",
     "deadline": null,
@@ -1677,7 +1329,8 @@
     "source_label": "福建省人社厅 · 高层次人才招聘",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "b797a4df6ffd3ca227657755",
@@ -1690,20 +1343,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "5f241da4925da43e23f7b881",
-    "school": "福建师范大学",
-    "title": "学校在2025年国家级、省级博士后资助项目中再创新绩",
-    "url": "https://www.fjnu.edu.cn/9e/1c/c13a433692/page.htm",
-    "date": "2026-01-01",
-    "deadline": null,
-    "category": "博士后",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "9a9391135bae98a07bad0f57",
@@ -1716,7 +1357,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "64063c9b0255d83c4e045150",
@@ -1729,7 +1371,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "44a4e1fe9d7038020546ecf3",
@@ -1742,7 +1385,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "331f92543d1bd26dee8bbe45",
@@ -1755,7 +1399,8 @@
     "source_label": "福州大学 · 最新招聘",
     "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e93ff047d0a594d07f16740c",
@@ -1768,7 +1413,8 @@
     "source_label": "福州大学 · 最新招聘",
     "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "8d99e947dcf7fb6d86b7bf6f",
@@ -1781,7 +1427,8 @@
     "source_label": "福建技术师范学院 · 人事处",
     "source_url": "https://rsc.fpnu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "5be4954ef2e85983ac7673e0",
@@ -1794,7 +1441,8 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "32a04a368486e22605a61bdc",
@@ -1807,7 +1455,8 @@
     "source_label": "福建警察学院 · 人事/招聘栏目",
     "source_url": "https://www.fjpsc.edu.cn/index.php/home/cate/31",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e38771e03654417f89c10b77",
@@ -1820,7 +1469,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "1d6d938b33dabecf1d0b7242",
@@ -1833,7 +1483,8 @@
     "source_label": "福州职业技术大学 · 人事/招聘栏目",
     "source_url": "https://www.fvti.cn/rsc/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "9d07cc8bdd32204dea9af640",
@@ -1846,7 +1497,8 @@
     "source_label": "福建警察学院 · 人事/招聘栏目",
     "source_url": "https://www.fjpsc.edu.cn/index.php/home/cate/31",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "555f0c94e3ef83a0986eb778",
@@ -1859,7 +1511,8 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e9cf8a4a983c537e122d9d04",
@@ -1872,7 +1525,8 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "7b3af881ecd21af3b1fade8d",
@@ -1885,7 +1539,8 @@
     "source_label": "厦门城市职业学院 · 信息公开招聘任免",
     "source_url": "https://xxgk.xmcu.edu.cn/xxgklm/rssz/zprm.htm",
     "source_priority": 80,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "3935d96cb2526873947764fc",
@@ -1898,7 +1553,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "ae97c474cff0be0db5e254a2",
@@ -1911,7 +1567,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "0f286485ab375c529fcdc519",
@@ -1924,7 +1581,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "475350a455ad5bd8e870a477",
@@ -1937,7 +1595,8 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "07e32f9cbfb3b0fe293b0881",
@@ -1950,7 +1609,8 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "bcc09f583750e5996b3dd8a6",
@@ -1963,7 +1623,8 @@
     "source_label": "福建技术师范学院 · 人事处",
     "source_url": "https://rsc.fpnu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "bc62a9dd71f8f61e2a284a9d",
@@ -1976,7 +1637,8 @@
     "source_label": "福建警察学院 · 人事/招聘栏目",
     "source_url": "https://www.fjpsc.edu.cn/index.php/home/cate/31",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "fc6fb10d6cad29cdda2dc22f",
@@ -1989,33 +1651,8 @@
     "source_label": "福建幼儿师范高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.fjys.edu.cn/rsc/174/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "75adf3d9d25d49aefba869aa",
-    "school": "福建生物工程职业技术学院",
-    "title": "福建生物工程职业技术学院2024年公开招聘工...",
-    "url": "https://www.fjvcb.cn/rsc/info/1013/1536.htm",
-    "date": "2024-05-16",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建生物工程职业技术学院 · 人事/招聘栏目",
-    "source_url": "https://www.fjvcb.cn/rsc/",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "402dce66c9a2321d326a2154",
-    "school": "福州职业技术大学",
-    "title": "福州职业技术学院 2024年公开招聘考试安排公告",
-    "url": "https://www.fvti.cn/rsc/2024/0913/c251a151463/page.htm",
-    "date": "2024-04-11",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福州职业技术大学 · 人事/招聘栏目",
-    "source_url": "https://www.fvti.cn/rsc/",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "cc94d15688afb4fda91bfadd",
@@ -2028,7 +1665,8 @@
     "source_label": "福建警察学院 · 人事/招聘栏目",
     "source_url": "https://www.fjpsc.edu.cn/index.php/home/cate/31",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "22695a5e1bccc45753d7f456",
@@ -2041,7 +1679,8 @@
     "source_label": "福州职业技术大学 · 人事/招聘栏目",
     "source_url": "https://www.fvti.cn/rsc/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "d0868695beb62f5d6b1fc326",
@@ -2054,25 +1693,13 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "fe92e9603b388150785fe15d",
-    "school": "福建幼儿师范高等专科学校",
-    "title": "2024年福建幼儿师范高等专科学校公开招聘附属幼儿园教师方案",
-    "url": "https://www.fjys.edu.cn/rsc/2024/0220/c174a40795/page.htm",
-    "date": "2024-02-20",
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建幼儿师范高等专科学校 · 人事/招聘栏目",
-    "source_url": "https://www.fjys.edu.cn/rsc/174/list.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e506fa7a0c0c6c8d3e84384e",
     "school": "厦门海洋职业技术学院",
-    "title": "2024-02-20 2024年厦门海洋职业技术学院专项公开招聘总量控制高层次人才方案",
+    "title": "2024年厦门海洋职业技术学院专项公开招聘总量控制高层次人才方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/202402/t20240220_6397450.htm",
     "date": "2024-02-20",
     "deadline": null,
@@ -2080,20 +1707,8 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "ef3e38ce4dbdf17561669d63",
-    "school": "漳州城市职业学院",
-    "title": "漳州城市职业学院赴武汉、长沙招聘博士人才",
-    "url": "https://rsc.zcvc.cn/info/1004/1376.htm",
-    "date": "2023-11-13",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "漳州城市职业学院 · 人事/招聘栏目",
-    "source_url": "https://rsc.zcvc.cn/zpxx/zpxx.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "0170b26614b329f3b1655ea2",
@@ -2106,20 +1721,8 @@
     "source_label": "武夷学院 · 人事/招聘栏目",
     "source_url": "https://www.wuyiu.edu.cn/rsc/3164/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "d6a62dcab8bff8894c652ca5",
-    "school": "福建农业职业技术学院",
-    "title": "福建农业职业技术学院公开招聘考试专业承诺书",
-    "url": "https://www.fjny.edu.cn/rsc/info/1071/1253.htm",
-    "date": "2023-08-02",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建农业职业技术学院 · 人事/招聘栏目",
-    "source_url": "https://www.fjny.edu.cn/rsc/tzgg.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "d23135055c5c24e7d548a0cf",
@@ -2132,20 +1735,8 @@
     "source_label": "厦门城市职业学院 · 信息公开招聘任免",
     "source_url": "https://xxgk.xmcu.edu.cn/xxgklm/rssz/zprm.htm",
     "source_priority": 80,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "448c4827965c2c2f1ccf2586",
-    "school": "福建商学院",
-    "title": "关于公布福建商学院2023年招聘编外聘用制储备人才试讲教材的通知",
-    "url": "https://rsc.fjbu.edu.cn/info/1004/9462.htm",
-    "date": "2023-05-12",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建商学院 · 人事/招聘栏目",
-    "source_url": "https://rsc.fjbu.edu.cn/zpxx.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "26e74d75e25d1f2c4e07eff2",
@@ -2158,7 +1749,8 @@
     "source_label": "武夷学院 · 人事/招聘栏目",
     "source_url": "https://www.wuyiu.edu.cn/rsc/3164/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "325316c912ae424fa65e60f4",
@@ -2171,7 +1763,8 @@
     "source_label": "福州职业技术大学 · 人事/招聘栏目",
     "source_url": "https://www.fvti.cn/rsc/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "6347ac5a0727a7b2584460fb",
@@ -2184,7 +1777,8 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "3c36f963206a2c08a164b080",
@@ -2197,7 +1791,8 @@
     "source_label": "福建商学院 · 人事/招聘栏目",
     "source_url": "https://rsc.fjbu.edu.cn/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "343a10521d411174ecf9d106",
@@ -2210,7 +1805,8 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "f0205d7a479cf0a4a103d51d",
@@ -2223,7 +1819,8 @@
     "source_label": "福建商学院 · 人事/招聘栏目",
     "source_url": "https://rsc.fjbu.edu.cn/zpxx.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "09d0c15d8d8e51b6d5e74c7f",
@@ -2236,7 +1833,8 @@
     "source_label": "闽南师范大学 · 通知公告",
     "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "c28203ef57ef04cb7075812a",
@@ -2249,12 +1847,13 @@
     "source_label": "三明学院 · 人事/招聘栏目",
     "source_url": "https://www.smxy.cn/rsc/main.psp",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "c9a594c796b15561dd4d8633",
     "school": "福建生物工程职业技术学院",
-    "title": "福建生物工程职业技术学院关于印发《高层次人才引进与管理办法（修订）》的通知",
+    "title": "福建生物工程职业技术学院关于印发高层次人才引进与管理办法（修订）的通知",
     "url": "https://www.fjvcb.cn/rsc/info/1014/1374.htm",
     "date": "2020-12-21",
     "deadline": null,
@@ -2262,7 +1861,8 @@
     "source_label": "福建生物工程职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.fjvcb.cn/rsc/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "94bc1277646d30426833b2ee",
@@ -2275,7 +1875,8 @@
     "source_label": "三明学院 · 人事/招聘栏目",
     "source_url": "https://www.smxy.cn/rsc/main.psp",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "1196c7c301e8a047c4c7f4a2",
@@ -2288,7 +1889,8 @@
     "source_label": "三明学院 · 人事/招聘栏目",
     "source_url": "https://www.smxy.cn/rsc/main.psp",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "9e03811776975268e4f93046",
@@ -2301,20 +1903,8 @@
     "source_label": "三明学院 · 人事/招聘栏目",
     "source_url": "https://www.smxy.cn/rsc/main.psp",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "12c0406fd4540ae4809a31aa",
-    "school": "三明学院",
-    "title": "三明学院科研类引进生需求及政策",
-    "url": "https://www.smxy.cn/rsc/2017/1028/c1549a58484/page.htm",
-    "date": "2017-10-28",
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "三明学院 · 人事/招聘栏目",
-    "source_url": "https://www.smxy.cn/rsc/main.psp",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "27d643f3658853a30cc946cb",
@@ -2327,12 +1917,13 @@
     "source_label": "厦门大学 · 人才招聘",
     "source_url": "https://jobs.xmu.edu.cn/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "ef7cb951b100816c56097a09",
     "school": "福建医科大学",
-    "title": "2016-12-02 2016年福建医科大学附属协和医院招聘方案（六）延长报名时间的通知",
+    "title": "2016年福建医科大学附属协和医院招聘方案（六）延长报名时间的通知",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201612/t20161202_927906.htm",
     "date": "2016-12-02",
     "deadline": null,
@@ -2340,12 +1931,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "56b755bf8ad8533dcec32a87",
     "school": "福建中医药大学",
-    "title": "2016-11-10 2016年福建中医药大学附属人民医院招聘工作人员方案（三）部分岗位减少拟招聘人数公告",
+    "title": "2016年福建中医药大学附属人民医院招聘工作人员方案（三）部分岗位减少拟招聘人数公告",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201611/t20161110_927900.htm",
     "date": "2016-11-10",
     "deadline": null,
@@ -2353,12 +1945,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "b6065c1233b67a7098ac7c21",
     "school": "福建中医药大学",
-    "title": "2016-10-26 2016年福建中医药大学附属第三人民医院招聘工作人员方案（六）",
+    "title": "2016年福建中医药大学附属第三人民医院招聘工作人员方案（六）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201610/t20161026_927894.htm",
     "date": "2016-10-26",
     "deadline": null,
@@ -2366,12 +1959,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "4ee5b62aaec13a1ac40bc6a4",
     "school": "福建医科大学",
-    "title": "2016-10-24 2016年福建医科大学附属第一医院招聘工作人员方案（五）",
+    "title": "2016年福建医科大学附属第一医院招聘工作人员方案（五）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201610/t20161024_927892.htm",
     "date": "2016-10-24",
     "deadline": null,
@@ -2379,12 +1973,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "99937a46f737742fcaead8e9",
     "school": "福建农林大学",
-    "title": "2016-10-24 2016年福建农林大学招聘博士后、博士学位教学科研人员信息",
+    "title": "2016年福建农林大学招聘博士后、博士学位教学科研人员信息",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201610/t20161024_927889.htm",
     "date": "2016-10-24",
     "deadline": null,
@@ -2392,12 +1987,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "d72018e8a63df30c864836af",
     "school": "福建医科大学",
-    "title": "2016-10-14 2016年福建医科大学附属协和医院招聘工作人员方案（六）",
+    "title": "2016年福建医科大学附属协和医院招聘工作人员方案（六）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201610/t20161014_927888.htm",
     "date": "2016-10-14",
     "deadline": null,
@@ -2405,12 +2001,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "aff96229313023284eb8d2c5",
     "school": "福建艺术职业学院",
-    "title": "2016-10-11 2016年福建艺术职业学院公开招聘工作人员方案",
+    "title": "2016年福建艺术职业学院公开招聘工作人员方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201610/t20161011_927885.htm",
     "date": "2016-10-11",
     "deadline": null,
@@ -2418,12 +2015,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "61928de657ce0343a695a5c5",
     "school": "福建中医药大学",
-    "title": "2016-10-10 2016年福建中医药大学公开招聘方案(二)",
+    "title": "2016年福建中医药大学公开招聘方案(二)",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201610/t20161010_927880.htm",
     "date": "2016-10-10",
     "deadline": null,
@@ -2431,12 +2029,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "4b0e9cbdf37e44611e664c8f",
     "school": "福建中医药大学",
-    "title": "2016-09-27 2016年福建中医药大学附属人民医院招聘工作人员方案（三）部分岗位延长报名时间的公告",
+    "title": "2016年福建中医药大学附属人民医院招聘工作人员方案（三）部分岗位延长报名时间的公告",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201609/t20160927_927875.htm",
     "date": "2016-09-27",
     "deadline": null,
@@ -2444,12 +2043,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "66c709a0bde3f01c6b79b6d8",
     "school": "福建江夏学院",
-    "title": "2016-09-13 2016年福建江夏学院公开招聘教师及教辅人员工作方案（二）",
+    "title": "2016年福建江夏学院公开招聘教师及教辅人员工作方案（二）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201609/t20160913_927872.htm",
     "date": "2016-09-13",
     "deadline": null,
@@ -2457,12 +2057,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "ccccfc6c74146dd14ff2102b",
     "school": "福建师范大学",
-    "title": "2016-09-02 2016年福建师范大学音乐学院公开招聘教师方案",
+    "title": "2016年福建师范大学音乐学院公开招聘教师方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201609/t20160902_927868.htm",
     "date": "2016-09-02",
     "deadline": null,
@@ -2470,12 +2071,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "2436c509c5b1c612fe592adb",
     "school": "闽江师范高等专科学校",
-    "title": "2016-08-23 闽江师范高等专科学校附属实验小学、幼儿园拟招聘18名教师的公告",
+    "title": "闽江师范高等专科学校附属实验小学、幼儿园拟招聘18名教师的公告",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201608/t20160823_927858.htm",
     "date": "2016-08-23",
     "deadline": null,
@@ -2483,12 +2085,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "beeef79f5e0c8cb079a56ae6",
     "school": "福建中医药大学",
-    "title": "2016-08-23 2016年福建中医药大学附属第三人民医院招聘工作人员方案（五）",
+    "title": "2016年福建中医药大学附属第三人民医院招聘工作人员方案（五）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201608/t20160823_927861.htm",
     "date": "2016-08-23",
     "deadline": null,
@@ -2496,12 +2099,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "463502359f2f86c102d13bfa",
     "school": "福建中医药大学",
-    "title": "2016-08-23 2016年福建中医药大学附属康复医院招聘方案（五）",
+    "title": "2016年福建中医药大学附属康复医院招聘方案（五）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201608/t20160823_927859.htm",
     "date": "2016-08-23",
     "deadline": null,
@@ -2509,12 +2113,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "a1c3d5a1f946eb719794abf9",
     "school": "福建中医药大学",
-    "title": "2016-08-23 2016年福建中医药大学附属人民医院招聘工作人员方案（三）",
+    "title": "2016年福建中医药大学附属人民医院招聘工作人员方案（三）",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201608/t20160823_927860.htm",
     "date": "2016-08-23",
     "deadline": null,
@@ -2522,12 +2127,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "2150a3816c4293e59c0364e5",
     "school": "福建信息职业技术学院",
-    "title": "2016-08-20 关于2016年福建信息职业技术学院招聘方案中部分岗位延长报名时间的公告",
+    "title": "关于2016年福建信息职业技术学院招聘方案中部分岗位延长报名时间的公告",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201608/t20160820_927856.htm",
     "date": "2016-08-20",
     "deadline": null,
@@ -2535,12 +2141,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "46dc552bc33862c1d118af4a",
     "school": "福州大学",
-    "title": "2016-08-20 2016年福州大学公开招聘工作人员方案（一）、（二）部分岗位减少拟招聘人数公告",
+    "title": "2016年福州大学公开招聘工作人员方案（一）、（二）部分岗位减少拟招聘人数公告",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201608/t20160820_927857.htm",
     "date": "2016-08-20",
     "deadline": null,
@@ -2548,12 +2155,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "36b144112d20db30e5100381",
     "school": "福建体育职业技术学院",
-    "title": "2016-08-17 福建体育职业技术学院关于招聘方案中部分岗位延长报名时间的公告",
+    "title": "福建体育职业技术学院关于招聘方案中部分岗位延长报名时间的公告",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201608/t20160817_927854.htm",
     "date": "2016-08-17",
     "deadline": null,
@@ -2561,12 +2169,13 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "b6f9cb1710c8c19d9eece6f1",
     "school": "福建船政交通职业学院",
-    "title": "2016-08-15 福建船政交通职业学院专项公开招聘高层次工作人员方案",
+    "title": "福建船政交通职业学院专项公开招聘高层次工作人员方案",
     "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/201608/t20160815_927853.htm",
     "date": "2016-08-15",
     "deadline": null,
@@ -2574,20 +2183,8 @@
     "source_label": "福建省人社厅 · 事业单位招聘信息",
     "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
     "source_priority": 20,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "9a1616066fd30f33c9ffbf91",
-    "school": "福建师范大学",
-    "title": "福建省属单位引进高层次紧缺人才住房补助申领表",
-    "url": "https://rsc.fjnu.edu.cn/de/89/c10044a188041/page.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "e1ca09c7a91829d2946705ee",
@@ -2600,46 +2197,8 @@
     "source_label": "福建幼儿师范高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.fjys.edu.cn/rsc/174/list.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "411cbe88f8a334e25b6c9dca",
-    "school": "福建师范大学",
-    "title": "福建师范大学离退休工作办公室2026年招聘校内退休人员方案",
-    "url": "https://rsc.fjnu.edu.cn/dd/a9/c9980a449961/page.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "67b08097aeb9e7d5595080b4",
-    "school": "福建师范大学",
-    "title": "福建师范大学教学科研岗位 引进人才申报表",
-    "url": "https://rsc.fjnu.edu.cn/cf/38/c10044a446264/page.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "722f4088b0ea41fc8f5a0c95",
-    "school": "福建师范大学",
-    "title": "福建师范大学实验幼儿园2026年秋季公开招聘劳务派遣工作人员方案",
-    "url": "https://rsc.fjnu.edu.cn/ef/1d/c9980a454429/page.htm",
-    "date": null,
-    "deadline": "2026-11-02",
-    "category": "教辅技术",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "2142b51fb4ecceba2d163cf8",
@@ -2652,59 +2211,8 @@
     "source_label": "福建医科大学 · 官网入口（待运行核验）",
     "source_url": "https://www.fjmu.edu.cn/",
     "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "202503f303c09106078a1422",
-    "school": "闽南师范大学",
-    "title": "教师工作部（人事处、离退休干部管理处）面向2026届毕业生公开招聘管理助理公告",
-    "url": "https://rsc.mnnu.edu.cn/info/1005/5605.htm",
-    "date": null,
-    "deadline": "2026-06-12",
-    "category": "行政管理",
-    "source_label": "闽南师范大学 · 通知公告",
-    "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "6478d8587b7901f7bd618e00",
-    "school": "厦门理工学院",
-    "title": "招聘信息 Openings",
-    "url": "https://rsc.xmut.edu.cn/rczp/zpxx.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "厦门理工学院 · 官网入口（待运行核验）",
-    "source_url": "https://www.xmut.edu.cn/",
-    "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "37520fefa8cb8037a5972281",
-    "school": "闽南师范大学",
-    "title": "我校召开引进外籍优秀博士人才工作会",
-    "url": "https://rsc.mnnu.edu.cn/info/1005/5265.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "闽南师范大学 · 通知公告",
-    "source_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "50806f2e6d4b133ba8bbca5f",
-    "school": "厦门理工学院",
-    "title": "引进政策 Talent Policies",
-    "url": "https://rsc.xmut.edu.cn/gzzd/yjzc.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "厦门理工学院 · 官网入口（待运行核验）",
-    "source_url": "https://www.xmut.edu.cn/",
-    "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "b5074fbe828d98238a805bde",
@@ -2717,7 +2225,8 @@
     "source_label": "厦门海洋职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.xmoc.edu.cn/szdw/rczp/gkzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "43fe018b170b0cc89e72487a",
@@ -2730,7 +2239,8 @@
     "source_label": "厦门理工学院 · 官网入口（待运行核验）",
     "source_url": "https://www.xmut.edu.cn/",
     "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "05655ceecb60600a9cb0aca5",
@@ -2743,7 +2253,8 @@
     "source_label": "厦门理工学院 · 官网入口（待运行核验）",
     "source_url": "https://www.xmut.edu.cn/",
     "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "b4dfaf01beba0f7bdaaf7f6d",
@@ -2756,98 +2267,8 @@
     "source_label": "厦门海洋职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.xmoc.edu.cn/szdw/rczp/gkzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "bf8aaa2e1499308c4b6710e1",
-    "school": "福州大学",
-    "title": "博士后综合管理办公室",
-    "url": "https://rsc.fzu.edu.cn/xiaowai/lxwm/bshzhglbgs.htm",
-    "date": null,
-    "deadline": null,
-    "category": "博士后",
-    "source_label": "福州大学 · 最新招聘",
-    "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "a2b6f4122e6af2d55308427c",
-    "school": "福建师范大学",
-    "title": "博士后科研流动站",
-    "url": "http://postdoctor.fjnu.edu.cn/",
-    "date": null,
-    "deadline": null,
-    "category": "博士后",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "ef1ba24903c83323198a9eac",
-    "school": "华侨大学",
-    "title": "华侨大学人才招聘网'",
-    "url": "https://jobs.hqu.edu.cn/index.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "华侨大学 · 招聘岗位",
-    "source_url": "https://jobs.hqu.edu.cn/zpgw.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "f1312f0c6c02b3cc2e8c66af",
-    "school": "福建幼儿师范高等专科学校",
-    "title": "关于《2026年福建省省属事业单位公开招聘工...",
-    "url": "https://www.fjys.edu.cn/rsc/2026/0731/c180a101894/page.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建幼儿师范高等专科学校 · 人事/招聘栏目",
-    "source_url": "https://www.fjys.edu.cn/rsc/174/list.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "831c49c70949374649afc18f",
-    "school": "泉州医学高等专科学校",
-    "title": "人才招聘 查看更多 +",
-    "url": "https://www.qzmc.edu.cn/node_100558.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "泉州医学高等专科学校 · 人事/招聘栏目",
-    "source_url": "https://www.qzmc.edu.cn/node_100293.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "6587123d754c4872edc6bf9e",
-    "school": "厦门理工学院",
-    "title": "人才招聘 Talent Recruitment",
-    "url": "https://rsc.xmut.edu.cn/tzgg/rczp.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "厦门理工学院 · 官网入口（待运行核验）",
-    "source_url": "https://www.xmut.edu.cn/",
-    "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "348b9ba175996e267f64b7c2",
-    "school": "厦门理工学院",
-    "title": "人才招聘 Recruitment",
-    "url": "https://rsc.xmut.edu.cn/rczp.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "厦门理工学院 · 官网入口（待运行核验）",
-    "source_url": "https://www.xmut.edu.cn/",
-    "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "9ec2552bd387ef535a9afbb0",
@@ -2860,20 +2281,8 @@
     "source_label": "厦门海洋职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.xmoc.edu.cn/szdw/rczp/gkzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "2a73a0a34720b235566fbd83",
-    "school": "厦门海洋职业技术学院",
-    "title": "2027年厦门海洋职业技术学院全职聘用台湾地区优秀人才招聘方案",
-    "url": "https://www.xmoc.edu.cn/info/1967/77651.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "厦门海洋职业技术学院 · 人事/招聘栏目",
-    "source_url": "https://www.xmoc.edu.cn/szdw/rczp/gkzp.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "520af29942ebf90928c90df4",
@@ -2886,7 +2295,8 @@
     "source_label": "莆田学院 · 人事/招聘栏目",
     "source_url": "https://www.ptu.edu.cn/rsc/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "b8d3152aea77b63d661dae6e",
@@ -2899,46 +2309,8 @@
     "source_label": "莆田学院 · 人事/招聘栏目",
     "source_url": "https://www.ptu.edu.cn/rsc/",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "2444fed81c7efa94f3bc7543",
-    "school": "莆田学院",
-    "title": "2026年莆田学院公开招聘博士高层次人才...",
-    "url": "https://www.ptu.edu.cn/rsc/info/1155/7985.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "莆田学院 · 人事/招聘栏目",
-    "source_url": "https://www.ptu.edu.cn/rsc/",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "4b68123b69973d0c431f71ec",
-    "school": "莆田学院",
-    "title": "2026年莆田学院全职聘用台湾博士招聘启...",
-    "url": "https://www.ptu.edu.cn/rsc/info/1152/7474.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "莆田学院 · 人事/招聘栏目",
-    "source_url": "https://www.ptu.edu.cn/rsc/",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "37912576d9575c78ce2162d2",
-    "school": "福建幼儿师范高等专科学校",
-    "title": "2026年福建幼儿师范高等专科学校公开招聘工...",
-    "url": "https://www.fjys.edu.cn/rsc/2026/0515/c180a101277/page.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建幼儿师范高等专科学校 · 人事/招聘栏目",
-    "source_url": "https://www.fjys.edu.cn/rsc/174/list.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "d0b28f2e52a75c33e704933f",
@@ -2951,7 +2323,8 @@
     "source_label": "福建医科大学 · 官网入口（待运行核验）",
     "source_url": "https://www.fjmu.edu.cn/",
     "source_priority": 70,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "79aa87786dfc9c21b1b809c9",
@@ -2964,33 +2337,8 @@
     "source_label": "厦门海洋职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.xmoc.edu.cn/szdw/rczp/gkzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "b131e9dde4a51c6d0bf0a765",
-    "school": "莆田学院",
-    "title": "2025年莆田学院公开招聘图书专技人员启...",
-    "url": "https://www.ptu.edu.cn/rsc/info/1152/5074.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "莆田学院 · 人事/招聘栏目",
-    "source_url": "https://www.ptu.edu.cn/rsc/",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "0297cc8b6dac913f676a02ab",
-    "school": "莆田学院",
-    "title": "2025年莆田学院公开招聘博士高层次人才...",
-    "url": "https://www.ptu.edu.cn/rsc/info/1152/5364.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "莆田学院 · 人事/招聘栏目",
-    "source_url": "https://www.ptu.edu.cn/rsc/",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "c613915965d376e0bdd24eb5",
@@ -3003,20 +2351,8 @@
     "source_label": "厦门海洋职业技术学院 · 人事/招聘栏目",
     "source_url": "https://www.xmoc.edu.cn/szdw/rczp/gkzp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "2b4155bc93b45636c3890edd",
-    "school": "福建幼儿师范高等专科学校",
-    "title": "2024年福建幼儿师范高等专科学校公开招聘编...",
-    "url": "https://www.fjys.edu.cn/rsc/2024/0921/c174a72290/page.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建幼儿师范高等专科学校 · 人事/招聘栏目",
-    "source_url": "https://www.fjys.edu.cn/rsc/174/list.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "4eadf1ad1d0f2d0787d460f4",
@@ -3029,7 +2365,8 @@
     "source_label": "泉州医学高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.qzmc.edu.cn/node_100293.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "7722b7e46cecf357bbc15700",
@@ -3042,20 +2379,8 @@
     "source_label": "泉州医学高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.qzmc.edu.cn/node_100293.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "494e4b3ff3c1c1c3c68ecfdf",
-    "school": "福建师范大学",
-    "title": "2023年公开招聘工作人员国（境）外研究生主要课程比对表",
-    "url": "https://rsc.fjnu.edu.cn/bf/ce/c10044a376782/page.htm",
-    "date": null,
-    "deadline": null,
-    "category": "其他招聘",
-    "source_label": "福建师范大学 · 人事处",
-    "source_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "d7a09b3de7545577cfedadec",
@@ -3068,7 +2393,8 @@
     "source_label": "泉州医学高等专科学校 · 人事/招聘栏目",
     "source_url": "https://www.qzmc.edu.cn/node_100293.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "adee8b3b75e6673b122b5fbb",
@@ -3081,7 +2407,8 @@
     "source_label": "集美大学 · 高层次人才招聘",
     "source_url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "7c43cf9cf71e45fc99f2b637",
@@ -3094,7 +2421,8 @@
     "source_label": "集美大学 · 高层次人才招聘",
     "source_url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   },
   {
     "id": "3f19e92f47833ee3b9abedf5",
@@ -3107,32 +2435,7 @@
     "source_label": "集美大学 · 高层次人才招聘",
     "source_url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
     "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "8b7629f20cbbc44cd2d96788",
-    "school": "集美大学",
-    "title": "02-24 2026 集美大学人才引进申报表（2026版填写模板）",
-    "url": "http://rsc.jmu.edu.cn/info/1311/9067.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "集美大学 · 高层次人才招聘",
-    "source_url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
-  },
-  {
-    "id": "cc3203e621425e08b5c456c9",
-    "school": "集美大学",
-    "title": "02-24 2026 集美大学人才引进申报表",
-    "url": "http://rsc.jmu.edu.cn/info/1311/8987.htm",
-    "date": null,
-    "deadline": null,
-    "category": "教师科研",
-    "source_label": "集美大学 · 高层次人才招聘",
-    "source_url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
-    "source_priority": 100,
-    "deadline_note": "截止时间请以公告正文为准"
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": false
   }
 ]
