@@ -84,4 +84,18 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(extract_deadline('报名时间：2026年12月4日至12月20日。资格审查：2027年1月2日。','2026-12-04'),'2026-12-20')
         self.assertIsNone(extract_deadline('报名自2026年12月4日开始。','2026-12-04'))
 
+    def test_network_error_classification(self):
+        import requests
+        from monitor import network_error, allowed_source_site
+        self.assertEqual(network_error(requests.exceptions.SSLError('handshake failure'))['kind'],'tls')
+        self.assertEqual(network_error(requests.exceptions.ConnectionError('NameResolutionError getaddrinfo'))['kind'],'dns')
+        self.assertEqual(network_error(requests.exceptions.ConnectTimeout('timed out'))['kind'],'timeout')
+        self.assertEqual(network_error(requests.exceptions.ConnectionError('too many 504 error responses'))['kind'],'http_gateway')
+        response=requests.Response()
+        response.status_code=404
+        self.assertEqual(network_error(requests.exceptions.HTTPError('404',response=response))['kind'],'http_missing')
+        source={'url':'https://www.mxdx.net/','official_domains':['mxzy.edu.cn','mxdx.net']}
+        self.assertTrue(allowed_source_site(source,'https://www.mxzy.edu.cn/'))
+        self.assertFalse(allowed_source_site(source,'https://mxzy.edu.cn.example.com/'))
+
 if __name__=='__main__':unittest.main()

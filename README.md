@@ -70,3 +70,8 @@ python -m http.server 8000 -d docs
 - 福建省教育厅人事信息：https://jyt.fj.gov.cn/xxgk/rsxx/index.htm
 
 这些高校名单整理页不是政府官网原始数据源，**正式办学属性与学校更名应以教育部当年公开名单为准**。
+
+
+## 网络排查与国内对照
+
+监测状态记录 DNS、TCP、TLS、HTTP 错误分类；探测为直连，不代表使用代理的 HTTP 请求路径。保留 TLS 证书校验，不绕过访问控制。新增校方与地方政府入口是补充来源，不代表已在 Actions 验证成功。国内电脑安装依赖后可运行 `python scripts/network_probe.py`（仅检查上次失败入口），或 `python scripts/network_probe.py --all`；只输出 JSONL，不修改公告、不发送通知。对照同一 URL 的 Actions 诊断，确认 DNS、TCP 或 TLS 差异。当前没有配置国内自托管 runner。

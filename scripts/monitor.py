@@ -13,6 +13,8 @@ import json
 import os
 import re
 import sys
+import socket
+import ssl
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -265,12 +267,12 @@ def parse_listing(html, base_url, source, school_names):
         eligible_titles = [t for t in titles if recruitment_title(t)]
         if not eligible_titles: continue
         title = canonical_title(max(eligible_titles, key=len))
-        url = normalized_url(urljoin(base_url, a.get('href', '')))
+        url = normalized_url(urljoin(base_url, a.get('href', '').strip()))
         if not url or not valid_article_url(url) or url == normalized_url(base_url) or url in seen: continue
         # Prevent external student job boards and advertising links from being treated as sources.
         source_domain = (urlparse(base_url).hostname or '').lower()
         target_domain = (urlparse(url).hostname or '').lower()
-        if target_domain != source_domain and not target_domain.endswith('.'+source_domain) and not same_site(base_url,url):
+        if target_domain != source_domain and not target_domain.endswith('.'+source_domain) and not same_site(base_url,url) and not allowed_source_site(source,url):
             continue
         school = identify_school(title, source, school_names)
         if not school: continue
@@ -372,12 +374,75 @@ def discover_links(html, base):
     results = []
     for a in BeautifulSoup(html, 'html.parser').select('a[href]'):
         title = clean(a.get_text(' ', strip=True) or a.get('title') or '')
-        url = normalized_url(urljoin(base, a.get('href','')))
+        url = normalized_url(urljoin(base, a.get('href','').strip()))
         if not url or not same_site(base, url) or not NAV_RE.fullmatch(title):
             continue
         if url != normalized_url(base) and url not in results:
             results.append(url)
     return sorted(results,key=lambda u: (not bool(re.search(r'zp|rc|rsc|rsxx|recruit|job',urlparse(u).path,re.I)),u))[:12]
+
+
+def network_error(exc):
+    """Retain specific cause before truncating long urllib3 messages."""
+    msg = str(exc)
+    low = msg.lower()
+    response = getattr(exc, 'response', None)
+    code = response.status_code if response is not None else None
+    if code is not None:
+        kind = 'http_blocked' if code in (401,403,420,429,451) else 'http_missing' if code in (404,410) else 'http_gateway' if code in (502,503,504) else 'http_error'
+    elif re.search(r'\b(?:502|503|504) error responses',low):
+        kind = 'http_gateway'
+    elif 'unexpected redirect' in low:
+        kind = 'redirect'
+    elif isinstance(exc, requests.exceptions.SSLError) or 'ssl' in low and ('handshake' in low or 'certificate' in low):
+        kind = 'tls'
+    elif any(x in low for x in ('nameresolutionerror','getaddrinfo','name or service not known','temporary failure in name resolution','failed to resolve')):
+        kind = 'dns'
+    elif 'remotedisconnected' in low or 'remote end closed' in low or 'connection reset' in low:
+        kind = 'reset'
+    elif isinstance(exc, requests.exceptions.Timeout) or 'timed out' in low or 'timeout' in low:
+        kind = 'timeout'
+    elif isinstance(exc, requests.exceptions.ConnectionError):
+        kind = 'connect'
+    else:
+        kind = 'other'
+    msg = re.sub(r'(https?://)[^/\s@]+@',r'\1[redacted]@',msg)
+    return {'kind':kind,'http_status':code,'message':msg[:700]}
+
+
+def probe_network(url, timeout=4):
+    """Direct DNS/TCP/verified TLS probe; does not send application data."""
+    parsed=urlparse(url)
+    host=parsed.hostname
+    port=parsed.port or (443 if parsed.scheme=='https' else 80)
+    out={'host':host,'port':port,'route':'direct','dns':'not_run','tcp':'not_run','tls':'not_run'}
+    if not host:
+        return out
+    try:
+        addresses=socket.getaddrinfo(host,port,type=socket.SOCK_STREAM)
+        out['dns']='ok'
+        out['address_count']=len({a[4][0] for a in addresses})
+    except OSError as exc:
+        out.update(dns='failed',detail=str(exc)[:250])
+        return out
+    try:
+        with socket.create_connection((host,port),timeout=timeout) as sock:
+            out['tcp']='ok'
+            if parsed.scheme=='https':
+                try:
+                    with ssl.create_default_context().wrap_socket(sock,server_hostname=host) as secured:
+                        out['tls']='ok'
+                        out['tls_version']=secured.version()
+                except OSError as exc:
+                    out.update(tls='failed',detail=str(exc)[:250])
+    except OSError as exc:
+        if out['tcp']!='ok':
+            out.update(tcp='failed',detail=str(exc)[:250])
+    return out
+
+
+def allowed_source_site(source, url):
+    return same_site(source['url'],url) or domain_root(url) in source.get('official_domains',[])
 
 
 def get_html(session, url):
@@ -398,7 +463,7 @@ def scan_source(session, source, names):
         visited.add(url)
         try:
             html, actual = get_html(session, url)
-            if not same_site(source['url'], actual):
+            if not allowed_source_site(source, actual):
                 raise ValueError('Unexpected redirect outside configured domain')
             good_pages.append(actual)
             items = parse_listing(html, actual, source, names)
@@ -413,7 +478,7 @@ def scan_source(session, source, names):
                         queue.append((link, depth+1))
                         discovered.append(link)
         except (requests.RequestException, ValueError) as exc:
-            errors.append(str(exc)[:160])
+            errors.append({'url':url,**network_error(exc)})
         time.sleep(.15)
     return list(notices.values()), good_pages, errors, discovered
 
@@ -435,15 +500,27 @@ def main():
     source_last_success = dict(state.get('source_last_success', {}))
     source_of_notice = {}
     success_now = set()
+    probe_cache = {}
     for source in sources:
         LOG(f"Checking {source['label']}: {source['url']}")
         candidates, pages, errors, discovered = scan_source(session, source, names)
         ok = bool(pages)
         health = 'found' if candidates else ('zero_review' if ok else 'failed')
+        diagnosis = None
+        if not ok and errors:
+            target = errors[0]['url']
+            parsed = urlparse(target)
+            key = (parsed.scheme,parsed.hostname,parsed.port)
+            if errors[0]['kind'] in ('dns','connect','timeout','tls','reset','http_gateway'):
+                if key not in probe_cache:
+                    probe_cache[key] = probe_network(target)
+                diagnosis = probe_cache[key]
         statuses.append({'id':source['id'],'label':source['label'],'school':source['school'],
                          'url':source['url'],'ok':ok,'found':len(candidates),'checked_at':iso_now,
                          'health':health,'pages_checked':len(pages),'discovered':discovered[:8],
-                         'error':'; '.join(errors)[:300]})
+                         'error':'; '.join(e['message'] for e in errors)[:1200],
+                         'error_kind':errors[0]['kind'] if errors and not ok else None,
+                         'errors':errors[:8],'network_probe':diagnosis})
         if ok:
             successes+=1; current+=candidates
             # Zero candidates are not sufficient evidence that the parser works.

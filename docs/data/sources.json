@@ -327,7 +327,11 @@
     "url": "https://www.mxdx.net/zzjg.htm",
     "scope": "school",
     "entry_kind": "seed",
-    "discover": true
+    "discover": true,
+    "official_domains": [
+      "mxdx.net",
+      "mxzy.edu.cn"
+    ]
   },
   {
     "id": "s29-official",
@@ -587,7 +591,11 @@
     "url": "https://zp.mxdx.net/",
     "scope": "school",
     "entry_kind": "supplement",
-    "discover": true
+    "discover": true,
+    "official_domains": [
+      "mxdx.net",
+      "mxzy.edu.cn"
+    ]
   },
   {
     "id": "fjny-second",
@@ -778,5 +786,119 @@
     "entry_kind": "supplement",
     "discover": false,
     "verification": "official_link_found; crawler_pending"
+  },
+  {
+    "id": "mxzy-official-v2",
+    "school": "闽西职业技术学院",
+    "label": "新版官方首页（招聘公告）",
+    "url": "https://www.mxzy.edu.cn/",
+    "scope": "school",
+    "priority": 95,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "public_official_link; runner_pending",
+    "official_domains": [
+      "mxdx.net",
+      "mxzy.edu.cn"
+    ]
+  },
+  {
+    "id": "fjnu-recruit-column",
+    "school": "福建师范大学",
+    "label": "人事处招聘栏目",
+    "url": "https://rsc.fjnu.edu.cn/rczp/list.htm",
+    "scope": "school",
+    "priority": 95,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "public_official_link; runner_pending"
+  },
+  {
+    "id": "fjnu-recruit-system",
+    "school": "福建师范大学",
+    "label": "独立招聘系统（静态探测）",
+    "url": "https://hrzp.fjnu.edu.cn/zp.html",
+    "scope": "school",
+    "priority": 95,
+    "entry_kind": "supplement",
+    "discover": true,
+    "verification": "public_official_link; runner_pending"
+  },
+  {
+    "id": "sm-city-hr",
+    "school": "省级招聘汇总",
+    "label": "三明市政府事业单位招聘",
+    "url": "https://www.sm.gov.cn/zw/rsxx/sydwzp/",
+    "scope": "province",
+    "priority": 25,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "public_official_link; runner_pending"
+  },
+  {
+    "id": "sm-city-personnel",
+    "school": "省级招聘汇总",
+    "label": "三明市政府人事信息",
+    "url": "https://www.sm.gov.cn/zw/rsxx/",
+    "scope": "province",
+    "priority": 25,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "public_official_link; runner_pending"
+  },
+  {
+    "id": "fz-city-hr",
+    "school": "省级招聘汇总",
+    "label": "福州市人社局通知公告",
+    "url": "https://www.fuzhou.gov.cn/zgfzzt/srsj/zzbz/tzgg/",
+    "scope": "province",
+    "priority": 25,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "public_official_link; runner_pending"
+  },
+  {
+    "id": "ly-city-hr",
+    "school": "省级招聘汇总",
+    "label": "龙岩市政府招考招录",
+    "url": "https://www.longyan.gov.cn/gk/flgk/rsxx/zkzl/",
+    "scope": "province",
+    "priority": 25,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "public_official_link; runner_pending"
+  },
+  {
+    "id": "xm-city-hr",
+    "school": "省级招聘汇总",
+    "label": "厦门市人社局近期招考",
+    "url": "https://app.hrss.xm.gov.cn/wsbs",
+    "scope": "province",
+    "priority": 25,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "public_official_link; runner_pending"
+  },
+  {
+    "id": "xm-city-recruit",
+    "school": "省级招聘汇总",
+    "label": "厦门市事业单位招聘频道",
+    "url": "https://app.hrss.xm.gov.cn/syzp/home.html",
+    "scope": "province",
+    "priority": 25,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "public_official_link; runner_pending"
+  },
+  {
+    "id": "fj-employment",
+    "school": "省级招聘汇总",
+    "label": "福建就业网（入口探测）",
+    "url": "https://www.fj99.org.cn/",
+    "scope": "province",
+    "priority": 25,
+    "entry_kind": "supplement",
+    "discover": false,
+    "verification": "public_official_link; runner_pending"
   }
 ]
