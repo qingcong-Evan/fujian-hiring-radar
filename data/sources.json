@@ -490,13 +490,13 @@
   },
   {
     "id": "s46-official",
-    "label": "宁德职业技术学院 · 人事/招聘栏目",
+    "label": "宁德职业技术学院 · 人事处教师招聘",
     "school": "宁德职业技术学院",
     "priority": 100,
-    "url": "https://www.ndzy.cn/rsc",
+    "url": "https://www.ndzy.cn/rsc/list/126",
     "scope": "school",
     "entry_kind": "column",
-    "discover": true
+    "discover": false
   },
   {
     "id": "s47-official",
