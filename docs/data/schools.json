@@ -6,7 +6,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://jobs.xmu.edu.cn/",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s02",
@@ -15,7 +16,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://jobs.hqu.edu.cn/zpgw.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s03",
@@ -24,7 +26,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s04",
@@ -33,7 +36,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://www.fjut.edu.cn/570/list.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s05",
@@ -42,7 +46,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://www.fafu.edu.cn/5280/list.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s06",
@@ -51,7 +56,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s07",
@@ -59,8 +65,9 @@
     "city": "福州",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjmu.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "seed"
   },
   {
     "id": "s08",
@@ -68,8 +75,9 @@
     "city": "福州",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjtcm.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "seed"
   },
   {
     "id": "s09",
@@ -78,7 +86,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://rsc.fjnu.edu.cn/main.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s10",
@@ -86,8 +95,9 @@
     "city": "福州",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://rsc.mju.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s11",
@@ -95,8 +105,9 @@
     "city": "南平",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.wuyiu.edu.cn/rsc/3164/list.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s12",
@@ -104,8 +115,9 @@
     "city": "宁德",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://rsc.ndnu.edu.cn/rczp/rczp.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s13",
@@ -113,8 +125,9 @@
     "city": "泉州",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.qztc.edu.cn/rsc/",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s14",
@@ -123,7 +136,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s15",
@@ -131,8 +145,9 @@
     "city": "厦门",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.xmut.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "seed"
   },
   {
     "id": "s16",
@@ -140,8 +155,9 @@
     "city": "三明",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.smxy.cn/rsc/main.psp",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s17",
@@ -149,8 +165,9 @@
     "city": "龙岩",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://rsc.lyun.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s18",
@@ -158,8 +175,9 @@
     "city": "福州",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://rsc.fjbu.edu.cn/zpxx.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s19",
@@ -167,8 +185,9 @@
     "city": "福州",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjpsc.edu.cn/index.php/home/cate/31",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s20",
@@ -176,8 +195,9 @@
     "city": "莆田",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.ptu.edu.cn/rsc/",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s21",
@@ -185,8 +205,9 @@
     "city": "厦门",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.xmmc.edu.cn/rsc/zpxx.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s22",
@@ -195,7 +216,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://rsc.fjjxu.edu.cn/493/list.psp",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s23",
@@ -204,7 +226,8 @@
     "type": "本科",
     "ownership": "公办",
     "recruitment_url": "https://rsc.fpnu.edu.cn/",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s24",
@@ -212,8 +235,9 @@
     "city": "泉州",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.lmu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s25",
@@ -221,8 +245,9 @@
     "city": "福州",
     "type": "本科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fvti.cn/rsc/",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s26",
@@ -231,7 +256,8 @@
     "type": "高职专科",
     "ownership": "公办",
     "recruitment_url": "https://www.fjcpc.edu.cn/rsc/1257/list.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s27",
@@ -239,8 +265,9 @@
     "city": "漳州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjzzit.edu.cn/rsc/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s28",
@@ -248,8 +275,9 @@
     "city": "龙岩",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.mxdx.net/zzjg.htm",
+    "monitoring": "direct",
+    "entry_kind": "seed"
   },
   {
     "id": "s29",
@@ -257,8 +285,9 @@
     "city": "南平",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjlzy.com/rsc/index/zpxx.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s30",
@@ -267,7 +296,8 @@
     "type": "高职专科",
     "ownership": "公办",
     "recruitment_url": "https://www.fjpit.edu.cn/rczp_4483/list.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s31",
@@ -275,8 +305,9 @@
     "city": "三明",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjsdxy.com/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s32",
@@ -284,8 +315,9 @@
     "city": "泉州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "http://www.fjdlzy.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s33",
@@ -293,8 +325,9 @@
     "city": "厦门",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.xmoc.edu.cn/szdw/rczp/gkzp.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s34",
@@ -302,8 +335,9 @@
     "city": "福州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjny.edu.cn/rsc/tzgg.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s35",
@@ -312,7 +346,8 @@
     "type": "高职专科",
     "ownership": "公办",
     "recruitment_url": "https://www.fjwzy.cn/xygg/rszp.htm",
-    "monitoring": "direct"
+    "monitoring": "direct",
+    "entry_kind": "existing"
   },
   {
     "id": "s36",
@@ -320,8 +355,9 @@
     "city": "泉州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.qzmc.edu.cn/node_100293.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s37",
@@ -329,8 +365,9 @@
     "city": "南平",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.mbu.cn/rsc/list/206/1",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s38",
@@ -338,8 +375,9 @@
     "city": "泉州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.qzjmc.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s39",
@@ -347,8 +385,9 @@
     "city": "莆田",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://rsc.mzwu.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s40",
@@ -356,8 +395,9 @@
     "city": "福州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjvcb.cn/rsc/",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s41",
@@ -365,8 +405,9 @@
     "city": "福州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjyszyxy.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s42",
@@ -374,8 +415,9 @@
     "city": "福州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fjys.edu.cn/rsc/174/list.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s43",
@@ -383,8 +425,9 @@
     "city": "厦门",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.xmcu.edu.cn/index/tzgg.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s44",
@@ -392,8 +435,9 @@
     "city": "泉州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "http://www.qzgymy.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s45",
@@ -401,8 +445,9 @@
     "city": "三明",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "http://www.smykzy.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s46",
@@ -410,8 +455,9 @@
     "city": "宁德",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.ndzy.cn/rsc",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s47",
@@ -419,8 +465,9 @@
     "city": "福州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://front.fjipe.cn/new/index.jsp",
+    "monitoring": "direct",
+    "entry_kind": "seed"
   },
   {
     "id": "s48",
@@ -428,8 +475,9 @@
     "city": "漳州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://rsc.zcvc.cn/zpxx/zpxx.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s49",
@@ -437,8 +485,9 @@
     "city": "漳州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "http://www.zzwzy.edu.cn/rszp/zpxx.htm",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s50",
@@ -446,8 +495,9 @@
     "city": "泉州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.qzygz.edu.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   },
   {
     "id": "s51",
@@ -455,8 +505,9 @@
     "city": "福州",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.fzmjtc.cn/mrsc/index/zpxx.htm",
+    "monitoring": "direct",
+    "entry_kind": "column"
   },
   {
     "id": "s52",
@@ -464,7 +515,8 @@
     "city": "厦门",
     "type": "高职专科",
     "ownership": "公办",
-    "recruitment_url": null,
-    "monitoring": "hub"
+    "recruitment_url": "https://www.jmivc.cn/",
+    "monitoring": "direct",
+    "entry_kind": "reported"
   }
 ]
