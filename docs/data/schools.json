@@ -1,0 +1,470 @@
+[
+  {
+    "id": "s01",
+    "name": "厦门大学",
+    "city": "厦门",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://jobs.xmu.edu.cn/",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s02",
+    "name": "华侨大学",
+    "city": "泉州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://jobs.hqu.edu.cn/zpgw.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s03",
+    "name": "福州大学",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s04",
+    "name": "福建理工大学",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://www.fjut.edu.cn/570/list.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s05",
+    "name": "福建农林大学",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://www.fafu.edu.cn/5280/list.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s06",
+    "name": "集美大学",
+    "city": "厦门",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s07",
+    "name": "福建医科大学",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s08",
+    "name": "福建中医药大学",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s09",
+    "name": "福建师范大学",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://rsc.fjnu.edu.cn/main.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s10",
+    "name": "闽江大学",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s11",
+    "name": "武夷学院",
+    "city": "南平",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s12",
+    "name": "宁德师范学院",
+    "city": "宁德",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s13",
+    "name": "泉州师范学院",
+    "city": "泉州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s14",
+    "name": "闽南师范大学",
+    "city": "漳州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://rsc.mnnu.edu.cn/tzgg.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s15",
+    "name": "厦门理工学院",
+    "city": "厦门",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s16",
+    "name": "三明学院",
+    "city": "三明",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s17",
+    "name": "龙岩学院",
+    "city": "龙岩",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s18",
+    "name": "福建商学院",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s19",
+    "name": "福建警察学院",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s20",
+    "name": "莆田学院",
+    "city": "莆田",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s21",
+    "name": "厦门医学院",
+    "city": "厦门",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s22",
+    "name": "福建江夏学院",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://rsc.fjjxu.edu.cn/493/list.psp",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s23",
+    "name": "福建技术师范学院",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": "https://rsc.fpnu.edu.cn/",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s24",
+    "name": "黎明职业大学",
+    "city": "泉州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s25",
+    "name": "福州职业技术大学",
+    "city": "福州",
+    "type": "本科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s26",
+    "name": "福建船政交通职业学院",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": "https://www.fjcpc.edu.cn/rsc/1257/list.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s27",
+    "name": "漳州职业技术学院",
+    "city": "漳州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s28",
+    "name": "闽西职业技术学院",
+    "city": "龙岩",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s29",
+    "name": "福建林业职业技术学院",
+    "city": "南平",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s30",
+    "name": "福建信息职业技术学院",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": "https://www.fjpit.edu.cn/rczp_4483/list.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s31",
+    "name": "福建水利电力职业技术学院",
+    "city": "三明",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s32",
+    "name": "福建电力职业技术学院",
+    "city": "泉州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s33",
+    "name": "厦门海洋职业技术学院",
+    "city": "厦门",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s34",
+    "name": "福建农业职业技术学院",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s35",
+    "name": "福建卫生职业技术学院",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": "https://www.fjwzy.cn/xygg/rszp.htm",
+    "monitoring": "direct"
+  },
+  {
+    "id": "s36",
+    "name": "泉州医学高等专科学校",
+    "city": "泉州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s37",
+    "name": "闽北职业技术学院",
+    "city": "南平",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s38",
+    "name": "泉州经贸职业技术学院",
+    "city": "泉州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s39",
+    "name": "湄洲湾职业技术学院",
+    "city": "莆田",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s40",
+    "name": "福建生物工程职业技术学院",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s41",
+    "name": "福建艺术职业学院",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s42",
+    "name": "福建幼儿师范高等专科学校",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s43",
+    "name": "厦门城市职业学院",
+    "city": "厦门",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s44",
+    "name": "泉州工艺美术职业学院",
+    "city": "泉州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s45",
+    "name": "三明医学科技职业学院",
+    "city": "三明",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s46",
+    "name": "宁德职业技术学院",
+    "city": "宁德",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s47",
+    "name": "福建体育职业技术学院",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s48",
+    "name": "漳州城市职业学院",
+    "city": "漳州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s49",
+    "name": "漳州卫生职业学院",
+    "city": "漳州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s50",
+    "name": "泉州幼儿师范高等专科学校",
+    "city": "泉州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s51",
+    "name": "闽江师范高等专科学校",
+    "city": "福州",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  },
+  {
+    "id": "s52",
+    "name": "集美工业职业学院",
+    "city": "厦门",
+    "type": "高职专科",
+    "ownership": "公办",
+    "recruitment_url": null,
+    "monitoring": "hub"
+  }
+]

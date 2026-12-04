@@ -1,0 +1,44 @@
+[
+  {
+    "id": "510f5d14e172a0843bda5cc1",
+    "school": "福州大学",
+    "title": "2026年福州大学高层次教学科研人员招聘方案",
+    "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260303_7104366.htm",
+    "date": "2026-03-03",
+    "deadline": "2026-12-31",
+    "category": "教师科研",
+    "source_label": "福建省人社厅 · 高层次人才招聘",
+    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "source_priority": 20,
+    "deadline_note": "招满即止，最终以官方公告为准",
+    "seeded_at": "2026-12-04"
+  },
+  {
+    "id": "13d2fe81a072c226ada77e97",
+    "school": "福建农林大学",
+    "title": "2026年福建农林大学高层次教学科研人员招聘方案",
+    "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202605/t20260512_7146924.htm",
+    "date": "2026-05-12",
+    "deadline": "2026-12-31",
+    "category": "教师科研",
+    "source_label": "福建省人社厅 · 高层次人才招聘",
+    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "source_priority": 20,
+    "deadline_note": "招满即止，最终以官方公告为准",
+    "seeded_at": "2026-12-04"
+  },
+  {
+    "id": "4a1abdf26a6107911a1274f9",
+    "school": "福建师范大学",
+    "title": "2026年福建师范大学高层次教学科研人员招聘方案",
+    "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/202603/t20260309_7107427.htm",
+    "date": "2026-03-09",
+    "deadline": "2026-12-31",
+    "category": "教师科研",
+    "source_label": "福建省人社厅 · 高层次人才招聘",
+    "source_url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
+    "source_priority": 20,
+    "deadline_note": "招满即止，最终以官方公告为准",
+    "seeded_at": "2026-12-04"
+  }
+]
