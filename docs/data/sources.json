@@ -77,7 +77,10 @@
     "url": "https://www.fafu.edu.cn/5280/list.htm",
     "scope": "school",
     "entry_kind": "existing",
-    "discover": true
+    "discover": true,
+    "official_domains": [
+      "rst.fujian.gov.cn"
+    ]
   },
   {
     "id": "jmu",
@@ -245,10 +248,10 @@
   },
   {
     "id": "s17-official",
-    "label": "龙岩学院 · 官网入口（待运行核验）",
+    "label": "龙岩学院 · 人事处人才招聘",
     "school": "龙岩学院",
     "priority": 70,
-    "url": "https://rsc.lyun.edu.cn/",
+    "url": "https://rsc.lyun.edu.cn/rczp.htm",
     "scope": "school",
     "entry_kind": "reported",
     "discover": true
@@ -588,20 +591,6 @@
     "discover": false
   },
   {
-    "id": "mxzy-recruit",
-    "label": "闽西职业技术学院 · 官网入口（替换404招聘系统）",
-    "school": "闽西职业技术学院",
-    "priority": 80,
-    "url": "https://www.mxzy.edu.cn/",
-    "scope": "school",
-    "entry_kind": "supplement",
-    "discover": true,
-    "official_domains": [
-      "mxdx.net",
-      "mxzy.edu.cn"
-    ]
-  },
-  {
     "id": "fjny-second",
     "label": "福建农业职业技术学院 · 人才招聘",
     "school": "福建农业职业技术学院",
@@ -674,16 +663,6 @@
       "mitu.cn",
       "fjpit.edu.cn"
     ]
-  },
-  {
-    "id": "fafu-second",
-    "label": "福建农林大学 · 园艺学院招聘信息入口",
-    "school": "福建农林大学",
-    "priority": 80,
-    "url": "https://yyxy.fafu.edu.cn/",
-    "scope": "school",
-    "entry_kind": "supplement",
-    "discover": true
   },
   {
     "id": "fafu-hr",
@@ -802,8 +781,8 @@
   {
     "id": "mxzy-official-v2",
     "school": "闽西职业技术学院",
-    "label": "新版官方首页（招聘公告）",
-    "url": "https://www.mxzy.edu.cn/",
+    "label": "闽西职业技术学院 · 通知公告",
+    "url": "https://www.mxzy.edu.cn/xwdt/tzgg.htm",
     "scope": "school",
     "priority": 95,
     "entry_kind": "supplement",
@@ -823,6 +802,9 @@
     "priority": 95,
     "entry_kind": "supplement",
     "discover": true,
+    "official_domains": [
+      "rst.fujian.gov.cn"
+    ],
     "verification": "public_official_link; runner_pending"
   },
   {
