@@ -51,7 +51,8 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(len(schools),52)
         self.assertEqual(sum(s['type']=='本科' for s in schools),25)
         self.assertEqual(sum(s['type']=='高职专科' for s in schools),27)
-        self.assertEqual(len(sources),16)
+        self.assertEqual(len(sources),67)
+        self.assertEqual({s['name'] for s in schools},{s['school'] for s in sources if s['scope']=='school'})
         self.assertEqual(len({s['name'] for s in schools}),52)
 
 if __name__=='__main__':unittest.main()
