@@ -216,7 +216,56 @@ def send_telegram(new_notices):
     except Exception as exc:
         LOG('Telegram delivery failed: '+str(exc).replace(token,'[token]'))
         return 'failed'
+def send_serverchan(new_notices):
+    key = os.getenv('SERVERCHAN_SENDKEY', '').strip()
 
+    if not key:
+        LOG('ServerChan credentials not configured.')
+        return 'not_configured'
+
+    if not new_notices:
+        return 'empty'
+
+    title = f'福建高校新增招聘（{len(new_notices)}条）'
+    messages = []
+
+    for entry in new_notices:
+        messages.append(
+            f"### {entry['school']}\n\n"
+            f"**岗位类别：** {entry['category']}\n\n"
+            f"**公告标题：** {entry['title']}\n\n"
+            f"**发布日期：** {entry['date'] or '未核实'}\n\n"
+            f"**报名截止：** {entry['deadline'] or '详见原文'}\n\n"
+            f"[查看招聘公告]({entry['url']})\n\n---\n"
+        )
+
+    messages.append(
+        '[查看全部招聘信息]'
+        '(https://qingcong-evan.github.io/fujian-hiring-radar/)'
+    )
+
+    try:
+        response = requests.post(
+            f'https://sctapi.ftqq.com/{key}.send',
+            data={
+                'title': title,
+                'desp': '\n'.join(messages)
+            },
+            timeout=20
+        )
+
+        response.raise_for_status()
+
+        if response.json().get('code') == 0:
+            LOG('ServerChan push successful.')
+            return 'sent'
+
+        LOG('ServerChan API rejected the request.')
+        return 'failed'
+
+    except Exception:
+        LOG('ServerChan delivery failed.')
+        return 'failed'
 
 def main():
     now = datetime.now(CN_TZ)
