@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T15:53:17+08:00",
+  "checked_at": "2026-12-04T16:40:07+08:00",
   "first_run_pending": false,
   "sources": [
     {
@@ -9,7 +9,7 @@
       "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
       "ok": true,
       "found": 41,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fujian-edu",
@@ -18,7 +18,7 @@
       "url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
       "ok": true,
       "found": 16,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fujian-gov",
@@ -27,7 +27,7 @@
       "url": "https://www.fujian.gov.cn/zwgk/zdlyxxgk/jyxx/sydwrczp/",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "xmu",
@@ -36,7 +36,7 @@
       "url": "https://jobs.xmu.edu.cn/",
       "ok": true,
       "found": 9,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "hqu",
@@ -45,17 +45,16 @@
       "url": "https://jobs.hqu.edu.cn/zpgw.htm",
       "ok": true,
       "found": 10,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fzu",
       "label": "福州大学 · 最新招聘",
       "school": "福州大学",
       "url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
-      "ok": false,
-      "found": 0,
-      "checked_at": "2026-12-04T15:53:17+08:00",
-      "error": "HTTPSConnectionPool(host='rsc.fzu.edu.cn', port=443): Max retries exceeded with url: /xiaowai/zxzp.htm (Caused by NewConnectionError(\"HTTPSConnection(host='rsc."
+      "ok": true,
+      "found": 5,
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fjut",
@@ -64,7 +63,7 @@
       "url": "https://www.fjut.edu.cn/570/list.htm",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fafu",
@@ -73,7 +72,7 @@
       "url": "https://www.fafu.edu.cn/5280/list.htm",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T15:53:17+08:00",
+      "checked_at": "2026-12-04T16:40:07+08:00",
       "error": "HTTPSConnectionPool(host='www.fafu.edu.cn', port=443): Max retries exceeded with url: /5280/list.htm (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAK"
     },
     {
@@ -83,7 +82,7 @@
       "url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
       "ok": true,
       "found": 5,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fjnu",
@@ -92,7 +91,7 @@
       "url": "https://rsc.fjnu.edu.cn/main.htm",
       "ok": true,
       "found": 1,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "mnnu",
@@ -101,7 +100,7 @@
       "url": "https://rsc.mnnu.edu.cn/tzgg.htm",
       "ok": true,
       "found": 3,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fjjxu",
@@ -110,7 +109,7 @@
       "url": "https://rsc.fjjxu.edu.cn/493/list.psp",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fpnu",
@@ -119,7 +118,7 @@
       "url": "https://rsc.fpnu.edu.cn/",
       "ok": true,
       "found": 4,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fjcpc",
@@ -128,7 +127,7 @@
       "url": "https://www.fjcpc.edu.cn/rsc/1257/list.htm",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T15:53:17+08:00",
+      "checked_at": "2026-12-04T16:40:07+08:00",
       "error": "HTTPSConnectionPool(host='www.fjcpc.edu.cn', port=443): Max retries exceeded with url: /rsc/1257/list.htm (Caused by ProtocolError('Connection aborted.', Remote"
     },
     {
@@ -138,7 +137,7 @@
       "url": "https://www.fjpit.edu.cn/rczp_4483/list.htm",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     },
     {
       "id": "fjwzy",
@@ -147,13 +146,14 @@
       "url": "https://www.fjwzy.cn/xygg/rszp.htm",
       "ok": true,
       "found": 4,
-      "checked_at": "2026-12-04T15:53:17+08:00"
+      "checked_at": "2026-12-04T16:40:07+08:00"
     }
   ],
-  "total_notices": 100,
+  "total_notices": 105,
   "new_count": 0,
-  "successful_sources": 13,
+  "successful_sources": 14,
   "configured_sources": 16,
   "telegram": "no_changes",
+  "wechat": "no_changes",
   "alert_samples": []
 }

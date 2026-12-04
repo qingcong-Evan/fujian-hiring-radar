@@ -1003,6 +1003,32 @@
     "deadline_note": "截止时间请以公告正文为准"
   },
   {
+    "id": "63873b4da93e7506b7877b4f",
+    "school": "福州大学",
+    "title": "2026年福州大学高层次教学科研人员招聘方案 2026-03-04",
+    "url": "https://rsc.fzu.edu.cn/info/1071/2641.htm",
+    "date": "2026-03-04",
+    "deadline": null,
+    "category": "教师科研",
+    "source_label": "福州大学 · 最新招聘",
+    "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
+    "source_priority": 100,
+    "deadline_note": "截止时间请以公告正文为准"
+  },
+  {
+    "id": "5465837da039dff52ab63f25",
+    "school": "福州大学",
+    "title": "2026年福州大学高层次专业技术人员招聘方案 2026-03-04",
+    "url": "https://rsc.fzu.edu.cn/info/1071/2642.htm",
+    "date": "2026-03-04",
+    "deadline": null,
+    "category": "教辅技术",
+    "source_label": "福州大学 · 最新招聘",
+    "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
+    "source_priority": 100,
+    "deadline_note": "截止时间请以公告正文为准"
+  },
+  {
     "id": "510f5d14e172a0843bda5cc1",
     "school": "福州大学",
     "title": "2026年福州大学高层次教学科研人员招聘方案",
@@ -1092,6 +1118,32 @@
     "source_label": "福建省教育厅 · 人事信息",
     "source_url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
     "source_priority": 20,
+    "deadline_note": "截止时间请以公告正文为准"
+  },
+  {
+    "id": "331f92543d1bd26dee8bbe45",
+    "school": "福州大学",
+    "title": "常态化招聘！福州大学诚聘师资博士后 2025-06-14",
+    "url": "https://rsc.fzu.edu.cn/info/1071/2514.htm",
+    "date": "2025-06-14",
+    "deadline": null,
+    "category": "博士后",
+    "source_label": "福州大学 · 最新招聘",
+    "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
+    "source_priority": 100,
+    "deadline_note": "截止时间请以公告正文为准"
+  },
+  {
+    "id": "e93ff047d0a594d07f16740c",
+    "school": "福州大学",
+    "title": "常态化招聘！福州大学海外优秀青年人才招聘公告 2025-06-09",
+    "url": "https://rsc.fzu.edu.cn/info/1071/2362.htm",
+    "date": "2025-06-09",
+    "deadline": null,
+    "category": "教师科研",
+    "source_label": "福州大学 · 最新招聘",
+    "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
+    "source_priority": 100,
     "deadline_note": "截止时间请以公告正文为准"
   },
   {
@@ -1221,6 +1273,19 @@
     "category": "教师科研",
     "source_label": "福建技术师范学院 · 人事处",
     "source_url": "https://rsc.fpnu.edu.cn/",
+    "source_priority": 100,
+    "deadline_note": "截止时间请以公告正文为准"
+  },
+  {
+    "id": "bf8aaa2e1499308c4b6710e1",
+    "school": "福州大学",
+    "title": "博士后综合管理办公室",
+    "url": "https://rsc.fzu.edu.cn/xiaowai/lxwm/bshzhglbgs.htm",
+    "date": null,
+    "deadline": null,
+    "category": "博士后",
+    "source_label": "福州大学 · 最新招聘",
+    "source_url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
     "source_priority": 100,
     "deadline_note": "截止时间请以公告正文为准"
   },
