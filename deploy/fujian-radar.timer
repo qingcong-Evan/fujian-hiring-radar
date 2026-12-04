@@ -1,0 +1,11 @@
+[Unit]
+Description=Fujian Hiring Radar twice daily (China time)
+
+[Timer]
+OnCalendar=*-*-* 09:13:00 Asia/Shanghai
+OnCalendar=*-*-* 18:13:00 Asia/Shanghai
+Persistent=true
+Unit=fujian-radar.service
+
+[Install]
+WantedBy=timers.target

@@ -75,3 +75,8 @@ python -m http.server 8000 -d docs
 ## 网络排查与国内对照
 
 监测状态记录 DNS、TCP、TLS、HTTP 错误分类；探测为直连，不代表使用代理的 HTTP 请求路径。保留 TLS 证书校验，不绕过访问控制。新增校方与地方政府入口是补充来源，不代表已在 Actions 验证成功。国内电脑安装依赖后可运行 `python scripts/network_probe.py`（仅检查上次失败入口），或 `python scripts/network_probe.py --all`；只输出 JSONL，不修改公告、不发送通知。对照同一 URL 的 Actions 诊断，确认 DNS、TCP 或 TLS 差异。当前没有配置国内自托管 runner。
+
+
+## 阿里云国内服务器独立部署
+
+见 [部署文档](deploy/ALIYUN.md)。准备好服务器后再切换 RADAR_SERVER_MODE=true，避免并发写入。

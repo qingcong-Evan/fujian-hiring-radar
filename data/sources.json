@@ -147,7 +147,11 @@
     "url": "https://www.fjpit.edu.cn/rczp_4483/list.htm",
     "scope": "school",
     "entry_kind": "existing",
-    "discover": true
+    "discover": true,
+    "official_domains": [
+      "mitu.cn",
+      "fjpit.edu.cn"
+    ]
   },
   {
     "id": "fjwzy",
@@ -585,10 +589,10 @@
   },
   {
     "id": "mxzy-recruit",
-    "label": "闽西职业技术学院 · 人才招聘",
+    "label": "闽西职业技术学院 · 官网入口（替换404招聘系统）",
     "school": "闽西职业技术学院",
     "priority": 80,
-    "url": "https://zp.mxdx.net/",
+    "url": "https://www.mxzy.edu.cn/",
     "scope": "school",
     "entry_kind": "supplement",
     "discover": true,
@@ -665,7 +669,11 @@
     "url": "https://www.mitu.cn/",
     "scope": "school",
     "entry_kind": "supplement",
-    "discover": true
+    "discover": true,
+    "official_domains": [
+      "mitu.cn",
+      "fjpit.edu.cn"
+    ]
   },
   {
     "id": "fafu-second",
@@ -708,7 +716,11 @@
     "priority": 90,
     "entry_kind": "supplement",
     "discover": true,
-    "verification": "official_link_found; crawler_pending"
+    "verification": "official_link_found; crawler_pending",
+    "official_domains": [
+      "mitu.cn",
+      "fjpit.edu.cn"
+    ]
   },
   {
     "id": "fjtcm-join",

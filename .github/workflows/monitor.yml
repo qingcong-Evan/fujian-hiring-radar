@@ -3,49 +3,50 @@ on:
   workflow_dispatch:
     inputs:
       test_wechat:
-        description: 测试微信推送
+        description: 测试微信推送（仅云端抓取模式）
         type: boolean
         default: false
   schedule:
-    # China time 09:00 / 18:00; UTC clocks below. Schedule execution may be delayed.
     - cron: '13 1,10 * * *'
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/monitor.yml'
 concurrency:
   group: fujian-radar-monitor
   cancel-in-progress: false
+permissions:
+  contents: read
 jobs:
   refresh:
+    if: ${{ github.event_name != 'push' && vars.RADAR_SERVER_MODE != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: write
     steps:
-      - name: Checkout main
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          persist-credentials: true
-      - name: Set up Python
-        uses: actions/setup-python@v5
+          ref: main
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install dependencies
-        run: python -m pip install -r requirements.txt
-      - name: Run offline regression tests
-        run: python -m unittest discover -s tests -v
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
       - name: Test WeChat (manual only)
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.test_wechat }}
         env:
           SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
-        run: |
-          python -c "from scripts.monitor import serverchan; import sys; sys.exit(0 if serverchan('福建高校招聘监测测试','微信通知测试成功。') == 'sent' else 1)"
-      - name: Check official notices and send notifications
+        run: python -c "from scripts.monitor import serverchan; import sys; sys.exit(0 if serverchan('福建高校招聘监测测试','微信通知测试成功。') == 'sent' else 1)"
+      - name: Check official notices
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
+          RADAR_NODE: github-actions
         run: python scripts/monitor.py
-      - name: Commit monitored data if changed
+      - name: Commit monitored data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -54,26 +55,40 @@ jobs:
             git commit -m 'chore: refresh official recruitment notices'
             git push
           fi
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Upload website
-        uses: actions/upload-pages-artifact@v3
+  publish:
+    needs: refresh
+    if: ${{ always() && (needs.refresh.result == 'success' || (needs.refresh.result == 'skipped' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch'))) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
           name: github-pages
           retention-days: 3
   deploy:
-    needs: refresh
+    needs: publish
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy to GitHub Pages
+      - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages
           timeout: 600000
-          error_count: 10

@@ -536,7 +536,7 @@ def main():
         write_json(ROOT/'docs/data/status.json',{'checked_at':iso_now,
                    'first_run_pending':not state.get('initialized',False),'sources':statuses,
                    'total_notices':len(old_notices),'new_count':0,'successful_sources':0,
-                   'configured_sources':len(sources),'all_failed':True})
+                   'configured_sources':len(sources),'execution_node':os.getenv('RADAR_NODE','github-actions'),'all_failed':True})
         return 0
 
     # Prefer a direct school notice, and keep an older record stable if no improvements.
@@ -618,7 +618,7 @@ def main():
                   'source_last_success':source_last_success})
     status = {'checked_at':iso_now,'first_run_pending':False,'sources':statuses,
               'total_notices':len(merged),'new_count':len(alert),'successful_sources':successes,
-              'configured_sources':len(sources),'telegram':push_result,'wechat':wechat_result,
+              'configured_sources':len(sources),'execution_node':os.getenv('RADAR_NODE','github-actions'),'telegram':push_result,'wechat':wechat_result,
               'alert_samples':[{'school':n['school'],'title':n['title'],'url':n['url']} for n in alert[:8]]}
     write_json(ROOT/'docs/data/notices.json',merged)
     write_json(ROOT/'docs/data/schools.json',schools)

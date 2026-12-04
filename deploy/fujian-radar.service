@@ -1,0 +1,16 @@
+[Unit]
+Description=Fujian Hiring Radar (Aliyun domestic network)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=radar
+Group=radar
+WorkingDirectory=/opt/fujian-hiring-radar
+EnvironmentFile=/etc/fujian-radar.env
+ExecStart=/bin/bash /opt/fujian-hiring-radar/scripts/server_run.sh
+TimeoutStartSec=5400
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
