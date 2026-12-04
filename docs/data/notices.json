@@ -1347,6 +1347,20 @@
     "verified": false
   },
   {
+    "id": "c7dc986112ac9752569de368",
+    "school": "三明医学科技职业学院",
+    "title": "三明医学科技职业学院2025年公开招聘博士的通告",
+    "url": "http://rsj.sm.gov.cn/xxgk/tzgg/202512/t20251209_2175586.htm",
+    "date": "2025-12-09",
+    "deadline": "2025-12-21",
+    "category": "其他招聘",
+    "source_label": "三明市政府事业单位招聘",
+    "source_url": "https://www.sm.gov.cn/zw/rsxx/sydwzp/",
+    "source_priority": 25,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": true
+  },
+  {
     "id": "9a9391135bae98a07bad0f57",
     "school": "福建农业职业技术学院",
     "title": "2025年福建农业职业技术学院招聘总量控制高层次人才方案",
@@ -2213,6 +2227,20 @@
     "source_priority": 70,
     "deadline_note": "截止时间请以公告正文为准",
     "verified": false
+  },
+  {
+    "id": "5eef2b1c7daf7262d2d9f283",
+    "school": "宁德职业技术学院",
+    "title": "宁德职业技术学院2025年紧缺急需及高层次人才公开招聘公告",
+    "url": "https://www.ndzy.cn/rsc/article/126/27122",
+    "date": null,
+    "deadline": "2025-08-31",
+    "category": "教师科研",
+    "source_label": "宁德职业技术学院 · 人事/招聘栏目",
+    "source_url": "https://www.ndzy.cn/rsc",
+    "source_priority": 100,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": true
   },
   {
     "id": "b5074fbe828d98238a805bde",

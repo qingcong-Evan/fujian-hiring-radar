@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T18:55:53+08:00",
+  "checked_at": "2026-12-04T19:25:29+08:00",
   "first_run_pending": false,
   "sources": [
     {
@@ -9,11 +9,14 @@
       "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
       "ok": true,
       "found": 41,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fujian-edu",
@@ -22,11 +25,14 @@
       "url": "https://jyt.fj.gov.cn/xxgk/rsxx/index.htm",
       "ok": true,
       "found": 16,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fujian-gov",
@@ -35,11 +41,14 @@
       "url": "https://www.fujian.gov.cn/zwgk/zdlyxxgk/jyxx/sydwrczp/",
       "ok": true,
       "found": 3,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "xmu",
@@ -48,7 +57,7 @@
       "url": "https://jobs.xmu.edu.cn/",
       "ok": true,
       "found": 10,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 5,
       "discovered": [
@@ -57,7 +66,10 @@
         "https://jobs.xmu.edu.cn/jszcry/tzgg.htm",
         "https://jobs.xmu.edu.cn/zrjs/tzgg.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "hqu",
@@ -66,14 +78,17 @@
       "url": "https://jobs.hqu.edu.cn/zpgw.htm",
       "ok": true,
       "found": 9,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 3,
       "discovered": [
         "https://jobs.hqu.edu.cn/zpgw/gccrczp.htm",
         "https://jobs.hqu.edu.cn/bsh/tzgg.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fzu",
@@ -82,11 +97,14 @@
       "url": "https://rsc.fzu.edu.cn/xiaowai/zxzp.htm",
       "ok": true,
       "found": 4,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fjut",
@@ -95,14 +113,24 @@
       "url": "https://www.fjut.edu.cn/570/list.htm",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "http://www.fjut.edu.cn/_t126/570/list.htm",
         "https://www.fjut.edu.cn/424/list.htm"
       ],
-      "error": "410 Client Error: 410 for url: https://www.fjut.edu.cn/_t126/570/list.psp"
+      "error": "410 Client Error: 410 for url: https://www.fjut.edu.cn/_t126/570/list.psp",
+      "error_kind": null,
+      "errors": [
+        {
+          "url": "http://www.fjut.edu.cn/_t126/570/list.htm",
+          "kind": "http_missing",
+          "http_status": 410,
+          "message": "410 Client Error: 410 for url: https://www.fjut.edu.cn/_t126/570/list.psp"
+        }
+      ],
+      "network_probe": null
     },
     {
       "id": "fafu",
@@ -111,11 +139,30 @@
       "url": "https://www.fafu.edu.cn/5280/list.htm",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.fafu.edu.cn', port=443): Max retries exceeded with url: /5280/list.htm (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAK"
+      "error": "HTTPSConnectionPool(host='www.fafu.edu.cn', port=443): Max retries exceeded with url: /5280/list.htm (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))",
+      "error_kind": "tls",
+      "errors": [
+        {
+          "url": "https://www.fafu.edu.cn/5280/list.htm",
+          "kind": "tls",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.fafu.edu.cn', port=443): Max retries exceeded with url: /5280/list.htm (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.fafu.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "ok",
+        "tls": "failed",
+        "address_count": 2,
+        "detail": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)"
+      }
     },
     {
       "id": "jmu",
@@ -124,7 +171,7 @@
       "url": "https://rsc.jmu.edu.cn/zpxx/gccrczp.htm",
       "ok": true,
       "found": 3,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 4,
       "discovered": [
@@ -132,7 +179,10 @@
         "https://rsc.jmu.edu.cn/rcgz/tzgg.htm",
         "https://rsc.jmu.edu.cn/jgsz/zhk.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fjnu",
@@ -141,7 +191,7 @@
       "url": "https://rsc.fjnu.edu.cn/main.htm",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 4,
       "discovered": [
@@ -149,7 +199,10 @@
         "https://rsc.fjnu.edu.cn/rcyj_10044/list.htm",
         "https://rsc.fjnu.edu.cn/rczp/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "mnnu",
@@ -158,7 +211,7 @@
       "url": "https://rsc.mnnu.edu.cn/tzgg.htm",
       "ok": true,
       "found": 9,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 6,
       "discovered": [
@@ -169,7 +222,17 @@
         "https://rsc.mnnu.edu.cn/info/1003/1057.htm",
         "https://www.mnnu.edu.cn/xwdt/zpxx1.htm"
       ],
-      "error": "404 Client Error: Not Found for url: https://www.mnnu.edu.cn/xwdt/zpxx1.htm"
+      "error": "404 Client Error: Not Found for url: https://www.mnnu.edu.cn/xwdt/zpxx1.htm",
+      "error_kind": null,
+      "errors": [
+        {
+          "url": "https://www.mnnu.edu.cn/xwdt/zpxx1.htm",
+          "kind": "http_missing",
+          "http_status": 404,
+          "message": "404 Client Error: Not Found for url: https://www.mnnu.edu.cn/xwdt/zpxx1.htm"
+        }
+      ],
+      "network_probe": null
     },
     {
       "id": "fjjxu",
@@ -178,13 +241,16 @@
       "url": "https://rsc.fjjxu.edu.cn/493/list.psp",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://rsc.fjjxu.edu.cn/493/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fpnu",
@@ -193,7 +259,7 @@
       "url": "https://rsc.fpnu.edu.cn/",
       "ok": true,
       "found": 4,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 4,
       "discovered": [
@@ -201,7 +267,10 @@
         "https://rsc.fpnu.edu.cn/jgsz.htm",
         "https://rsc.fpnu.edu.cn/rcyj1/rcyj.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fjcpc",
@@ -210,11 +279,30 @@
       "url": "https://www.fjcpc.edu.cn/rsc/1257/list.htm",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.fjcpc.edu.cn', port=443): Max retries exceeded with url: /rsc/1257/list.htm (Caused by ProtocolError('Connection aborted.', Remote"
+      "error": "HTTPSConnectionPool(host='www.fjcpc.edu.cn', port=443): Max retries exceeded with url: /rsc/1257/list.htm (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "error_kind": "reset",
+      "errors": [
+        {
+          "url": "https://www.fjcpc.edu.cn/rsc/1257/list.htm",
+          "kind": "reset",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.fjcpc.edu.cn', port=443): Max retries exceeded with url: /rsc/1257/list.htm (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.fjcpc.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "ok",
+        "tls": "ok",
+        "address_count": 2,
+        "tls_version": "TLSv1.2"
+      }
     },
     {
       "id": "fjpit",
@@ -223,14 +311,17 @@
       "url": "https://www.fjpit.edu.cn/rczp_4483/list.htm",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 3,
       "discovered": [
         "https://www.fjpit.edu.cn/4541/list.htm",
         "https://www.fjpit.edu.cn/jgsz_4478/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fjwzy",
@@ -239,13 +330,16 @@
       "url": "https://www.fjwzy.cn/xygg/rszp.htm",
       "ok": true,
       "found": 3,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://www.fjwzy.cn/jgsz1.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s07-official",
@@ -254,14 +348,17 @@
       "url": "https://www.fjmu.edu.cn/",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 3,
       "discovered": [
         "http://zp.fjmu.edu.cn",
         "https://www.fjmu.edu.cn/_redirect?siteId=3&columnId=4454&articleId=62565"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s08-official",
@@ -270,11 +367,30 @@
       "url": "https://www.fjtcm.edu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.fjtcm.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjtcm.edu.cn',"
+      "error": "HTTPSConnectionPool(host='www.fjtcm.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjtcm.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.fjtcm.edu.cn/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.fjtcm.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjtcm.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.fjtcm.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s10-official",
@@ -283,11 +399,30 @@
       "url": "https://rsc.mju.edu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='rsc.mju.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rsc.mju.edu.cn', por"
+      "error": "HTTPSConnectionPool(host='rsc.mju.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rsc.mju.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://rsc.mju.edu.cn/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='rsc.mju.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rsc.mju.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "rsc.mju.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s11-official",
@@ -296,13 +431,16 @@
       "url": "https://www.wuyiu.edu.cn/rsc/3164/list.htm",
       "ok": true,
       "found": 5,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://www.wuyiu.edu.cn/rsc/main.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s12-official",
@@ -311,13 +449,16 @@
       "url": "https://rsc.ndnu.edu.cn/rczp/rczp.htm",
       "ok": true,
       "found": 6,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://rsc.ndnu.edu.cn/jgsz1/jgsz.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s13-official",
@@ -326,7 +467,7 @@
       "url": "https://www.qztc.edu.cn/rsc/",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 4,
       "discovered": [
@@ -334,7 +475,10 @@
         "https://www.qztc.edu.cn/rsc/208/list.htm",
         "https://www.qztc.edu.cn/rsc/218/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s15-official",
@@ -343,14 +487,17 @@
       "url": "https://www.xmut.edu.cn/",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 3,
       "discovered": [
         "https://rsc.xmut.edu.cn/",
         "https://rsc.xmut.edu.cn/index.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s16-official",
@@ -359,7 +506,7 @@
       "url": "https://www.smxy.cn/rsc/main.psp",
       "ok": true,
       "found": 6,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 5,
       "discovered": [
@@ -368,7 +515,10 @@
         "https://www.smxy.cn/rsc/zzjg/list.htm",
         "https://www.smxy.cn/rsc/gccrcyj/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s17-official",
@@ -377,11 +527,30 @@
       "url": "https://rsc.lyun.edu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='rsc.lyun.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rsc.lyun.edu.cn', p"
+      "error": "HTTPSConnectionPool(host='rsc.lyun.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rsc.lyun.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://rsc.lyun.edu.cn/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='rsc.lyun.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rsc.lyun.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "rsc.lyun.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s18-official",
@@ -390,13 +559,16 @@
       "url": "https://rsc.fjbu.edu.cn/zpxx.htm",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://rsc.fjbu.edu.cn/index.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s19-official",
@@ -405,13 +577,14 @@
       "url": "https://www.fjpsc.edu.cn/index.php/home/cate/31",
       "ok": true,
       "found": 5,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
-      "pages_checked": 2,
-      "discovered": [
-        "https://www.fjpsc.edu.cn/index.php/home/cate/31                               "
-      ],
-      "error": ""
+      "pages_checked": 1,
+      "discovered": [],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s20-official",
@@ -420,13 +593,16 @@
       "url": "https://www.ptu.edu.cn/rsc/",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://www.ptu.edu.cn/rsc/index.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s21-official",
@@ -435,11 +611,14 @@
       "url": "https://www.xmmc.edu.cn/rsc/zpxx.htm",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s24-official",
@@ -448,11 +627,30 @@
       "url": "https://www.lmu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.lmu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lmu.cn', port=443): "
+      "error": "HTTPSConnectionPool(host='www.lmu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lmu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.lmu.cn/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.lmu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lmu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.lmu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 3,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s25-official",
@@ -461,13 +659,16 @@
       "url": "https://www.fvti.cn/rsc/",
       "ok": true,
       "found": 3,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://www.fvti.cn/rsc/251/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s27-official",
@@ -476,11 +677,30 @@
       "url": "https://www.fjzzit.edu.cn/rsc/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.fjzzit.edu.cn', port=443): Max retries exceeded with url: /rsc/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjzzit.ed"
+      "error": "HTTPSConnectionPool(host='www.fjzzit.edu.cn', port=443): Max retries exceeded with url: /rsc/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjzzit.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.fjzzit.edu.cn/rsc/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.fjzzit.edu.cn', port=443): Max retries exceeded with url: /rsc/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjzzit.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.fjzzit.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s28-official",
@@ -489,13 +709,16 @@
       "url": "https://www.mxdx.net/zzjg.htm",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 2,
       "discovered": [
         "http://zp.mxdx.net"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s29-official",
@@ -504,11 +727,14 @@
       "url": "https://www.fjlzy.com/rsc/index/zpxx.htm",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s31-official",
@@ -517,11 +743,21 @@
       "url": "https://www.fjsdxy.com/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "420 Client Error:  for url: https://www.fjsdxy.com/"
+      "error": "420 Client Error:  for url: https://www.fjsdxy.com/",
+      "error_kind": "http_blocked",
+      "errors": [
+        {
+          "url": "https://www.fjsdxy.com/",
+          "kind": "http_blocked",
+          "http_status": 420,
+          "message": "420 Client Error:  for url: https://www.fjsdxy.com/"
+        }
+      ],
+      "network_probe": null
     },
     {
       "id": "s32-official",
@@ -530,11 +766,14 @@
       "url": "http://www.fjdlzy.edu.cn/",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s33-official",
@@ -543,7 +782,7 @@
       "url": "https://www.xmoc.edu.cn/szdw/rczp/gkzp.htm",
       "ok": true,
       "found": 6,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 5,
       "discovered": [
@@ -552,7 +791,10 @@
         "https://www.xmoc.edu.cn/xygk/zzjg.htm",
         "http://rsc.xmoc.edu.cn"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s34-official",
@@ -561,13 +803,16 @@
       "url": "https://www.fjny.edu.cn/rsc/tzgg.htm",
       "ok": true,
       "found": 3,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://www.fjny.edu.cn/rsc/rczp.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s36-official",
@@ -576,7 +821,7 @@
       "url": "https://www.qzmc.edu.cn/node_100293.htm",
       "ok": true,
       "found": 3,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 6,
       "discovered": [
@@ -586,7 +831,10 @@
         "https://www.qzmc.edu.cn/node_100553.htm",
         "https://www.qzmc.edu.cn/node_100558.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s37-official",
@@ -595,11 +843,30 @@
       "url": "https://www.mbu.cn/rsc/list/206/1",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc/list/206/1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn"
+      "error": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc/list/206/1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.mbu.cn/rsc/list/206/1",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc/list/206/1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.mbu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s38-official",
@@ -608,11 +875,30 @@
       "url": "https://www.qzjmc.edu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.qzjmc.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.qzjmc.edu.cn',"
+      "error": "HTTPSConnectionPool(host='www.qzjmc.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.qzjmc.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.qzjmc.edu.cn/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.qzjmc.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.qzjmc.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.qzjmc.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s39-official",
@@ -621,13 +907,16 @@
       "url": "https://rsc.mzwu.edu.cn/",
       "ok": true,
       "found": 1,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://rsc.mzwu.edu.cn/502/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s40-official",
@@ -636,13 +925,16 @@
       "url": "https://www.fjvcb.cn/rsc/",
       "ok": true,
       "found": 1,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://www.fjvcb.cn/rsc/index.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s41-official",
@@ -651,11 +943,30 @@
       "url": "https://www.fjyszyxy.edu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.fjyszyxy.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjyszyxy.ed"
+      "error": "HTTPSConnectionPool(host='www.fjyszyxy.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjyszyxy.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.fjyszyxy.edu.cn/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.fjyszyxy.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.fjyszyxy.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.fjyszyxy.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s42-official",
@@ -664,14 +975,17 @@
       "url": "https://www.fjys.edu.cn/rsc/174/list.htm",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 3,
       "discovered": [
         "https://www.fjys.edu.cn/rsc/180/list.htm",
         "https://www.fjys.edu.cn/rsc/main.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s43-official",
@@ -680,11 +994,14 @@
       "url": "https://www.xmcu.edu.cn/index/tzgg.htm",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s44-official",
@@ -693,11 +1010,30 @@
       "url": "http://www.qzgymy.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPConnectionPool(host='www.qzgymy.cn', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.qzgymy.cn', port=80"
+      "error": "HTTPConnectionPool(host='www.qzgymy.cn', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.qzgymy.cn', port=80) at 0x7e4250a32890>, 'Connection to www.qzgymy.cn timed out. (connect timeout=8)'))",
+      "error_kind": "timeout",
+      "errors": [
+        {
+          "url": "http://www.qzgymy.cn/",
+          "kind": "timeout",
+          "http_status": null,
+          "message": "HTTPConnectionPool(host='www.qzgymy.cn', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.qzgymy.cn', port=80) at 0x7e4250a32890>, 'Connection to www.qzgymy.cn timed out. (connect timeout=8)'))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.qzgymy.cn",
+        "port": 80,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 1,
+        "detail": "timed out"
+      }
     },
     {
       "id": "s45-official",
@@ -706,24 +1042,49 @@
       "url": "http://www.smykzy.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPConnectionPool(host='www.smykzy.cn', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.smykzy.cn', port=80"
+      "error": "HTTPConnectionPool(host='www.smykzy.cn', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.smykzy.cn', port=80) at 0x7e4250a32790>, 'Connection to www.smykzy.cn timed out. (connect timeout=8)'))",
+      "error_kind": "timeout",
+      "errors": [
+        {
+          "url": "http://www.smykzy.cn/",
+          "kind": "timeout",
+          "http_status": null,
+          "message": "HTTPConnectionPool(host='www.smykzy.cn', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.smykzy.cn', port=80) at 0x7e4250a32790>, 'Connection to www.smykzy.cn timed out. (connect timeout=8)'))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.smykzy.cn",
+        "port": 80,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 1,
+        "detail": "timed out"
+      }
     },
     {
       "id": "s46-official",
       "label": "宁德职业技术学院 · 人事/招聘栏目",
       "school": "宁德职业技术学院",
       "url": "https://www.ndzy.cn/rsc",
-      "ok": false,
-      "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
-      "health": "failed",
-      "pages_checked": 0,
-      "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.ndzy.cn', port=443): Max retries exceeded with url: /rsc (Caused by ResponseError('too many 504 error responses'))"
+      "ok": true,
+      "found": 2,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "found",
+      "pages_checked": 3,
+      "discovered": [
+        "https://www.ndzy.cn/rsc/list/57",
+        "https://www.ndzy.cn/rsc/list/67"
+      ],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s47-official",
@@ -732,14 +1093,30 @@
       "url": "https://front.fjipe.cn/new/index.jsp",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 1,
       "discovered": [
         "https://front.fjipe.cn/html/jnjd.htm?item=1",
         "https://front.fjipe.cn/html/xygk.htm?item=5"
       ],
-      "error": "404 Client Error: Not Found for url: https://front.fjipe.cn/html/jnjd.htm?item=1; 404 Client Error: Not Found for url: https://front.fjipe.cn/html/xygk.htm?item=5"
+      "error": "404 Client Error: Not Found for url: https://front.fjipe.cn/html/jnjd.htm?item=1; 404 Client Error: Not Found for url: https://front.fjipe.cn/html/xygk.htm?item=5",
+      "error_kind": null,
+      "errors": [
+        {
+          "url": "https://front.fjipe.cn/html/jnjd.htm?item=1",
+          "kind": "http_missing",
+          "http_status": 404,
+          "message": "404 Client Error: Not Found for url: https://front.fjipe.cn/html/jnjd.htm?item=1"
+        },
+        {
+          "url": "https://front.fjipe.cn/html/xygk.htm?item=5",
+          "kind": "http_missing",
+          "http_status": 404,
+          "message": "404 Client Error: Not Found for url: https://front.fjipe.cn/html/xygk.htm?item=5"
+        }
+      ],
+      "network_probe": null
     },
     {
       "id": "s48-official",
@@ -748,13 +1125,16 @@
       "url": "https://rsc.zcvc.cn/zpxx/zpxx.htm",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 2,
       "discovered": [
         "https://rsc.zcvc.cn/tzgg/tzgg.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s49-official",
@@ -763,11 +1143,30 @@
       "url": "http://www.zzwzy.edu.cn/rszp/zpxx.htm",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPConnectionPool(host='www.zzwzy.edu.cn', port=80): Max retries exceeded with url: /rszp/zpxx.htm (Caused by NewConnectionError(\"HTTPConnection(host='www.zzwz"
+      "error": "HTTPConnectionPool(host='www.zzwzy.edu.cn', port=80): Max retries exceeded with url: /rszp/zpxx.htm (Caused by NewConnectionError(\"HTTPConnection(host='www.zzwzy.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "http://www.zzwzy.edu.cn/rszp/zpxx.htm",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPConnectionPool(host='www.zzwzy.edu.cn', port=80): Max retries exceeded with url: /rszp/zpxx.htm (Caused by NewConnectionError(\"HTTPConnection(host='www.zzwzy.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.zzwzy.edu.cn",
+        "port": 80,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s50-official",
@@ -776,11 +1175,30 @@
       "url": "https://www.qzygz.edu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.qzygz.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.qzygz.edu.cn',"
+      "error": "HTTPSConnectionPool(host='www.qzygz.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.qzygz.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.qzygz.edu.cn/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.qzygz.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.qzygz.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.qzygz.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "s51-official",
@@ -789,7 +1207,7 @@
       "url": "https://www.fzmjtc.cn/mrsc/index/zpxx.htm",
       "ok": true,
       "found": 5,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 4,
       "discovered": [
@@ -797,7 +1215,10 @@
         "https://www.fzmjtc.cn/mrsc/rczp.htm",
         "https://www.fzmjtc.cn/mrsc/rczp/zpgg.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "s52-official",
@@ -806,11 +1227,30 @@
       "url": "https://www.jmivc.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.jmivc.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.jmivc.cn', port=44"
+      "error": "HTTPSConnectionPool(host='www.jmivc.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.jmivc.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.jmivc.cn/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.jmivc.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.jmivc.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.jmivc.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "fujian-hr-general",
@@ -819,11 +1259,14 @@
       "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fujian-hr-job",
@@ -832,11 +1275,14 @@
       "url": "https://rst.fj.gov.cn/zw/ztzl/zxzt/jygqxxzt/ydwzpxx/",
       "ok": true,
       "found": 22,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "qz-hr",
@@ -845,11 +1291,14 @@
       "url": "https://rsj.quanzhou.gov.cn/zwgk/zxdt/syzk/",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "mxzy-recruit",
@@ -858,11 +1307,21 @@
       "url": "https://zp.mxdx.net/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "404 Client Error: Not Found for url: https://zp.mxdx.net/"
+      "error": "404 Client Error: Not Found for url: https://zp.mxdx.net/",
+      "error_kind": "http_missing",
+      "errors": [
+        {
+          "url": "https://zp.mxdx.net/",
+          "kind": "http_missing",
+          "http_status": 404,
+          "message": "404 Client Error: Not Found for url: https://zp.mxdx.net/"
+        }
+      ],
+      "network_probe": null
     },
     {
       "id": "fjny-second",
@@ -871,11 +1330,14 @@
       "url": "https://www.fjny.edu.cn/rsc/rczp.htm",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "xmoc-second",
@@ -884,13 +1346,16 @@
       "url": "https://rsc.xmoc.edu.cn/",
       "ok": true,
       "found": 3,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 2,
       "discovered": [
         "https://rsc.xmoc.edu.cn/zpxx.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fjys-second",
@@ -899,7 +1364,7 @@
       "url": "https://www.fjys.edu.cn/rsc/",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 4,
       "discovered": [
@@ -907,7 +1372,10 @@
         "https://www.fjys.edu.cn/rsc/180/list.htm",
         "https://www.fjys.edu.cn/rsc/main.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "xmcu-second",
@@ -916,11 +1384,14 @@
       "url": "https://xxgk.xmcu.edu.cn/xxgklm/rssz/zprm.htm",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "mju-second",
@@ -929,13 +1400,16 @@
       "url": "https://me.mju.edu.cn/rczp/list.htm",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 2,
       "discovered": [
         "https://me.mju.edu.cn/6485/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fjtcm-second",
@@ -944,11 +1418,30 @@
       "url": "http://rc.fjtcm.edu.cn/zpstar/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPConnectionPool(host='rc.fjtcm.edu.cn', port=80): Max retries exceeded with url: /zpstar/ (Caused by NewConnectionError(\"HTTPConnection(host='rc.fjtcm.edu.cn"
+      "error": "HTTPConnectionPool(host='rc.fjtcm.edu.cn', port=80): Max retries exceeded with url: /zpstar/ (Caused by NewConnectionError(\"HTTPConnection(host='rc.fjtcm.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "http://rc.fjtcm.edu.cn/zpstar/",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPConnectionPool(host='rc.fjtcm.edu.cn', port=80): Max retries exceeded with url: /zpstar/ (Caused by NewConnectionError(\"HTTPConnection(host='rc.fjtcm.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "rc.fjtcm.edu.cn",
+        "port": 80,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "fjpit-alt",
@@ -957,11 +1450,21 @@
       "url": "https://www.mitu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "Unexpected redirect outside configured domain"
+      "error": "Unexpected redirect outside configured domain",
+      "error_kind": "redirect",
+      "errors": [
+        {
+          "url": "https://www.mitu.cn/",
+          "kind": "redirect",
+          "http_status": null,
+          "message": "Unexpected redirect outside configured domain"
+        }
+      ],
+      "network_probe": null
     },
     {
       "id": "fafu-second",
@@ -970,11 +1473,30 @@
       "url": "https://yyxy.fafu.edu.cn/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='yyxy.fafu.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] s"
+      "error": "HTTPSConnectionPool(host='yyxy.fafu.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))",
+      "error_kind": "tls",
+      "errors": [
+        {
+          "url": "https://yyxy.fafu.edu.cn/",
+          "kind": "tls",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='yyxy.fafu.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))"
+        }
+      ],
+      "network_probe": {
+        "host": "yyxy.fafu.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "ok",
+        "tls": "failed",
+        "address_count": 2,
+        "detail": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)"
+      }
     },
     {
       "id": "fafu-hr",
@@ -983,11 +1505,30 @@
       "url": "https://rsc.fafu.edu.cn/main.htm",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='rsc.fafu.edu.cn', port=443): Max retries exceeded with url: /main.htm (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAI"
+      "error": "HTTPSConnectionPool(host='rsc.fafu.edu.cn', port=443): Max retries exceeded with url: /main.htm (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))",
+      "error_kind": "tls",
+      "errors": [
+        {
+          "url": "https://rsc.fafu.edu.cn/main.htm",
+          "kind": "tls",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='rsc.fafu.edu.cn', port=443): Max retries exceeded with url: /main.htm (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))"
+        }
+      ],
+      "network_probe": {
+        "host": "rsc.fafu.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "ok",
+        "tls": "failed",
+        "address_count": 2,
+        "detail": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)"
+      }
     },
     {
       "id": "fjcpc-hr",
@@ -996,11 +1537,30 @@
       "url": "https://www.fjcpc.edu.cn/rsc/",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.fjcpc.edu.cn', port=443): Max retries exceeded with url: /rsc/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected("
+      "error": "HTTPSConnectionPool(host='www.fjcpc.edu.cn', port=443): Max retries exceeded with url: /rsc/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "error_kind": "reset",
+      "errors": [
+        {
+          "url": "https://www.fjcpc.edu.cn/rsc/",
+          "kind": "reset",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.fjcpc.edu.cn', port=443): Max retries exceeded with url: /rsc/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.fjcpc.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "ok",
+        "tls": "ok",
+        "address_count": 2,
+        "tls_version": "TLSv1.2"
+      }
     },
     {
       "id": "fjpit-column",
@@ -1009,14 +1569,17 @@
       "url": "https://www.fjpit.edu.cn/4541/list.htm",
       "ok": true,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "zero_review",
       "pages_checked": 3,
       "discovered": [
         "https://www.fjpit.edu.cn/rczp_4483/list.htm",
         "https://www.fjpit.edu.cn/jgsz_4478/list.htm"
       ],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fjtcm-join",
@@ -1025,11 +1588,30 @@
       "url": "https://join.fjtcm.edu.cn/rsfw/sys/zpglxt/login/index.do",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='join.fjtcm.edu.cn', port=443): Max retries exceeded with url: /rsfw/sys/zpglxt/login/index.do (Caused by NewConnectionError(\"HTTPSConn"
+      "error": "HTTPSConnectionPool(host='join.fjtcm.edu.cn', port=443): Max retries exceeded with url: /rsfw/sys/zpglxt/login/index.do (Caused by NewConnectionError(\"HTTPSConnection(host='join.fjtcm.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://join.fjtcm.edu.cn/rsfw/sys/zpglxt/login/index.do",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='join.fjtcm.edu.cn', port=443): Max retries exceeded with url: /rsfw/sys/zpglxt/login/index.do (Caused by NewConnectionError(\"HTTPSConnection(host='join.fjtcm.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "join.fjtcm.edu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "mbu-hr",
@@ -1038,11 +1620,30 @@
       "url": "https://www.mbu.cn/rsc/list/239/1",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc/list/239/1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn"
+      "error": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc/list/239/1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.mbu.cn/rsc/list/239/1",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc/list/239/1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.mbu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "mbu-home",
@@ -1051,11 +1652,30 @@
       "url": "https://www.mbu.cn/rsc",
       "ok": false,
       "found": 0,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "failed",
       "pages_checked": 0,
       "discovered": [],
-      "error": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn', port=443"
+      "error": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "error_kind": "connect",
+      "errors": [
+        {
+          "url": "https://www.mbu.cn/rsc",
+          "kind": "connect",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.mbu.cn', port=443): Max retries exceeded with url: /rsc (Caused by NewConnectionError(\"HTTPSConnection(host='www.mbu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.mbu.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "failed",
+        "tls": "not_run",
+        "address_count": 2,
+        "detail": "[Errno 101] Network is unreachable"
+      }
     },
     {
       "id": "fj-edu-alt",
@@ -1064,11 +1684,14 @@
       "url": "https://jyt.fujian.gov.cn/xxgk/rsxx/",
       "ok": true,
       "found": 16,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fj-hr-high-alt",
@@ -1077,11 +1700,14 @@
       "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/gccrczpfa/",
       "ok": true,
       "found": 41,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fj-hr-general-alt",
@@ -1090,11 +1716,14 @@
       "url": "https://rst.fujian.gov.cn/zw/ztzl/zxzt/sydwrczp/zpfa/",
       "ok": true,
       "found": 2,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     },
     {
       "id": "fj-wlt-hr",
@@ -1103,17 +1732,201 @@
       "url": "https://wlt.fujian.gov.cn/zwgk/rsxx/",
       "ok": true,
       "found": 1,
-      "checked_at": "2026-12-04T18:55:53+08:00",
+      "checked_at": "2026-12-04T19:25:29+08:00",
       "health": "found",
       "pages_checked": 1,
       "discovered": [],
-      "error": ""
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "mxzy-official-v2",
+      "label": "新版官方首页（招聘公告）",
+      "school": "闽西职业技术学院",
+      "url": "https://www.mxzy.edu.cn/",
+      "ok": true,
+      "found": 1,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "found",
+      "pages_checked": 3,
+      "discovered": [
+        "https://www.mxzy.edu.cn/zzjg.htm",
+        "http://www.mxzy.edu.cn/zzrsc"
+      ],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "fjnu-recruit-column",
+      "label": "人事处招聘栏目",
+      "school": "福建师范大学",
+      "url": "https://rsc.fjnu.edu.cn/rczp/list.htm",
+      "ok": true,
+      "found": 0,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "zero_review",
+      "pages_checked": 2,
+      "discovered": [
+        "https://rsc.fjnu.edu.cn/rcyj_10044/list.htm"
+      ],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "fjnu-recruit-system",
+      "label": "独立招聘系统（静态探测）",
+      "school": "福建师范大学",
+      "url": "https://hrzp.fjnu.edu.cn/zp.html",
+      "ok": true,
+      "found": 0,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "zero_review",
+      "pages_checked": 1,
+      "discovered": [],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "sm-city-hr",
+      "label": "三明市政府事业单位招聘",
+      "school": "省级招聘汇总",
+      "url": "https://www.sm.gov.cn/zw/rsxx/sydwzp/",
+      "ok": true,
+      "found": 1,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "found",
+      "pages_checked": 1,
+      "discovered": [],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "sm-city-personnel",
+      "label": "三明市政府人事信息",
+      "school": "省级招聘汇总",
+      "url": "https://www.sm.gov.cn/zw/rsxx/",
+      "ok": true,
+      "found": 0,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "zero_review",
+      "pages_checked": 1,
+      "discovered": [],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "fz-city-hr",
+      "label": "福州市人社局通知公告",
+      "school": "省级招聘汇总",
+      "url": "https://www.fuzhou.gov.cn/zgfzzt/srsj/zzbz/tzgg/",
+      "ok": true,
+      "found": 0,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "zero_review",
+      "pages_checked": 1,
+      "discovered": [],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "ly-city-hr",
+      "label": "龙岩市政府招考招录",
+      "school": "省级招聘汇总",
+      "url": "https://www.longyan.gov.cn/gk/flgk/rsxx/zkzl/",
+      "ok": false,
+      "found": 0,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "failed",
+      "pages_checked": 0,
+      "discovered": [],
+      "error": "HTTPSConnectionPool(host='www.longyan.gov.cn', port=443): Max retries exceeded with url: /gk/flgk/rsxx/zkzl/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "error_kind": "reset",
+      "errors": [
+        {
+          "url": "https://www.longyan.gov.cn/gk/flgk/rsxx/zkzl/",
+          "kind": "reset",
+          "http_status": null,
+          "message": "HTTPSConnectionPool(host='www.longyan.gov.cn', port=443): Max retries exceeded with url: /gk/flgk/rsxx/zkzl/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+        }
+      ],
+      "network_probe": {
+        "host": "www.longyan.gov.cn",
+        "port": 443,
+        "route": "direct",
+        "dns": "ok",
+        "tcp": "ok",
+        "tls": "ok",
+        "address_count": 12,
+        "tls_version": "TLSv1.3"
+      }
+    },
+    {
+      "id": "xm-city-hr",
+      "label": "厦门市人社局近期招考",
+      "school": "省级招聘汇总",
+      "url": "https://app.hrss.xm.gov.cn/wsbs",
+      "ok": true,
+      "found": 1,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "found",
+      "pages_checked": 1,
+      "discovered": [],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "xm-city-recruit",
+      "label": "厦门市事业单位招聘频道",
+      "school": "省级招聘汇总",
+      "url": "https://app.hrss.xm.gov.cn/syzp/home.html",
+      "ok": true,
+      "found": 0,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "zero_review",
+      "pages_checked": 1,
+      "discovered": [],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
+    },
+    {
+      "id": "fj-employment",
+      "label": "福建就业网（入口探测）",
+      "school": "省级招聘汇总",
+      "url": "https://www.fj99.org.cn/",
+      "ok": true,
+      "found": 0,
+      "checked_at": "2026-12-04T19:25:29+08:00",
+      "health": "zero_review",
+      "pages_checked": 1,
+      "discovered": [],
+      "error": "",
+      "error_kind": null,
+      "errors": [],
+      "network_probe": null
     }
   ],
-  "total_notices": 174,
+  "total_notices": 176,
   "new_count": 0,
-  "successful_sources": 51,
-  "configured_sources": 77,
+  "successful_sources": 61,
+  "configured_sources": 87,
   "telegram": "no_changes",
   "wechat": "no_changes",
   "alert_samples": []
