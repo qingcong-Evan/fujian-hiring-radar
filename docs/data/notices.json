@@ -462,6 +462,20 @@
     "verified": false
   },
   {
+    "id": "ab3a0a168f920713e78a0f95",
+    "school": "黎明职业大学",
+    "title": "黎明职业大学2026年外聘教师招聘公告",
+    "url": "https://www.lmu.cn/info/1017/36280.htm",
+    "date": "2026-08-06",
+    "deadline": null,
+    "category": "教师科研",
+    "source_label": "黎明职业大学 · 官网入口（待运行核验）",
+    "source_url": "https://www.lmu.cn/",
+    "source_priority": 70,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": true
+  },
+  {
     "id": "3a024959a7e51ccb5ee73559",
     "school": "三明医学科技职业学院",
     "title": "三明医学科技职业学院2026年公开招聘助理岗位工作人员的补充公告",
@@ -2645,6 +2659,20 @@
     "source_label": "福建中医药大学 · 人才招聘网",
     "source_url": "https://join.fjtcm.edu.cn/rsfw/sys/zpglxt/login/index.do",
     "source_priority": 90,
+    "deadline_note": "截止时间请以公告正文为准",
+    "verified": true
+  },
+  {
+    "id": "0d99b6134166279fb36b49e3",
+    "school": "宁德职业技术学院",
+    "title": "宁德职业技术学院2026年紧缺急需及高层次人才公开招聘公告",
+    "url": "https://www.ndzy.cn/rsc/article/126/30032",
+    "date": null,
+    "deadline": null,
+    "category": "教师科研",
+    "source_label": "宁德职业技术学院 · 人事处教师招聘",
+    "source_url": "https://www.ndzy.cn/rsc/list/126",
+    "source_priority": 100,
     "deadline_note": "截止时间请以公告正文为准",
     "verified": true
   },
